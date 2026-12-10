@@ -1,0 +1,8 @@
+.publish
+dist/
+dist.zip
+node_modules/
+original_photos/
+.parcel-cache/
+.DS_Store
+firebase*.log

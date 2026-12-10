@@ -1,0 +1,1578 @@
+<!DOCTYPE html>
+<html ng-app="app">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <title>Clínica Reabilit | Graças, Recife - PE</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta
+            name="description"
+            content="A Clínica Reabilit funciona das 07:30 às 21:00. Dispõe dos serviços de Fisioterapia, Fonoaudiologia, Terapia Ocupacional, Psicologia, Pilates, Acupuntura"
+        />
+        <meta
+            name="keywords"
+            content="Clínica Reabilit,Clínica,Reabilit,Terapia,Reabilitação,Fisioterapia,Fisioterapeuta,Fisio,Fonoaudiologia,Fonoaudiologa,Fono,Terapia Ocupacional,Psicologia,Psicologa,Psicopedagogia,Psicopedagoga,Acupuntura,Pilates"
+        />
+        <meta name="author" content="Raphael R. D. Soares" />
+        <meta name="copyright" content="© 2018 RaphaelRDSoares" />
+        <meta name="robots" content="index, follow" />
+        <meta http-equiv="content-language" content="pt-br" />
+        <meta http-equiv="cache-control" content="public" />
+        <meta http-equiv="pragma" content="public" />
+
+        <!-- favicon -->
+        <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png" />
+        <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png" />
+        <link rel="icon" type="image/png" sizes="192x192" href="images/favicon/android-chrome-192x192.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png" />
+        <link rel="manifest" href="images/favicon/site.webmanifest" />
+        <link rel="mask-icon" href="images/favicon/safari-pinned-tab.svg" color="#cdd51d" />
+        <meta name="msapplication-TileColor" content="#ff0000" />
+        <meta name="msapplication-TileImage" content="images/favicon/mstile-144x144.png" />
+        <meta name="theme-color" content="#ffffff" />
+
+        <!-- Import Google Icon and Fonts -->
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css?family=Marcellus:400" rel="stylesheet" />
+        <link
+            href="https://fonts.googleapis.com/css?family=Raleway:400,100,100italic,200,200italic,300,300italic,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic"
+            rel="stylesheet"
+        />
+        <link
+            href="https://fonts.googleapis.com/css?family=Open+Sans:400,100,100italic,200,200italic,300,300italic,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic"
+            rel="stylesheet"
+        />
+
+        <!-- build:css css/styles.min.css -->
+        <link type="text/css" rel="stylesheet" href="../node_modules/@fortawesome/fontawesome-free/css/all.css" />
+        <link type="text/css" rel="stylesheet" href="../node_modules/reset-css/reset.css" />
+        <link type="text/css" rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css" />
+        <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css" />
+        <link type="text/css" rel="stylesheet" media="screen" href="css/config.css" />
+        <link type="text/css" rel="stylesheet" media="screen" href="css/util.css" />
+        <link type="text/css" rel="stylesheet" media="screen" href="css/main.css" />
+        <link type="text/css" rel="stylesheet" media="screen" href="css/tablet.css" />
+        <link type="text/css" rel="stylesheet" media="screen" href="css/desktop.css" />
+        <!-- endbuild -->
+    </head>
+
+    <body>
+        <!-- <div id="div_loading" ng-show="showLoadingScreen">
+            <div id="div_loadingImg"><img src="images/loading.svg" alt="loading image" /></div>
+        </div> -->
+
+        <header id="section-header">
+            <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+                <div class="container">
+                    <a class="navbar-brand" href="#section-header">
+                        <img src="images/favicon/logo-v2.svg" width="0" height="0" class="align-top" alt="" /> Clínica Reabilit
+                    </a>
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-toggle="collapse"
+                        data-target="#navbarMain"
+                        aria-controls="navbarMain"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation"
+                    >
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div id="navbarMain" class="collapse navbar-collapse">
+                        <ul class="nav navbar-nav ml-auto">
+                            <li class="nav-item active">
+                                <a class="nav-link" href="#section-header">Home <span class="sr-only">(current)</span></a>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="#section-about">Sobre</a></li>
+
+                            <li class="nav-item"><a class="nav-link" href="#section-services">Serviços</a></li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#section-health-insurances">Convênios</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#section-team" role="button">Profissionais</a>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="#section-testimonials">Relatos</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#section-infra">Infraestrutura</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#section-contact">Contato</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#section-map">Como Chegar</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <section class="hero section-bg-dark">
+            <div class="overlay section-hero-bg"></div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-5 hero-logo hide-if-mobile">
+                        <div id="div_imgHomeLogo" class="img-home-logo">
+                            <img src="images/logo.png" alt="Logomarca" width="300" />
+                        </div>
+                    </div>
+                    <div class="col-md-6 offset-md-1 text-md-right">
+                        <h1 class="hero-title">Clínica Reabilit</h1>
+                        <!-- <h4>Unidos em prol da sua reabilitação</h4> -->
+                        <p class="text-medium">
+                            Funcionamos das 07:30 às 21:00. Oferecemos os serviços de Fisioterapia, Fonoaudiologia, Terapia
+                            Ocupacional, Psicologia, Pilates, Acupuntura, Massoterapia, RGP, Yoga, Osteopatia e Ozonioterapia.
+                        </p>
+                        <div class="row mt-5">
+                            <div class="col-lg-6">
+                                <a class="btn btn-success hero-button" href="#section-map" role="button">Como Chegar</a>
+                            </div>
+                            <div class="col-lg-6">
+                                <a
+                                    class="btn btn-success hero-button-outline"
+                                    href="https://www.instagram.com/clinica_reabilit?igsh=Y2o3YTdiZm52dG93"
+                                    role="button"
+                                    >Nosso instagram</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <main role="main">
+            <section id="section-about" class="section section-about">
+                <div class="section-header">
+                    <div class="section-title">Sobre nós</div>
+                    <div class="section-title-separator"></div>
+                </div>
+                <div class="section-body">
+                    <div class="row justify-content-md-center">
+                        <div class="col-md-8 align-self-center">
+                            <p class="text-big text-center">
+                                A Clínica Reabilit, há 36 anos atuando no mercado, conta com uma equipe de terapeutas
+                                especializados e altamente capacitados que atuam de forma preventiva e na reabilitação, buscando o
+                                bem-estar e a qualidade de vida de seus clientes.
+                            </p>
+                            <p class="text-big text-center">
+                                Nosso diferencial é proporcionar um atendimento multidisciplinar, individual ou em grupos
+                                reduzidos, com hora marcada.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="section-services" class="section section-bg-gray section-services">
+                <div class="section-header">
+                    <div class="section-title">Nossas Especialidades</div>
+                    <div class="section-title-separator"></div>
+                    <h6 class="text-muted">Alguns dos serviços que oferecemos</h6>
+                </div>
+                <div class="section-body">
+                    <div class="row justify-content-md-center">
+                        <div class="col-xl-6">
+                            <div class="service-card">
+                                <div class="service-card-image"><img src="images/services/fisio.jpg" alt="" /></div>
+                                <div class="service-card-title">
+                                    <h5>Fisioterapia</h5>
+                                </div>
+                                <div class="service-card-body">
+                                    <p>
+                                        Atendimento realizado por fisioterapeutas especializados nas áreas de:<br />
+                                        - Traumato-ortopedia; <br />
+                                        - Reumatologia; <br />
+                                        - Neurologia; <br />
+                                        - Pediatria;
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-6">
+                            <div class="service-card">
+                                <div class="service-card-image"><img src="images/services/fono.jpg" alt="" /></div>
+                                <div class="service-card-title">
+                                    <h5>Fonoaudiologia</h5>
+                                </div>
+                                <div class="service-card-body">
+                                    <p>
+                                        Atendimentos individuais ou coletivos para todas as idades, com horário marcado.
+                                        <br />
+                                        Indicações: <br />
+                                        - Linguagem oral, linguagem escrita, voz; <br />
+                                        - Alterações nas funções de mastigação, deglutição (disfagia) e respiração;
+                                        <br />
+                                        - Alterações neurológicas (AVE, Parkinson, Alzheimer, Paralisia Cerebral...).
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-6">
+                            <div class="service-card">
+                                <div class="service-card-image"><img src="images/services/to.jpg" alt="" /></div>
+                                <div class="service-card-title">
+                                    <h5>Terapia Ocupacional</h5>
+                                </div>
+                                <div class="service-card-body">
+                                    <p>
+                                        Tem por objetivo a qualidade de vida, autonomia, funcionalidade e reabilitação. Faz uso de
+                                        atividades que visam o ganho de habilidades e estímulos de funções remanescentes do
+                                        indivíduo, bem como estímulo às funções cognitivas e das atividades de vida diária.
+                                        Abrange as áreas da pediatria e geriatria.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-6">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/hidro.png" alt="" style="height: 400px" />
+                                </div>
+                                <div class="service-card-title">
+                                    <h5>Fisioterapia Aquática</h5>
+                                </div>
+                                <div class="service-card-body">
+                                    <p>
+                                        Atendimento realizado por Fisioterapeutas em piscina aquecida e coberta (sem cloro - água
+                                        ionizada por cobre e prata, e filtragem com zeolitas) em atendimentos individuais ou em
+                                        grupos reduzidos, adulto e infantil, com hora marcada para: <br />
+                                        Fisioterapia Aquática, Watsu, Water pilates.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-6 d-none">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/psicopedagogia.jpg" alt="" />
+                                </div>
+                                <div class="service-card-title">
+                                    <h5>Psicopedagogia</h5>
+                                </div>
+                                <div class="service-card-body">
+                                    <p>
+                                        Atendimento de crianças e adolescentes com dificuldades ou necessidades específicas no
+                                        processo de aprendizagem, atuando na sua prevenção, diagnóstico e tratamento. Durante o
+                                        tratamento serão utilizados recursos como desenhos, jogos, brinquedos e brincadeiras,
+                                        conto de histórias, computador, e outras situações que forem oportunas. <br />
+                                        Avaliações de Dislexia, TDAH e SDP (Síndrome da Deficiência Postural). <br />
+                                        Treinos cognitivos p/ crianças, adolescentes e idosos.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-6">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/psicologia-2.avif" alt="" style="height: 450px" />
+                                </div>
+                                <div class="service-card-title">
+                                    <h5>Psicologia</h5>
+                                </div>
+                                <div class="service-card-body">
+                                    <p>
+                                        Atendimento psicológico individual, para todas as idades, com síndrome de:
+                                        <br />
+                                        - ansiedade; <br />
+                                        - depressão; <br />
+                                        - pânico; <br />
+                                        - maníacas; <br />
+                                        - neuróticas; <br />
+                                        - psicóticas; <br />
+                                        Desenvolvimento humano nos processos das relações interpessoais, da dor, emoções <br />
+                                        e sentimentos
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-6">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/treino-funcional.png" alt="" style="height: 400px" />
+                                </div>
+                                <div class="service-card-title">
+                                    <h5>Treinamento funcional</h5>
+                                </div>
+                                <div class="service-card-body">
+                                    <p>
+                                        Realizamos uma abordagem dinâmica para o condicionamento físico que ajuda a melhorar a
+                                        força, o equilíbrio, a flexibilidade e a coordenação.
+                                    </p>
+                                    <p>
+                                        Os movimentos são concentrados em imitar as atividades do dia a dia, como agachar,
+                                        levantar, puxar e empurrar.
+                                    </p>
+                                    <p>
+                                        Os benefícios incluem a prevenção de lesões, o aumento da mobilidade e a melhoria do
+                                        desempenho em atividades diárias.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-6">
+                            <div class="service-card">
+                                <div class="service-card-image"><img src="images/services/pilates.jpg" alt="" /></div>
+                                <div class="service-card-title">
+                                    <h5>Pilates</h5>
+                                </div>
+                                <div class="service-card-body">
+                                    <p>
+                                        Realizado por fisioterapeutas, sendo os exercícios selecionados de forma criteriosa para
+                                        atender às necessidades individuais do aluno, em aulas com 1 hora de duração e turmar de
+                                        até 4 alunos. Indicações: <br />
+                                        Patologias da coluna; Disfunções articulares e musculares; Condicionamento físico em
+                                        geral; Ganho de flexibilidade e força; Definição corporal.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-6">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img
+                                        src="https://img.freepik.com/free-photo/close-up-therapist-doing-acupuncture_23-2148815317.jpg?w=826&t=st=1682629190~exp=1682629790~hmac=b05187c8be04b6828c0c635a8371d5739af5997a9d9dc3e556e7575b034c5641"
+                                        alt=""
+                                        style="height: 400px"
+                                    />
+                                </div>
+                                <div class="service-card-title">
+                                    <h5>Acupuntura</h5>
+                                </div>
+                                <div class="service-card-body">
+                                    <p>
+                                        Recurso da medicina tradicional chinesa usado há milhares de anos que atua nos canais
+                                        energéticos do corpo com efeitos analgésicos, anti-inflamatórios e relaxantes.
+                                        <br />
+                                        <br />
+                                        Age de forma preventiva, promovendo bem-estar ao corpo e a mente. Acupunturista formado
+                                        pela Associação Brasileira de Acupuntura
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-xl-6">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/massoterapia.avif" alt="" style="height: 400px" />
+                                </div>
+                                <div class="service-card-title">
+                                    <h5>Massoterapia</h5>
+                                </div>
+                                <div class="service-card-body">
+                                    <p>
+                                        É uma técnica terapêutica que utiliza movimentos manuais para aliviar a tensão muscular,
+                                        reduzir a dor e melhorar a circulação sanguínea.
+                                    </p>
+                                    <br />
+                                    <p>
+                                        Essa terapia pode ser realizada de várias maneiras, como massagem relaxante, massagem
+                                        desportiva ou massagem terapêutica profunda. Os benefícios da massoterapia incluem o
+                                        alívio do estresse, o aumento da flexibilidade e a redução da dor.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-6">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/yoga.avif" alt="" style="height: 400px" />
+                                </div>
+                                <div class="service-card-title">
+                                    <h5>Yoga</h5>
+                                </div>
+                                <div class="service-card-body">
+                                    <p>
+                                        É uma prática milenar que combina movimentos corporais, respiração e meditação para
+                                        melhorar a saúde e o bem-estar geral.
+                                    </p>
+                                    <p>
+                                        A prática de yoga pode ajudar a reduzir o estresse, melhorar a flexibilidade, aumentar a
+                                        força muscular e melhorar a saúde mental. Alguns dos benefícios adicionais incluem a
+                                        melhoria da qualidade do sono, a redução da ansiedade e o fortalecimento do sistema
+                                        imunológico.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-6">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/rpg.avif" alt="" style="height: 400px" />
+                                </div>
+                                <div class="service-card-title">
+                                    <h5>RPG</h5>
+                                </div>
+                                <div class="service-card-body">
+                                    <p>
+                                        Reeducação Postural Global é uma técnica de fisioterapia que tem como objetivo corrigir
+                                        problemas posturais e melhorar a funcionalidade do corpo por meio de exercícios
+                                        específicos e posicionamentos adequados.
+                                    </p>
+                                    <br />
+                                    <p>
+                                        É um método global e individualizado que busca equilibrar o sistema músculo-esquelético do
+                                        paciente. Os benefícios da RPG incluem a melhoria da postura; alívio das dores,
+                                        principalmente na coluna; aumento da flexibilidade e fortalecimento muscular.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-6">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/osteopatia.jpg" alt="" style="height: 400px" />
+                                </div>
+                                <div class="service-card-title">
+                                    <h5>Osteopatia</h5>
+                                </div>
+                                <div class="service-card-body">
+                                    <p>
+                                        A Osteopatia através de técnicas manuais suaves harmoniza e restabelece a fisiologia
+                                        normal do corpo, aliviando a dor, melhorando a mobilidade, tratando a causa das disfunções
+                                        em vez de apenas os sintomas. Tem como filosofia, o diagnóstico e tratamento de disfunções
+                                        do sistema músculo-esquelético, neural, visceral, vascular, craniano. Os benefícios da
+                                        osteopatia incluem o alívio da dor na coluna, o tratamento de problemas articulares,
+                                        tendinites, o alívio de dores de cabeça além de tratar disfunções como paralisia facial,
+                                        zumbido.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-6">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/ozonoterapia.jpeg" alt="" style="height: 440px" />
+                                </div>
+                                <div class="service-card-title">
+                                    <h5>Ozonioterapia</h5>
+                                </div>
+                                <div class="service-card-body">
+                                    <p>
+                                        A ozonioterapia é um tratamento alternativo que utiliza uma mistura de oxigênio e ozônio
+                                        (O3) para diversos fins terapêuticos. O ozônio é um gás composto por três átomos de
+                                        oxigênio, conhecido por suas propriedades desinfetantes e antioxidantes. A ozonioterapia
+                                        tem sido promovida para tratar uma ampla gama de condições médicas: <br />
+                                        - Doenças Infecciosas <br />
+                                        - Feridas Crônicas e Úlceras <br />
+                                        - Doenças Inflamatórias <br />
+                                        - Dor Crônica <br />
+                                        - Problemas Circulatórios
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="section-health-insurances" class="section section-health-insurances">
+                <div class="section-header">
+                    <div class="section-title">Convênios</div>
+                    <div class="section-title-separator"></div>
+                    <h6 class="text-muted">Nossa lista de planos de saúde aceitos</h6>
+                </div>
+
+                <div class="section-body">
+                    <div class="row justify-content-md-center">
+                        <div class="col-md-4 group-image-container">
+                            <img class="" src="images/health-insurances/banco-central.png" />
+                        </div>
+                        <div class="col-md-4 group-image-container">
+                            <img class="" width="180" height="65" src="images/health-insurances/bradesco.png" />
+                            <span class="text-danger font-weight-bold">*</span>
+                        </div>
+                        <div class="col-md-4 group-image-container">
+                            <img class="" width="180" height="65" src="images/health-insurances/cassi.jpg" />
+                        </div>
+                    </div>
+                    <hr class="hide-if-mobile" />
+                    <div class="row justify-content-md-center">
+                        <div class="col-md-4 group-image-container">
+                            <img class="" width="180" height="83" src="images/health-insurances/fisco.png" />
+                        </div>
+                        <div class="col-md-4 group-image-container">
+                            <img class="" width="170" height="68" src="images/health-insurances/caixa-saude.png" />
+                        </div>
+                        <div class="col-md-4 group-image-container">
+                            <img class="" width="180" height="66" src="images/health-insurances/fachesf.png" />
+                        </div>
+                    </div>
+                    <hr class="hide-if-mobile" />
+                    <div class="row justify-content-md-center">
+                        <div class="col-md-4 group-image-container">
+                            <img class="" width="190" height="50" src="images/health-insurances/sulamerica.png" />
+                            <span class="text-danger font-weight-bold">*</span>
+                        </div>
+                        <div class="col-md-4 group-image-container">
+                            <img class="" width="180" height="80" src="images/health-insurances/unafisco.png" />
+                        </div>
+                        <div class="col-md-4 group-image-container">
+                            <img class="" width="200" src="images/health-insurances/petrobras.png" />
+                        </div>
+                    </div>
+                    <p><span class="text-danger font-weight-bold">*</span> via reembolso</p>
+                </div>
+            </section>
+
+            <section id="section-team" class="section section-team">
+                <div class="section-header">
+                    <div class="section-title">Profissionais</div>
+                    <div class="section-title-separator"></div>
+                    <h6 class="text-muted">Nosso time de especialistas</h6>
+                </div>
+                <div class="section-body">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-xl-3 col-lg-4 col-md-6 card-team flip-card">
+                                <div class="card flip-card-inner" id="team-card-rita">
+                                    <div class="flip-card-front" style="background-image: url('images/team/rita.jpg')">
+                                        <div class="card-body card-team-body">
+                                            <h4 class="card-title">Rita Souza Leão</h4>
+                                            <hr />
+                                            <h6 class="card-subtitle card-team-subtitle mb-2 text-muted text-uppercase">
+                                                Fisioterapeuta <br />
+                                                CREFITO PE-424
+                                            </h6>
+                                            <button
+                                                type="button"
+                                                onclick="flipCard('team-card-rita')"
+                                                class="btn btn-outline-secondary btn-block mt-3"
+                                            >
+                                                Ver especialidades
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <div class="card-body card-team-body d-flex flex-column">
+                                            <h4 class="card-title">Rita Souza Leão</h4>
+                                            <h6 class="card-subtitle card-team-subtitle text-muted text-uppercase">
+                                                Fisioterapeuta <br />
+                                                CREFITO PE-424
+                                                <hr />
+                                            </h6>
+                                            <p class="card-text text-muted overflow-auto" style="max-height: 100%">
+                                                - Graduada em Fisioterapia - UFPE; <br />
+                                                - Especialização em Tratamento Neuro-Evolutivo - Método Bobath - UNICAP-RJ; <br />
+                                                - Especialização em Tratamento Neuro Evolutivo - Método Bobath em bebês - NUTEP;
+                                                <br />
+                                                - Pós-graduada em neurofuncional - Universidade Gama Filho; <br />
+                                                - Jaty Maternal e Jardim (Escola Especializada em estimulação Vestibular)
+                                                ministrado por: Úrsula Heyneyer; <br />
+                                                - Organizadora dos Cursos Bobath - Neuro-Evolutivo; <br />
+                                                - Monitora dos Cursos Bobath - Neuro-Evolutivo; <br />
+                                            </p>
+                                            <button
+                                                type="button"
+                                                onclick="flipCard('team-card-rita')"
+                                                class="mt-auto btn btn-outline-secondary btn-block mt-3"
+                                            >
+                                                Ver perfil
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-xl-3 col-lg-4 col-md-6 card-team flip-card">
+                                <div class="card flip-card-inner" id="team-card-romero">
+                                    <div
+                                        class="flip-card-front"
+                                        style="background-image: url('images/team/romero.jpg'); background-position: top"
+                                    >
+                                        <div class="card-body card-team-body">
+                                            <h4 class="card-title">Romero Souza Leão</h4>
+                                            <hr />
+                                            <h6 class="card-subtitle card-team-subtitle mb-2 text-muted text-uppercase">
+                                                Fisioterapeuta <br />
+                                                CREFITO PE-99.018-F
+                                            </h6>
+                                            <button
+                                                type="button"
+                                                onclick="flipCard('team-card-romero')"
+                                                class="btn btn-outline-secondary btn-block mt-3"
+                                            >
+                                                Ver especialidades
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <div class="card-body card-team-body d-flex flex-column">
+                                            <h4 class="card-title">Romero Souza Leão</h4>
+                                            <h6 class="card-subtitle card-team-subtitle text-muted text-uppercase">
+                                                Fisioterapeuta <br />
+                                                CREFITO PE-99.018-F
+                                                <hr />
+                                            </h6>
+                                            <p class="card-text text-muted overflow-auto" style="max-height: 100%">
+                                                Graduado em Fisioterapia - FIR; <br />
+                                                - Mestre em Fisioterapia - UFPE; <br />
+                                                - Curso de formação e especialização em Acupuntura Tradicional Chinesa -
+                                                Associação Brasileira de Acupuntura; <br />
+                                                - Microssistema de Aurículo - Associação Brasileira de Acupuntura;
+                                                <br />
+                                                - Bandagem Neuromuscular - CEFT; <br />
+                                                - Curso de formação profissional no método Pilates - METACORPUS; <br />
+                                                - Curso livre básico de Reeducação Postural Global - IPSRPG; <br />
+                                            </p>
+                                            <button
+                                                type="button"
+                                                onclick="flipCard('team-card-romero')"
+                                                class="mt-auto btn btn-outline-secondary btn-block mt-3"
+                                            >
+                                                Ver perfil
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-xl-3 col-lg-4 col-md-6 card-team flip-card">
+                                <div class="card flip-card-inner" id="team-card-silvia">
+                                    <div class="flip-card-front" style="background-image: url('images/team/silvia.jpg')">
+                                        <div class="card-body card-team-body">
+                                            <h4 class="card-title">Silvia Souza Leão</h4>
+                                            <hr />
+                                            <h6 class="card-subtitle card-team-subtitle mb-2 text-muted text-uppercase">
+                                                Fisioterapeuta <br />
+                                                CREFITO PE-69.481-F
+                                            </h6>
+                                            <button
+                                                type="button"
+                                                onclick="flipCard('team-card-silvia')"
+                                                class="btn btn-outline-secondary btn-block mt-3"
+                                            >
+                                                Ver especialidades
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <div class="card-body card-team-body d-flex flex-column">
+                                            <h4 class="card-title">Silvia Souza Leão</h4>
+                                            <h6 class="card-subtitle card-team-subtitle text-muted text-uppercase">
+                                                Fisioterapeuta <br />
+                                                CREFITO PE-69.481-F
+                                                <hr />
+                                            </h6>
+                                            <p class="card-text text-muted overflow-auto" style="max-height: 100%">
+                                                - Pós-Graduada em Fisioterapia Neurofuncional - FIR; <br />
+                                                - Curso básico de Tratamento Neuro Evolutivo - Conceito Bobath; <br />
+                                                - Curso avançado Neuro Evolutivo - Conceito Bobath; <br />
+                                                - Curso de Formação no método Pilates - METACORPUS; <br />
+                                                - Curso de formação em MAT Pilates e Acessórios - ESCOLA BRASILEIRA DE PILATES;
+                                                <br />
+                                                -Formação do ciclo 2 programa de atualização em Fisioterapia Periatrica e Neonatal
+                                                da PROFISIO - ASSOBRAFIR; <br />
+                                                - Curso de Neuro Proteção-Possibilidades na UTI Neonatal - IMIP; <br />
+                                                - Formação no método Canguru - IMIP;
+                                            </p>
+                                            <button
+                                                type="button"
+                                                onclick="flipCard('team-card-silvia')"
+                                                class="mt-auto btn btn-outline-secondary btn-block mt-3"
+                                            >
+                                                Ver perfil
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-xl-3 col-lg-4 col-md-6 card-team flip-card">
+                                <div class="card flip-card-inner" id="team-card-alice">
+                                    <div class="flip-card-front" style="background-image: url('images/team/alice.jpg')">
+                                        <div class="card-body card-team-body">
+                                            <h4 class="card-title">Alice Valadares</h4>
+                                            <hr />
+                                            <h6 class="card-subtitle card-team-subtitle mb-2 text-muted text-uppercase">
+                                                Fisioterapeuta <br />
+                                                CREFITO PE-106.248-F
+                                            </h6>
+                                            <button
+                                                type="button"
+                                                onclick="flipCard('team-card-alice')"
+                                                class="btn btn-outline-secondary btn-block mt-3"
+                                            >
+                                                Ver especialidades
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <div class="card-body card-team-body d-flex flex-column">
+                                            <h4 class="card-title">Alice Santana Valadares Ribeiro</h4>
+                                            <h6 class="card-subtitle card-team-subtitle text-muted text-uppercase">
+                                                Fisioterapeuta <br />
+                                                CREFITO PE-106.248-F
+                                                <hr />
+                                            </h6>
+                                            <p class="card-text text-muted overflow-auto">
+                                                - Mestre em Fisioterapia - UFPE; <br />
+                                                - Especialização em terapia manual e técnicas osteopáticas- UENP; <br />
+                                                - Especialização em Fisioterapia em Urologia e Obstetrícia - Uninassau;
+                                                <br />
+                                                - Formação em Reeducação Postural Global (RPG) - Instituto SOUCHARD, Posturologia,
+                                                Osteopatia Estrutural, Osteopatia Visceral, Osteopatia Craniana, Osteopatia
+                                                Informativa e Pilates - METACORPUS; <br />
+                                                - Graduada em Fisioterapia - FIR; <br />
+                                            </p>
+                                            <button
+                                                type="button"
+                                                onclick="flipCard('team-card-alice')"
+                                                class="mt-auto btn btn-outline-secondary btn-block mt-3"
+                                            >
+                                                Ver perfil
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-xl-3 col-lg-4 col-md-6 card-team flip-card">
+                                <div class="card flip-card-inner" id="team-card-katia">
+                                    <div class="flip-card-front" style="background-image: url('images/team/katia.jpg')">
+                                        <div class="card-body card-team-body">
+                                            <h4 class="card-title">Kátia Santana</h4>
+                                            <hr />
+                                            <h6 class="card-subtitle card-team-subtitle mb-2 text-muted text-uppercase">
+                                                Fisioterapeuta <br />
+                                                CREFITO PE-6.403
+                                            </h6>
+                                            <button
+                                                type="button"
+                                                onclick="flipCard('team-card-katia')"
+                                                class="btn btn-outline-secondary btn-block mt-3"
+                                            >
+                                                Ver especialidades
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <div class="card-body card-team-body d-flex flex-column">
+                                            <h4 class="card-title">Kátia P. Arruda de Santana</h4>
+                                            <h6 class="card-subtitle card-team-subtitle mb-2 text-muted text-uppercase">
+                                                Fisioterapeuta <br />
+                                                CREFITO PE-6.403
+                                                <hr />
+                                            </h6>
+                                            <p class="card-text text-muted overflow-auto">
+                                                - Graduada em Fisioterapia - UFPE; <br />
+                                                - Graduada em Educação Física - ESEF-UPE; <br />
+                                                - Especialização em Tratamento Neuroevolutivo Conceito Bobath Básico e Baby
+                                                Course;
+                                                <br />
+                                                - NTD Facilitation Course; <br />
+                                                - Curso de Terapia Manual; <br />
+                                                - Curso de Funcional para idosos; <br />
+                                                - Especialização em Esporte Escolar - CEAD-UNB; <br />
+                                                - Educadora Física da Rede Estadual de Ensino - Recife-PE.
+                                            </p>
+                                            <button
+                                                type="button"
+                                                onclick="flipCard('team-card-katia')"
+                                                class="mt-auto btn btn-outline-secondary btn-block mt-3"
+                                            >
+                                                Ver perfil
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-xl-3 col-lg-4 col-md-6 card-team flip-card">
+                                <div class="card flip-card-inner" id="team-card-andrea">
+                                    <div class="flip-card-front" style="background-image: url('images/team/andrea.jpg')">
+                                        <div class="card-body card-team-body">
+                                            <h4 class="card-title">Andréa Correia</h4>
+                                            <hr />
+                                            <h6 class="card-subtitle card-team-subtitle mb-2 text-muted text-uppercase">
+                                                Fonoaudióloga <br />
+                                                CREFONO PE-4-4729
+                                            </h6>
+                                            <button
+                                                type="button"
+                                                onclick="flipCard('team-card-andrea')"
+                                                class="btn btn-outline-secondary btn-block mt-3"
+                                            >
+                                                Ver especialidades
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <div class="card-body card-team-body d-flex flex-column">
+                                            <h4 class="card-title">Andréa Correia de Carvalho</h4>
+                                            <h6 class="card-subtitle card-team-subtitle mb-2 text-muted text-uppercase">
+                                                Fonoaudióloga <br />
+                                                CREFONO PE-4-4729
+                                                <hr />
+                                            </h6>
+                                            <p class="card-text text-muted overflow-auto">
+                                                - Graduada em Fonoaudiólogia - UNICAP-PE; <br />
+                                                - Especializaçao em Motricidade Orofacial - UFPE; <br />
+                                                - Curso no método Therapy Taping (Bandagem) aplicado a fonoaudiólogia.
+                                            </p>
+                                            <button
+                                                type="button"
+                                                onclick="flipCard('team-card-andrea')"
+                                                class="mt-auto btn btn-outline-secondary btn-block mt-3"
+                                            >
+                                                Ver perfil
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-xl-3 col-lg-4 col-md-6 card-team flip-card">
+                                <div class="card flip-card-inner" id="team-card-lais">
+                                    <div class="flip-card-front" style="background-image: url('images/team/lais.jpg')">
+                                        <div class="card-body card-team-body">
+                                            <h4 class="card-title">Laís Hévila</h4>
+                                            <hr />
+                                            <h6 class="card-subtitle card-team-subtitle mb-2 text-muted text-uppercase">
+                                                Terapeuta Ocupacional <br />
+                                                CREFITO PE-14.305
+                                            </h6>
+                                            <button
+                                                type="button"
+                                                onclick="flipCard('team-card-lais')"
+                                                class="btn btn-outline-secondary btn-block mt-3"
+                                            >
+                                                Ver especialidades
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <div class="card-body card-team-body d-flex flex-column">
+                                            <h4 class="card-title">Laís Hévila de Oliveira Gomes Nogueira</h4>
+                                            <h6 class="card-subtitle card-team-subtitle mb-2 text-muted text-uppercase">
+                                                Terapeuta Ocupacional <br />
+                                                CREFITO PE-14.305
+                                                <hr />
+                                            </h6>
+                                            <p class="card-text text-muted overflow-auto">
+                                                - Graduada em Terapia Ocupacional - UNICAP-PE; <br />
+                                                - Curso de Aperfeiçoamento em Autismo; <br />
+                                                - Curso de Capacitação de Cuidadores de Idosos - UNICAP-PE; <br />
+                                                - Curso do Método Bobath no Tratamento da Paralisia Cerebral - FIR;
+                                                <br />
+                                            </p>
+                                            <button
+                                                type="button"
+                                                onclick="flipCard('team-card-lais')"
+                                                class="mt-auto btn btn-outline-secondary btn-block mt-3"
+                                            >
+                                                Ver perfil
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-xl-3 col-lg-4 col-md-6 card-team flip-card">
+                                <div class="card flip-card-inner" id="team-card-cris">
+                                    <div class="flip-card-front" style="background-image: url('images/team/cristiane.jpg')">
+                                        <div class="card-body card-team-body">
+                                            <h4 class="card-title">Cristiane Silva</h4>
+                                            <hr />
+                                            <h6 class="card-subtitle card-team-subtitle mb-2 text-muted text-uppercase">
+                                                Psicologa <br />
+                                                CRP 02/20332
+                                            </h6>
+                                            <button
+                                                type="button"
+                                                onclick="flipCard('team-card-cris')"
+                                                class="btn btn-outline-secondary btn-block mt-3"
+                                            >
+                                                Ver especialidades
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <div class="card-body card-team-body d-flex flex-column">
+                                            <h4 class="card-title">Cristiane Cavalcanti da Silva</h4>
+                                            <h6 class="card-subtitle card-team-subtitle mb-2 text-muted text-uppercase">
+                                                Psicologa - CRP 02/20332
+                                                <hr />
+                                            </h6>
+                                            <p class="card-text text-muted overflow-auto">
+                                                - Graduada em Psicologia - Esuda; <br />
+                                                - Pós-graduação em Terapia de Casal e Família - Faculdade de Ciências Humanas
+                                                Esuda;
+                                                <br />
+                                            </p>
+                                            <button
+                                                type="button"
+                                                onclick="flipCard('team-card-cris')"
+                                                class="mt-auto btn btn-outline-secondary btn-block mt-3"
+                                            >
+                                                Ver perfil
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="section-testimonials" class="section section-testimonials section-bg-dark">
+                <div class="overlay section-testimonials-bg"></div>
+                <div class="section-header relative">
+                    <div class="section-title">Relatos</div>
+                    <div class="section-title-separator"></div>
+                </div>
+                <div class="section-body">
+                    <div class="testimonials-cards d-none">
+                        <div class="testimonials-card">
+                            <div class="testimonials-card-message-container">
+                                <h6 class="testimonials-card-message">
+                                    Essa clinica e maravilhosa pessoas capacitadas excelente você que sente dor nas articulações
+                                    pessoas deficiente você encontra sua melhora la meu filho cade vez mais estar melhor reabilit
+                                    o seu momento sem dor eu recomendo
+                                </h6>
+                            </div>
+                            <div class="testimonials-card-author">
+                                <div class="testimonials-card-author-img">
+                                    <img src="http://graph.facebook.com/100002124343158/picture?width=70&height=70" />
+                                </div>
+                                <h5 class="testimonials-card-author-name">
+                                    <a
+                                        href="https://www.facebook.com/izabel.goncalves.376"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        >Izabel Gonçalves</a
+                                    >
+                                </h5>
+                            </div>
+                        </div>
+                        <div class="testimonials-card">
+                            <div class="testimonials-card-message-container">
+                                <h6 class="testimonials-card-message">
+                                    Tem uma piscina que é o melhor lugar do mundo. <br />
+                                    #amohidroterapia
+                                </h6>
+                            </div>
+                            <div class="testimonials-card-author">
+                                <div class="testimonials-card-author-img">
+                                    <img src="http://graph.facebook.com/100003255650457/picture?width=70&height=70" />
+                                </div>
+                                <h5 class="testimonials-card-author-name">
+                                    <a
+                                        href="https://www.facebook.com/katia.santana.9047"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        >Katia Santana</a
+                                    >
+                                </h5>
+                            </div>
+                        </div>
+                        <div class="testimonials-card">
+                            <div class="testimonials-card-message-container">
+                                <h6 class="testimonials-card-message">
+                                    Muito feliz por ter encontrado esta clínica, Super recomendo!
+                                </h6>
+                            </div>
+                            <div class="testimonials-card-author">
+                                <div class="testimonials-card-author-img">
+                                    <img src="http://graph.facebook.com/100001444576980/picture?width=70&height=70" />
+                                </div>
+                                <h5 class="testimonials-card-author-name">
+                                    <a href="https://www.facebook.com/jarbas.brazil" target="_blank" rel="noopener noreferrer"
+                                        >Jarbas Brazil</a
+                                    >
+                                </h5>
+                            </div>
+                        </div>
+                        <div class="testimonials-card">
+                            <div class="testimonials-card-message-container">
+                                <h6 class="testimonials-card-message">
+                                    Melhor clínica de reabilitação - excelente definição para o trabalho dos profissionais da
+                                    Reabilit.
+                                </h6>
+                            </div>
+                            <div class="testimonials-card-author">
+                                <div class="testimonials-card-author-img">
+                                    <img src="http://graph.facebook.com/100000202563895/picture?width=70&height=70" />
+                                </div>
+                                <h5 class="testimonials-card-author-name">
+                                    <a href="https://www.facebook.com/luciana.acioly" target="_blank" rel="noopener noreferrer"
+                                        >Luciana Acioly</a
+                                    >
+                                </h5>
+                            </div>
+                        </div>
+                        <div class="testimonials-card">
+                            <div class="testimonials-card-message-container">
+                                <h6 class="testimonials-card-message">
+                                    Excelente clínica e ótimos profissionais muito bom mesmo!!!!
+                                </h6>
+                            </div>
+                            <div class="testimonials-card-author">
+                                <div class="testimonials-card-author-img">
+                                    <img src="http://graph.facebook.com/100009450841165/picture?width=70&height=70" />
+                                </div>
+                                <h5 class="testimonials-card-author-name">
+                                    <a href="https://www.facebook.com/valentim166" target="_blank" rel="noopener noreferrer"
+                                        >Marcio Valentim De Andrade</a
+                                    >
+                                </h5>
+                            </div>
+                        </div>
+                        <div class="testimonials-card">
+                            <div class="testimonials-card-message-container">
+                                <h6 class="testimonials-card-message">
+                                    Agradecimento a Fisioterapeuta Silvia excelente profissional !!!
+                                </h6>
+                            </div>
+                            <div class="testimonials-card-author">
+                                <div class="testimonials-card-author-img">
+                                    <img src="http://graph.facebook.com/100002554701838/picture?width=70&height=70" />
+                                </div>
+                                <h5 class="testimonials-card-author-name">
+                                    <a href="https://www.facebook.com/marques.silva.353" target="_blank" rel="noopener noreferrer"
+                                        >Marques Silva</a
+                                    >
+                                </h5>
+                            </div>
+                        </div>
+                        <div class="testimonials-card">
+                            <div class="testimonials-card-message-container">
+                                <h6 class="testimonials-card-message">
+                                    Acho uma clinica excelente trata os pacientes com muita dedicacao e humanismo.
+                                    <br />
+                                    Parece que estamos em casa. <br />
+                                    Abraços <br />
+                                    Marta Souza
+                                </h6>
+                            </div>
+                            <div class="testimonials-card-author">
+                                <div class="testimonials-card-author-img">
+                                    <img src="http://graph.facebook.com/100006564435796/picture?width=70&height=70" />
+                                </div>
+                                <h5 class="testimonials-card-author-name">
+                                    <a
+                                        href="https://www.facebook.com/profile.php?id=100006564435796"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        >Marta Souza</a
+                                    >
+                                </h5>
+                            </div>
+                        </div>
+
+                        <div class="testimonials-card">
+                            <div class="testimonials-card-message-container">
+                                <h6 class="testimonials-card-message">
+                                    Não sou suspeita, porque tive uma melhora considerável ao longo dos últimos meses.
+                                    <br />
+                                    Fiz fisioterapia, faço RPG e Pilates. <br />
+                                    Uma recomendação especial aos profissionais Romero e Alice.
+                                </h6>
+                            </div>
+                            <div class="testimonials-card-author">
+                                <div class="testimonials-card-author-img">
+                                    <img
+                                        src="https://lh3.googleusercontent.com/a-/AN66SAzBvm8XVCVf_2FrCui0eNsUFhaptNUmZrBLKNu6hPg=s60-p-rw-no-il"
+                                    />
+                                </div>
+                                <h5 class="testimonials-card-author-name">
+                                    <a href="https://www.facebook.com/luciana.acioly" target="_blank" rel="noopener noreferrer"
+                                        >Luciana Acioly</a
+                                    >
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <swiper-container
+                        autoplay="true"
+                        slides-per-view="1"
+                        centered-slides="true"
+                        loop="true"
+                        class="testimonials-cards"
+                    >
+                        <swiper-slide class="testimonials-card">
+                            <div class="testimonials-card-message-container">
+                                <h6 class="testimonials-card-message">
+                                    Essa clinica e maravilhosa pessoas capacitadas excelente você que sente dor nas articulações
+                                    pessoas deficiente você encontra sua melhora la meu filho cade vez mais estar melhor reabilit
+                                    o seu momento sem dor eu recomendo
+                                </h6>
+                            </div>
+                            <div class="testimonials-card-author">
+                                <div class="testimonials-card-author-img">
+                                    <img
+                                        src="https://scontent.frec31-1.fna.fbcdn.net/v/t1.6435-9/145458859_3767664109981030_3472431529074896536_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=174925&_nc_ohc=MeQjOMpJ41IAX88jTv5&_nc_ht=scontent.frec31-1.fna&oh=00_AfAd8Xr9q9CC_Um0V8WYhJ3Ov-rubFzyZ4L1kbnzw529RQ&oe=646E0835"
+                                    />
+                                </div>
+                                <h5 class="testimonials-card-author-name">
+                                    <a
+                                        href="https://www.facebook.com/izabel.goncalves.376"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        >Izabel Gonçalves</a
+                                    >
+                                </h5>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide class="testimonials-card">
+                            <div class="testimonials-card-message-container">
+                                <h6 class="testimonials-card-message">
+                                    Melhor clínica de reabilitação - excelente definição para o trabalho dos profissionais da
+                                    Reabilit.
+                                </h6>
+                            </div>
+                            <div class="testimonials-card-author">
+                                <div class="testimonials-card-author-img">
+                                    <img src="images/testimonials/luciana-acioly.jpg" />
+                                </div>
+                                <h5 class="testimonials-card-author-name">
+                                    <a href="https://www.facebook.com/luciana.acioly" target="_blank" rel="noopener noreferrer"
+                                        >Luciana Acioly</a
+                                    >
+                                </h5>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide class="testimonials-card">
+                            <div class="testimonials-card-message-container">
+                                <h6 class="testimonials-card-message">
+                                    Tem uma piscina que é o melhor lugar do mundo. <br />
+                                    #amohidroterapia
+                                </h6>
+                            </div>
+                            <div class="testimonials-card-author">
+                                <div class="testimonials-card-author-img">
+                                    <img src="images/testimonials/katia-santana.jpg" />
+                                </div>
+                                <h5 class="testimonials-card-author-name">
+                                    <a
+                                        href="https://www.facebook.com/katia.santana.9047"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        >Katia Santana</a
+                                    >
+                                </h5>
+                            </div>
+                        </swiper-slide>
+
+                        <swiper-slide class="testimonials-card">
+                            <div class="testimonials-card-message-container">
+                                <h6 class="testimonials-card-message">
+                                    Agradecimento a Fisioterapeuta Silvia excelente profissional !!!
+                                </h6>
+                            </div>
+                            <div class="testimonials-card-author">
+                                <div class="testimonials-card-author-img">
+                                    <img src="images/testimonials/marques-silva.jpg" />
+                                </div>
+                                <h5 class="testimonials-card-author-name">
+                                    <a href="https://www.facebook.com/marques.silva.353" target="_blank" rel="noopener noreferrer"
+                                        >Marques Silva</a
+                                    >
+                                </h5>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide class="testimonials-card">
+                            <div class="testimonials-card-message-container">
+                                <h6 class="testimonials-card-message">
+                                    Não sou suspeita, porque tive uma melhora considerável ao longo dos últimos meses.
+                                    <br />
+                                    Fiz fisioterapia, faço RPG e Pilates. <br />
+                                    Uma recomendação especial aos profissionais Romero e Alice.
+                                </h6>
+                            </div>
+                            <div class="testimonials-card-author">
+                                <div class="testimonials-card-author-img">
+                                    <img
+                                        src="https://lh3.googleusercontent.com/a-/ACB-R5Rn90HQ2aqiQJkOPm3xbIBSaxo1HYoreHz9IYBsbvI=w120-h120-p-rp-mo-br100"
+                                    />
+                                </div>
+                                <h5 class="testimonials-card-author-name">
+                                    <a href="https://www.facebook.com/luciana.acioly" target="_blank" rel="noopener noreferrer"
+                                        >Luciana Acioly</a
+                                    >
+                                </h5>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide class="testimonials-card">
+                            <div class="testimonials-card-message-container">
+                                <h6 class="testimonials-card-message">
+                                    Acho uma clinica excelente trata os pacientes com muita dedicacao e humanismo.
+                                    <br />
+                                    Parece que estamos em casa. <br />
+                                    Abraços <br />
+                                    Marta Souza
+                                </h6>
+                            </div>
+                            <div class="testimonials-card-author">
+                                <div class="testimonials-card-author-img">
+                                    <img
+                                        src="https://scontent.frec31-1.fna.fbcdn.net/v/t1.6435-1/39040435_2236360956592697_6381417109376729088_n.jpg?stp=dst-jpg_p480x480&_nc_cat=103&ccb=1-7&_nc_sid=7206a8&_nc_ohc=dsuAXBep33AAX_VgJc7&_nc_ht=scontent.frec31-1.fna&oh=00_AfAa63-Ku0ENbJk9FwU7ExMZ5a6BPSXUUWdx2XoIxh4hwg&oe=646E0772"
+                                    />
+                                </div>
+                                <h5 class="testimonials-card-author-name">
+                                    <a
+                                        href="https://www.facebook.com/profile.php?id=100006564435796"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        >Marta Souza</a
+                                    >
+                                </h5>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide class="testimonials-card">
+                            <div class="testimonials-card-message-container">
+                                <h6 class="testimonials-card-message">
+                                    Meu filho faz acompanhamento com a fonoaudióloga Dra Andréia, excelente profissional, super
+                                    atenciosa!!!!
+                                </h6>
+                            </div>
+                            <div class="testimonials-card-author">
+                                <div class="testimonials-card-author-img">
+                                    <img
+                                        src="https://lh3.googleusercontent.com/a-/ACB-R5QHZ1N-zWKCh14B6PTibqFL4nyjtEwRzd_EnpOt=w120-h120-p-rp-mo-br100"
+                                    />
+                                </div>
+                                <h5 class="testimonials-card-author-name">
+                                    <a
+                                        href="https://www.google.com/search?q=clinica+reabilit&rlz=1C5GCEM_enBR1042BR1042&oq=clinica+rea&aqs#lrd=0x7ab18fb9e4b664d:0xcffa1db3b8597349,1,,,,"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        Saraly Michelle
+                                    </a>
+                                </h5>
+                            </div>
+                        </swiper-slide>
+                    </swiper-container>
+
+                    <div class="mx-auto" style="width: fit-content; position: relative">
+                        <h6 class="text-center">Relatos retirados do nosso</h6>
+                        <div class="mx-auto" style="width: fit-content; position: relative">
+                            <h4>
+                                <a
+                                    href="https://www.facebook.com/clinicareabilitrecife/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Facebook
+                                </a>
+                                e
+                                <a
+                                    href="https://www.google.com/search?q=clinica+reabilit&rlz=1C5GCEM_enBR1042BR1042&oq=clinica+rea&aqs#lrd=0x7ab18fb9e4b664d:0xcffa1db3b8597349,1,,,,"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Google Business
+                                </a>
+                            </h4>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="section-infra" class="section section-infra">
+                <div class="section-header">
+                    <div class="section-title">Infraestrutura</div>
+                    <div class="section-title-separator"></div>
+                </div>
+                <div class="section-body">
+                    <div class="row">
+                        <div class="infra-images">
+                            <img src="images/infra/land-infra6.jpg" class="w-100" alt="" />
+                            <img src="images/infra/land-ball3.jpg" class="w-100" alt="" />
+                            <img src="images/infra/port-infra2.jpg" class="w-100" alt="" />
+                            <img src="images/infra/land-pedagogia.jpg" class="w-100" alt="" />
+                            <img src="images/infra/land-infra4.jpg" class="w-100" alt="" />
+                            <img src="images/infra/land-fisio.jpg" class="w-100" alt="" />
+
+                            <img src="images/infra/land-ball4.jpg" class="w-100" alt="" />
+                        </div>
+                        <div class="infra-images">
+                            <img src="images/infra/land-fono3.jpg" class="w-100" alt="" />
+                            <img src="images/infra/port-infra5.jpg" class="w-100" alt="" />
+                            <img src="images/infra/land-fisio8.jpg" class="w-100" alt="" />
+                            <!-- <img src="images/infra/port-pool.jpg" class="w-100" alt="" /> -->
+                            <img src="images/infra/port-fisio4.jpg" class="w-100" alt="" />
+                            <img src="images/infra/land-fisio6.jpg" class="w-100" alt="" />
+                            <!-- <img src="images/infra/port-fisio10.jpg" class="w-100" alt="" /> -->
+                        </div>
+                        <div class="infra-images">
+                            <img src="images/infra/land-baby.jpg" class="w-100" alt="" />
+                            <img src="images/infra/land-ball.jpg" class="w-100" alt="" />
+                            <img src="images/infra/port-infra.jpg" class="w-100" alt="" />
+                            <img src="images/infra/land-recepcao.jpg" class="w-100" alt="" />
+                            <img src="images/infra/port-fisio9.jpg" class="w-100" alt="" />
+                            <img src="images/infra/land-ball2.jpg" class="w-100" alt="" />
+                        </div>
+                        <div class="infra-images">
+                            <img src="images/infra/port-fisio7.jpg" class="w-100" alt="" />
+                            <img src="images/infra/land-fono.jpg" class="w-100" alt="" />
+                            <img src="images/infra/land-fisio3.jpg" class="w-100" alt="" />
+                            <img src="images/infra/land-psico.jpg" class="w-100" alt="" />
+                            <img src="images/infra/land-fisio2.jpg" class="w-100" alt="" />
+                            <img src="images/infra/land-infra3.jpg" class="w-100" alt="" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="funny-facts section-separator">
+                <div class="row">
+                    <div class="col-sm-6 col-md-3 fact">
+                        <div class="fact-icon"><i class="far fa-hourglass"></i></div>
+                        <div class="fact-number">
+                            <span class="numscroller" data-min="0" data-max="36" data-delay="1" data-increment="1"> 36 </span>
+                        </div>
+                        <div class="fact-text"><span>Anos de experiência</span></div>
+                    </div>
+                    <div class="col-sm-6 col-md-3 fact">
+                        <div class="fact-icon"><i class="fas fa-user-injured"></i></div>
+                        <div class="fact-number">
+                            <span class="numscroller" data-min="0" data-max="9424" data-delay="0.9" data-increment="50"
+                                >9424</span
+                            >
+                        </div>
+                        <div class="fact-text"><span>Pacientes atendidos</span></div>
+                    </div>
+                    <div class="col-sm-6 col-md-3 fact">
+                        <div class="fact-icon"><i class="fas fa-user-md"></i></div>
+                        <div class="fact-number">
+                            <span class="numscroller" data-min="0" data-max="8" data-delay="2" data-increment="1">8</span>
+                        </div>
+                        <div class="fact-text"><span>Profissionais</span></div>
+                    </div>
+                    <div class="col-sm-6 col-md-3 fact">
+                        <div class="fact-icon"><i class="fas fa-concierge-bell"></i></div>
+                        <div class="fact-number">
+                            <span class="numscroller" data-min="0" data-max="12" data-delay="2" data-increment="1">12</span>
+                        </div>
+                        <div class="fact-text"><span>Serviços oferecidos</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <section id="section-contact" class="section section-contact section-bg-gray">
+                <div class="row">
+                    <div class="col-md-6 hide-if-mobile contact-image-container">
+                        <div class="contact-image"></div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="row justify-content-center">
+                            <div class="col-10 col-lg-8">
+                                <div class="subsection-header mb-4 mt-3 pt-5">
+                                    <div class="section-title">Entre em contato</div>
+                                    <div class="subsection-title-separator"></div>
+                                    <h6 class="text-muted">Assumimos o compromisso de lhe responder em até 1 dia útil.</h6>
+                                </div>
+                                <form @submit.prevent="submitForm">
+                                    <div class="form-group">
+                                        <input
+                                            id="field_name"
+                                            name="field_name"
+                                            placeholder="Seu nome"
+                                            type="text"
+                                            class=""
+                                            v-model="name"
+                                            :disabled="disabled"
+                                        />
+                                        <small id="fieldError_name" class="form-text text-danger" v-if="nameError">
+                                            {{ nameError }}</small
+                                        >
+                                    </div>
+                                    <div class="form-group">
+                                        <input
+                                            id="field_phone"
+                                            name="field_phone"
+                                            placeholder="Seu telefone"
+                                            type="text"
+                                            class=""
+                                            v-maska
+                                            data-maska="(##) ### ## ## ##"
+                                            v-model="phone"
+                                            :disabled="disabled"
+                                        />
+                                        <small id="fieldError_phone" class="form-text text-danger" v-if="phoneError"
+                                            >{{phoneError}}</small
+                                        >
+                                    </div>
+                                    <div class="form-group">
+                                        <input
+                                            id="field_email"
+                                            name="field_email"
+                                            placeholder="Seu email"
+                                            type="text"
+                                            class=""
+                                            v-model="email"
+                                            :disabled="disabled"
+                                        />
+                                        <small id="fieldError_email" class="form-text text-danger" v-if="emailError"
+                                            >{{emailError}}</small
+                                        >
+                                    </div>
+                                    <div class="form-group">
+                                        <textarea
+                                            id="field_message"
+                                            name="field_message"
+                                            placeholder="Dúvidas, sugestões, elogios, reclamações, ..."
+                                            cols="40"
+                                            rows="3"
+                                            class=""
+                                            v-model="message"
+                                            :disabled="disabled"
+                                        ></textarea>
+                                        <small id="fieldError_message" class="form-text text-danger" v-if="messageError"
+                                            >{{ messageError }}</small
+                                        >
+                                    </div>
+                                    <div class="form-group text-center">
+                                        <button
+                                            id="btn-contact-form-submit"
+                                            name="submit"
+                                            type="submit"
+                                            class="btn btn-success btn-block"
+                                            :disabled="disabled"
+                                        >
+                                            <span>{{ disabled ? "Mensagem enviada!": "Enviar"}}</span>
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="section-map" class="section section-map">
+                <div class="map-info-container">
+                    <div class="map-info-details">
+                        <h5 class="map-info-detail-title mb-4">Detalhes</h5>
+                        <address>
+                            <span class="map-info-detail-row">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span class="address-overflow">Rua Doze de Outubro, 117 - Graças</span>
+                            </span>
+                            <span class="map-info-detail-row">
+                                <i class="fas fa-clock"></i> <span>Seg à Sex - 07:30 às 21:00</span>
+                            </span>
+                            <span class="map-info-detail-row">
+                                <i class="fas fa-phone"></i> <a href="tel:+558132412022">(81) 3241-2022</a>
+                            </span>
+                            <span class="map-info-detail-row">
+                                <i class="fas fa-phone"></i> <a href="tel:+558134265514">(81) 3426-5514</a>
+                            </span>
+                            <span class="map-info-detail-row">
+                                <i class="fab fa-whatsapp"></i>
+                                <a href="https://wa.me/558132412022" target="_blank" rel="noopener noreferrer">(81) 3241-2022</a>
+                            </span>
+                            <span class="map-info-detail-row">
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:sleaoefilhos@gmail.com">sleaoefilhos@gmail.com</a>
+                            </span>
+                            <span class="map-info-detail-row">
+                                <i class="fab fa-instagram"></i>
+                                <a href="https://www.instagram.com/clinica_reabilit?igsh=Y2o3YTdiZm52dG93" target="_blank"
+                                    >@clinica_reabilit</a
+                                >
+                            </span>
+                            <span class="map-info-detail-row text-center">
+                                <a
+                                    href="https://www.google.com/maps/dir//CLINICA+REABILIT+-+R.+Doze+de+Outubro,+117+-+Gra%C3%A7as,+Recife+-+PE,+52050-320/@-8.0431761,-34.9015539,17z/data=!4m16!1m6!3m5!1s0x7ab18fb9e4b664d:0xcffa1db3b8597349!2sCLINICA+REABILIT!8m2!3d-8.0431814!4d-34.8993652!4m8!1m0!1m5!1m1!1s0x7ab18fb9e4b664d:0xcffa1db3b8597349!2m2!1d-34.8993652!2d-8.0431814!3e3"
+                                    target="_blank"
+                                    class="btn btn-success btn-block mt-4"
+                                    style="width: 100%"
+                                    rel="noopener noreferrer"
+                                    >Como Chegar</a
+                                >
+                            </span>
+                        </address>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6"></div>
+                </div>
+                <div class="mapouter">
+                    <div class="gmap_canvas">
+                        <iframe
+                            width="100%"
+                            height="560"
+                            id="gmap_canvas"
+                            src="https://maps.google.com/maps?q=Cl%C3%ADnica%20Reabilit,%20Gra%C3%A7as&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                        ></iframe
+                        ><a href="https://embedgooglemap.net/124/"></a><br />
+                        <style>
+                            .mapouter {
+                                position: relative;
+                                text-align: right;
+                                height: 560px;
+                                width: 100%;
+                            }
+                            .gmap_canvas {
+                                overflow: hidden;
+                                background: none !important;
+                                height: 560px;
+                                width: 100%;
+                            }
+                        </style>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- /. container -->
+
+        <footer class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <span class=""
+                            >Copyright &copy; 2019 - 2023 Clínica Reabilit. Criado por
+                            <a href="http://raphael.rdsoares.com" target="_blank" rel="noopener noreferrer">Raphael Soares</a
+                            >.</span
+                        >
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <a
+            href="https://wa.me/558132412022"
+            class="whatsapp-float"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Fale conosco pelo WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <!-- <div id="loadingScreen" style="display: none">
+            <div id="loadingText">Carregando...</div>
+        </div> -->
+
+        <!-- JavaScript at end of body for optimized loading -->
+        <script type="text/javascript" src="../node_modules/jquery/dist/jquery.js"></script>
+        <script type="text/javascript" src="../node_modules/sticky-kit/dist/sticky-kit.js"></script>
+        <script type="module" src="../node_modules/bootstrap/dist/js/bootstrap.js"></script>
+        <script type="text/javascript" src="../node_modules/emailjs-com/dist/email.js"></script>
+        <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+        <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/maska@2/dist/maska.umd.js"></script>
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+
+        <script type="text/javascript" src="js/libs/date-utils.js"></script>
+        <script type="text/javascript" src="js/libs/numscroller.js"></script>
+        <script type="text/javascript" src="js/util.js"></script>
+        <script type="text/javascript" src="js/main.js"></script>
+        <script type="text/javascript" src="js/contact-form.js"></script>
+        <script type="text/javascript" src="js/team.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-element-bundle.min.js"></script>
+        <script>
+            const swiperEl = document.querySelector("swiper-container");
+            Object.assign(swiperEl, {
+                slidesPerView: 2,
+                breakpoints: {
+                    640: {
+                        slidesPerView: 2,
+                    },
+                },
+            });
+            swiperEl.initialize();
+        </script>
+    </body>
+</html>

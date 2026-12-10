@@ -1,0 +1,25 @@
+name: Clínica Reabilit - deploy (live)
+"on":
+    push:
+        branches:
+            - main
+        paths:
+            - "sites/clinica-reabilit/**"
+            - ".github/workflows/clinica-reabilit-deploy.yml"
+jobs:
+    build_and_deploy:
+        runs-on: ubuntu-latest
+        defaults:
+            run:
+                working-directory: sites/clinica-reabilit
+        steps:
+            - uses: actions/checkout@v4
+            - run: npm ci
+            - run: npm run build
+            - uses: FirebaseExtended/action-hosting-deploy@v0
+              with:
+                  repoToken: "${{ secrets.GITHUB_TOKEN }}"
+                  firebaseServiceAccount: "${{ secrets.FIREBASE_SERVICE_ACCOUNT_CLINICA_REABILIT }}"
+                  channelId: live
+                  projectId: clinica-reabilit-website
+                  entryPoint: sites/clinica-reabilit

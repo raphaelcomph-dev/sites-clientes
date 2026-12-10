@@ -1,0 +1,11 @@
+{
+    "version": "0.0.1",
+    "configurations": [
+        {
+            "name": "clinica-reabilit",
+            "runtimeExecutable": "npm",
+            "runtimeArgs": ["--prefix", "sites/clinica-reabilit", "start", "--", "--port", "1234"],
+            "port": 1234
+        }
+    ]
+}

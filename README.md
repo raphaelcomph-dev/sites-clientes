@@ -29,3 +29,11 @@ firebase deploy --only hosting                       # todos
 - [ ] Remover `noindex` e o texto de demonstração
 - [ ] Domínio no CNPJ do cliente; apontar DNS (Console > Hosting > Adicionar domínio personalizado)
 - [ ] Atualizar o link "Website" na ficha do Google do cliente
+
+## Exceção: Clínica Reabilit (`sites/clinica-reabilit`)
+Site em produção em clinicareabilit.com, migrado do repo `clinica-reabilit`. Diferente dos demais:
+- Tem build (Parcel): `npm ci && npm run build` dentro da pasta gera `dist/`.
+- Continua no projeto Firebase próprio `clinica-reabilit-website`, com `firebase.json`/`.firebaserc` dentro da pasta.
+  Para publicar à mão, rode o deploy de dentro dela: `cd sites/clinica-reabilit && firebase deploy --only hosting`.
+- Deploy automático pelos workflows `.github/workflows/clinica-reabilit-*.yml` (só disparam com mudanças na pasta).
+  Precisam do secret `FIREBASE_SERVICE_ACCOUNT_CLINICA_REABILIT` cadastrado neste repo.
