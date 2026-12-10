@@ -1,12 +1,13 @@
-name: Clínica Reabilit - preview (PR)
+name: Clínica Reabilit - preview
 "on":
-    pull_request:
-        paths:
-            - "sites/clinica-reabilit/**"
-            - ".github/workflows/clinica-reabilit-preview.yml"
+    workflow_dispatch:
+        inputs:
+            canal:
+                description: "Nome do canal de preview do Firebase"
+                required: true
+                default: "preview"
 jobs:
     build_and_preview:
-        if: "${{ github.event.pull_request.head.repo.full_name == github.repository }}"
         runs-on: ubuntu-latest
         defaults:
             run:
@@ -19,5 +20,6 @@ jobs:
               with:
                   repoToken: "${{ secrets.GITHUB_TOKEN }}"
                   firebaseServiceAccount: "${{ secrets.FIREBASE_SERVICE_ACCOUNT_CLINICA_REABILIT }}"
+                  channelId: "${{ inputs.canal }}"
                   projectId: clinica-reabilit-website
                   entryPoint: sites/clinica-reabilit

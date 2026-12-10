@@ -15,6 +15,7 @@ firebase target:apply hosting <cliente> <site-id>
 Depois, crie `sites/<cliente>/public/` e adicione um bloco em `firebase.json` com `"target": "<cliente>"`.
 
 ## Publicar
+Nenhum workflow do GitHub roda sozinho neste repo: todo deploy é manual (CLI ou "Run workflow" no Actions).
 ```bash
 firebase deploy --only hosting:lautoservcar          # um cliente
 firebase deploy --only hosting                       # todos
@@ -35,5 +36,5 @@ Site em produção em clinicareabilit.com, migrado do repo `clinica-reabilit`. D
 - Tem build (Parcel): `npm ci && npm run build` dentro da pasta gera `dist/`.
 - Continua no projeto Firebase próprio `clinica-reabilit-website`, com `firebase.json`/`.firebaserc` dentro da pasta.
   Para publicar à mão, rode o deploy de dentro dela: `cd sites/clinica-reabilit && firebase deploy --only hosting`.
-- Deploy automático pelos workflows `.github/workflows/clinica-reabilit-*.yml` (só disparam com mudanças na pasta).
-  Precisam do secret `FIREBASE_SERVICE_ACCOUNT_CLINICA_REABILIT` cadastrado neste repo.
+- Workflows `.github/workflows/clinica-reabilit-*.yml` só rodam por disparo manual (Actions > Run workflow).
+  O de produção só publica a partir da `main`. Precisam do secret `FIREBASE_SERVICE_ACCOUNT_CLINICA_REABILIT` neste repo.
