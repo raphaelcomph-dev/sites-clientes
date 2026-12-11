@@ -7,6 +7,19 @@
 <meta name="description" content="Oficina mecânica em Dois Irmãos, Recife, desde 2012. Motor, suspensão, embreagem, freios e ABS, injeção eletrônica, ar-condicionado, câmbio automático, alinhamento e elétrica. Nota 5,0 no Google.">
 <!-- DEMONSTRAÇÃO: remova a linha abaixo quando o site for para o domínio oficial -->
 <meta name="robots" content="noindex, nofollow">
+<script>
+  const GA_ID = "G-8YWM4QJRML"; // ID de medição do GA4 (G-XXXXXXX); vazio = sem rastreamento
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if (GA_ID) {
+    const s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+    document.head.appendChild(s);
+    gtag("js", new Date());
+    gtag("config", GA_ID);
+  }
+</script>
 <meta property="og:title" content="L. AutoServcar | Confie seu carro a quem entende">
 <meta property="og:description" content="Oficina mecânica em Dois Irmãos, Recife. Nota 5,0 no Google. Agende pelo WhatsApp.">
 <meta property="og:type" content="website">
@@ -24,7 +37,6 @@
   "telephone": "+55-81-98882-3892",
   "foundingDate": "2012-05-21",
   "address": {"@type": "PostalAddress","streetAddress": "Rua Manuel de Medeiros, 102","addressLocality": "Recife","addressRegion": "PE","postalCode": "52171-130","addressCountry": "BR"},
-  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "189"},
   "openingHoursSpecification": [{"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens": "07:30","closes": "17:30"}],
   "sameAs": ["https://www.instagram.com/lautoservcar/"]
 }
@@ -465,7 +477,7 @@
       <div class="confianca">
         <a class="js-google" href="#" target="_blank" rel="noopener">
           <svg><use href="#i-escudo"/></svg>
-          <span><b>5,0 no Google</b><small><span class="estrelas">★★★★★</span> 189 avaliações</small></span>
+          <span><b>5,0 no Google</b><small><span class="estrelas">★★★★★</span> mais de 180 avaliações</small></span>
         </a>
         <div><svg><use href="#i-calendario"/></svg><span><b>Desde 2012</b><small>Mais de 12 anos em Dois Irmãos</small></span></div>
         <div><svg><use href="#i-equipe"/></svg><span><b>Equipe qualificada</b><small>Com o dono presente na oficina</small></span></div>
@@ -488,7 +500,7 @@
           <h2 class="sec-titulo"><span class="faixa"><span>Conheça nossos serviços</span></span></h2>
           <p class="sec-sub">Manutenção preventiva e reparo, do diagnóstico à entrega. Escolha o serviço e agende direto pelo WhatsApp.</p>
         </div>
-        <a class="btn btn-contorno" href="#form-agendar">Não sei o que o carro tem</a>
+        <a class="btn btn-contorno" href="#form-agendar" data-servico-formulario="Não sei o que o carro tem">Não sei o que o carro tem</a>
       </div>
 
       <div class="cards">
@@ -630,7 +642,7 @@
         <div class="numeros">
           <div><b>12+</b><span>anos de oficina</span></div>
           <div><b>5,0</b><span>nota no Google</span></div>
-          <div><b>189</b><span>avaliações de clientes</span></div>
+          <div><b>+180</b><span>avaliações de clientes</span></div>
         </div>
       </div>
     </div>
@@ -665,7 +677,7 @@
           <div class="g" aria-label="Google"><i style="color:#4285F4">G</i><i style="color:#EA4335">o</i><i style="color:#FBBC04">o</i><i style="color:#4285F4">g</i><i style="color:#34A853">l</i><i style="color:#EA4335">e</i></div>
           <b>5,0</b>
           <div class="estrelas" aria-label="5 de 5 estrelas">★★★★★</div>
-          <p>Média de 189 avaliações. 186 delas com 5 estrelas.</p>
+          <p>Média de mais de 180 avaliações.</p>
           <a class="btn btn-laranja js-google" href="#" target="_blank" rel="noopener">Ver no Google</a>
           <div class="temas">
             <h3>O que os clientes destacam</h3>
@@ -823,6 +835,43 @@
     a.target = "_blank"; a.rel = "noopener";
   });
 
+  // Eventos do GA4 para o relatório do cliente. "Ver no Google" (avaliações) e as rotas usam o mesmo link do Maps,
+  // por isso clique_maps leva o "local" para separar os dois no relatório.
+  // Card de serviço dispara clique_servico E clique_whatsapp: só clique_whatsapp é evento principal, então não conta em dobro.
+  const localDoClique = el => {
+    const c = el.closest("#menu-principal,.barra-celular,.wa-flutuante,.infobar,.topo,footer,section");
+    return c ? (c.id || c.classList[0]) : "outro";
+  };
+  document.addEventListener("click", e => {
+    const a = e.target.closest("a");
+    if (!a) return;
+    const local = localDoClique(a);
+    const servico = a.dataset.servico || a.dataset.servicoFormulario;
+    if (servico) gtag("event", "clique_servico", { local, servico });
+    if (a.href.startsWith("https://wa.me/")) gtag("event", "clique_whatsapp", servico ? { local, servico } : { local });
+    else if (a.getAttribute("href") === "#form-agendar") gtag("event", "clique_agendar", { local });
+    else if (a.classList.contains("js-google")) gtag("event", "clique_maps", { local });
+    else if (a.href.includes("instagram.com")) gtag("event", "clique_instagram", { local });
+  });
+
+  // O GA4 proíbe dado pessoal. "Carro" é texto livre: tira placa (ABC1234 / ABC1D23), telefone com ou sem DDD e
+  // separadores, e qualquer número com 5+ dígitos. Dois anos seguidos ("2014 2015") têm o formato de telefone, mas ficam.
+  const PLACA = /\b[a-z]{3}-?\d[a-z0-9]\d{2}\b/gi;
+  const TELEFONE = /(\(?\b\d{2}\)?\s*)?\b9?\d{4}[\s.-]?\d{4}\b/g;
+  const DOIS_ANOS = /^(19|20)\d{2}[\s.-]?(19|20)\d{2}$/;
+  const semDadoPessoal = t => t.replace(PLACA, "")
+    .replace(TELEFONE, m => DOIS_ANOS.test(m.trim()) ? m : "")
+    .replace(/\d{5,}/g, "")
+    .replace(/\s+/g, " ").trim().slice(0, 60);
+
+  // Só o nome do primeiro campo tocado vai ao GA4, nunca o valor.
+  let formularioIniciado = false;
+  document.getElementById("form-agendar").addEventListener("input", e => {
+    if (formularioIniciado) return;
+    formularioIniciado = true;
+    gtag("event", "inicio_formulario", { campo: e.target.name });
+  });
+
   // Quando: "o mais cedo possível" OU dias específicos (um exclui o outro)
   const dias = [...document.querySelectorAll('input[name="dia"]')];
   const chipsDias = document.getElementById("chips-dias");
@@ -853,6 +902,7 @@
     let msg = "Olá! Vim pelo site e gostaria de agendar um serviço.\n\n" +
       "Nome: " + v("nome") + "\nCarro: " + v("carro") + "\nServiço: " + v("servico") + "\n" + quando;
     if (v("obs")) msg += "\nO que está acontecendo: " + v("obs");
+    gtag("event", "envio_formulario", { servico: v("servico"), carro: semDadoPessoal(v("carro")), com_descricao: v("obs") ? "sim" : "nao" });
     abrir(wa(msg));
   });
 
