@@ -11,7 +11,25 @@
   const GA_ID = "G-8YWM4QJRML"; // ID de medição do GA4 (G-XXXXXXX); vazio = sem rastreamento
   window.dataLayer = window.dataLayer || [];
   function gtag(){ dataLayer.push(arguments); }
-  if (GA_ID) {
+
+  // Visitas de quem mantém o site: abrir ?interno=1 marca este navegador e ?interno=0 desmarca. Navegador marcado
+  // não carrega o GA4. Marcar com traffic_type=internal não serviu: o primeiro page_view da visita saía sem a marca
+  // (testado em 11/12/2026). O parâmetro sai da URL para o link não ser compartilhado por engano e marcar o
+  // aparelho de um cliente.
+  let visitaInterna = false;
+  try {
+    const url = new URL(location.href);
+    const pedido = url.searchParams.get("interno");
+    if (pedido === "1") localStorage.setItem("visita_interna", "1");
+    if (pedido === "0") localStorage.removeItem("visita_interna");
+    if (pedido !== null) {
+      url.searchParams.delete("interno");
+      history.replaceState(null, "", url.pathname + url.search + url.hash);
+    }
+    visitaInterna = localStorage.getItem("visita_interna") === "1";
+  } catch (e) {}
+
+  if (GA_ID && !visitaInterna) {
     const s = document.createElement("script");
     s.async = true;
     s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
