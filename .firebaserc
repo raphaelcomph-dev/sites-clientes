@@ -4,7 +4,8 @@
     "sites-clientes-ad2e3": {
       "hosting": {
         "lautoservcar": ["lautoservcar"],
-        "consertticar": ["consertticar"]
+        "consertticar": ["consertticar"],
+        "chalerefugiodoscorais": ["chalerefugiodoscorais"]
       }
     }
   }

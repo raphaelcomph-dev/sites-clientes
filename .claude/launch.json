@@ -12,6 +12,12 @@
             "runtimeExecutable": "python3",
             "runtimeArgs": ["-m", "http.server", "5502", "--bind", "127.0.0.1", "--directory", "sites/consertticar/public"],
             "port": 5502
+        },
+        {
+            "name": "chalerefugiodoscorais",
+            "runtimeExecutable": "python3",
+            "runtimeArgs": ["-m", "http.server", "5503", "--bind", "127.0.0.1", "--directory", "sites/chalerefugiodoscorais/public"],
+            "port": 5503
         }
     ]
 }

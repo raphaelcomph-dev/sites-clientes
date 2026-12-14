@@ -49,3 +49,14 @@ Site em produção em clinicareabilit.com, migrado do repo `clinica-reabilit`. D
   Para publicar à mão, rode o deploy de dentro dela: `cd sites/clinica-reabilit && firebase deploy --only hosting`.
 - Workflows `.github/workflows/clinica-reabilit-*.yml` só rodam por disparo manual (Actions > Run workflow).
   O de produção só publica a partir da `main`. Precisam do secret `FIREBASE_SERVICE_ACCOUNT_CLINICA_REABILIT` neste repo.
+
+## Chalé Refúgio dos Corais (`sites/chalerefugiodoscorais`)
+Site estático, sem build, no mesmo projeto Firebase dos demais (target `chalerefugiodoscorais`). Em produção desde o
+início: não leva `noindex` nem o rodapé de demonstração.
+- **Calendário do formulário de reservas:** lê ao vivo os feeds do Organizi (`<feed>.json`, formato
+  `{ from, busy: [{ start, end }] }`, `end` exclusivo, CORS aberto). As URLs dos feeds ficam na constante `FEEDS`
+  do `index.html`; se o `.json` falhar, o site tenta o `.ics` e, por último, `disponibilidade.json`.
+- **`disponibilidade.json`** é só a cópia de segurança (com `atualizado`). Vale regerar quando o Organizi mudar muito,
+  mas o site não depende dele para funcionar.
+- **Fotos de terceiros:** a foto "A vila de Japaratinga vista do Monte Tabor" é CC BY 2.0. A linha de crédito embaixo
+  da seção Japaratinga precisa ficar enquanto a foto estiver no site.
