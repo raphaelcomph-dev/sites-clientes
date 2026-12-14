@@ -6,6 +6,12 @@
             "runtimeExecutable": "npm",
             "runtimeArgs": ["--prefix", "sites/clinica-reabilit", "start", "--", "--port", "1234"],
             "port": 1234
+        },
+        {
+            "name": "consertticar",
+            "runtimeExecutable": "python3",
+            "runtimeArgs": ["-m", "http.server", "5502", "--bind", "127.0.0.1", "--directory", "sites/consertticar/public"],
+            "port": 5502
         }
     ]
 }

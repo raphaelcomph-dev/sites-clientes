@@ -2,7 +2,10 @@
   "projects": { "default": "sites-clientes-ad2e3" },
   "targets": {
     "sites-clientes-ad2e3": {
-      "hosting": { "lautoservcar": ["lautoservcar"] }
+      "hosting": {
+        "lautoservcar": ["lautoservcar"],
+        "consertticar": ["consertticar"]
+      }
     }
   }
 }

@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ConserttiCar | Oficina mecânica em Boa Viagem, Recife</title>
+<meta name="description" content="Oficina mecânica em Boa Viagem, Recife, desde 2017. Troca de óleo, revisão, freios, suspensão, injeção eletrônica, ar-condicionado e manutenção de frotas. Nota 4,8 no Google. Agende pelo WhatsApp.">
+<!-- DEMONSTRAÇÃO: remova a linha abaixo quando o site for para o domínio oficial -->
+<meta name="robots" content="noindex, nofollow">
+<script>
+    const GA_ID = ""; // GA4 measurement ID (G-XXXXXXX); empty disables tracking
+
+    // ?interno=1 marks this browser as the maintainer's and ?interno=0 unmarks it; marked browsers never load GA4.
+    // The parameter is stripped from the URL so a shared link can't mark a customer's device by mistake.
+    let visitaInterna = false;
+    try {
+        const url = new URL(location.href);
+        const pedido = url.searchParams.get("interno");
+        if (pedido === "1") localStorage.setItem("visita_interna", "1");
+        if (pedido === "0") localStorage.removeItem("visita_interna");
+        if (pedido !== null) {
+            url.searchParams.delete("interno");
+            history.replaceState(null, "", url.pathname + url.search + url.hash);
+        }
+        visitaInterna = localStorage.getItem("visita_interna") === "1";
+    } catch (e) {}
+
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    if (GA_ID && !visitaInterna) {
+        const s = document.createElement("script");
+        s.async = true;
+        s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+        document.head.appendChild(s);
+        gtag("js", new Date());
+        gtag("config", GA_ID);
+    }
+</script>
+<meta property="og:title" content="ConserttiCar | Confiança de quem entende de carro">
+<meta property="og:description" content="Oficina mecânica em Boa Viagem, Recife, desde 2017. Nota 4,8 no Google. Agende pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<!-- Crawlers need an absolute URL: update it when the site moves to the official domain -->
+<meta property="og:image" content="https://consertticar.web.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0B0C'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='38' font-weight='700' fill='white'%3EC%3C/text%3E%3Crect x='13' y='50' width='38' height='4' rx='2' fill='%23D7142E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "ConserttiCar Centro Automotivo",
+    "slogan": "Movendo você desde 2017",
+    "telephone": "+55-81-99376-4925",
+    "foundingDate": "2017",
+    "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Vinte de Janeiro, 416",
+        "addressLocality": "Recife",
+        "addressRegion": "PE",
+        "postalCode": "51030-160",
+        "addressCountry": "BR"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": -8.1372155, "longitude": -34.9142581 },
+    "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "17:30" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "12:00" }
+    ],
+    "sameAs": ["https://www.instagram.com/consertticarcentroautomotivo/"]
+}
+</script>
+<style>
+    :root {
+        --preto: #0B0B0C; --carvao: #141416; --grafite: #1D1D20; --linha: #2A2A2E;
+        --cinza: #A6A6AD; --prata: #CFD0D4; --gelo: #F3F3F1; --branco: #FFFFFF;
+        --tinta: #111113; --tinta-2: #4B4B52; --tinta-3: #7A7A81; --linha-clara: #DCDCD8;
+        --vermelho: #D7142E; --vermelho-vivo: #F0233F; --vermelho-escuro: #A30D22; --vermelho-claro: #FF5A6E;
+        --wa: #25D366;
+        --largura: 1200px;
+        --marca: "Cinzel", "Trajan Pro", Georgia, serif;
+        /* Tire-tread chevrons, the texture behind the shop's older Instagram posts */
+        --pneu: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cpath d='M0 14 28 0l28 14M0 42l28-14 28 14' fill='none' stroke='white' stroke-opacity='.04' stroke-width='8'/%3E%3C/svg%3E");
+        --pneu-escuro: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cpath d='M0 18 36 0l36 18M0 54l36-18 36 18' fill='none' stroke='black' stroke-opacity='.07' stroke-width='10'/%3E%3C/svg%3E");
+        /* Checkered flag, from the bio's "Movendo você desde 2017" */
+        --quadriculado: conic-gradient(#fff 25%, #111 0 50%, #fff 0 75%, #111 0) 0 0 / 12px 12px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+    body {
+        margin: 0; font-family: "Montserrat", system-ui, sans-serif; font-size: 1rem; line-height: 1.6;
+        color: var(--branco); background: var(--preto); -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    button, input, select, textarea { font: inherit; }
+    :focus-visible { outline: 3px solid var(--vermelho-vivo); outline-offset: 3px; }
+    .wrap { max-width: var(--largura); margin: 0 auto; padding: 0 20px; }
+    h1, h2, h3 { font-weight: 900; line-height: 1.04; margin: 0; letter-spacing: -.02em; }
+    .vermelho { color: var(--vermelho-vivo); }
+    .sec { padding: 100px 0; }
+    .sec-titulo { font-size: clamp(2.1rem, 4.6vw, 3.4rem); }
+    .sec-sub { color: var(--cinza); max-width: 58ch; margin: 16px 0 0; font-size: 1.04rem; }
+    .claro { background: var(--gelo); color: var(--tinta); }
+    .claro .sec-sub { color: var(--tinta-2); }
+    .claro .vermelho { color: var(--vermelho); }
+    @media (max-width: 760px) { .sec { padding: 72px 0; } }
+
+    /* Stacked tags: the red/white labels used in the shop's posts */
+    .etiquetas { display: inline-flex; flex-direction: column; align-items: flex-start; transform: rotate(-2deg); transform-origin: left center; }
+    .etiqueta { display: inline-block; background: var(--vermelho); color: var(--branco); font-weight: 600; font-size: .95rem; line-height: 1.25; padding: .3em .7em; }
+    .etiqueta.branca { background: var(--branco); color: var(--vermelho); margin-left: .9em; }
+    .etiqueta.preta { background: var(--tinta); color: var(--branco); margin-left: .9em; }
+
+    /* Buttons */
+    .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: .55em; font-weight: 800; font-size: 1rem;
+        letter-spacing: .01em; line-height: 1.1; text-decoration: none; padding: .95em 1.4em; border: 2px solid transparent;
+        border-radius: 6px; cursor: pointer; transition: background .15s, border-color .15s, color .15s, transform .15s;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn svg { width: 1.25em; height: 1.25em; flex: none; }
+    .btn-vermelho { background: var(--vermelho); color: var(--branco); }
+    .btn-vermelho:hover { background: var(--vermelho-vivo); }
+    .btn-contorno { border-color: rgba(255, 255, 255, .5); color: var(--branco); background: transparent; }
+    .btn-contorno:hover { border-color: var(--branco); background: rgba(255, 255, 255, .07); }
+    .btn-preto { background: var(--preto); color: var(--branco); }
+    .btn-preto:hover { background: #000; }
+    .btn-wa { background: var(--wa); color: #06260F; }
+    .btn-wa:hover { background: #3BE07A; }
+    .btn-branco { background: var(--branco); color: var(--tinta); }
+    .btn-branco:hover { background: var(--gelo); }
+    @media (max-width: 520px) { main .btn { width: 100%; } }
+
+    /* Brand lockup */
+    .marca { display: inline-flex; flex-direction: column; align-items: center; text-decoration: none; line-height: 1; }
+    .marca img { width: 128px; height: auto; }
+    .marca .nome { font-family: var(--marca); font-weight: 700; font-size: 1.28rem; letter-spacing: .07em; margin-top: 3px; }
+    .marca .sub { font-family: var(--marca); font-weight: 600; font-size: .52rem; letter-spacing: .3em; color: var(--prata); margin-top: 4px; }
+
+    /* Info bar */
+    .infobar { background: var(--carvao); border-bottom: 1px solid var(--linha); font-size: .8rem; font-weight: 600; color: #D4D4D8; }
+    .infobar .wrap { display: flex; justify-content: space-between; align-items: center; gap: 6px 20px; min-height: 38px; }
+    .infobar a, .infobar span { display: inline-flex; align-items: center; gap: 7px; text-decoration: none; }
+    .infobar a:hover { color: var(--branco); }
+    .infobar .grupo { display: flex; gap: 26px; }
+    .infobar svg { width: 15px; height: 15px; flex: none; color: var(--vermelho-claro); }
+    @media (max-width: 860px) {
+        .infobar { font-size: .72rem; }
+        .infobar .wrap { justify-content: center; padding-top: 7px; padding-bottom: 7px; min-height: 0; }
+        .infobar .grupo { flex-wrap: wrap; justify-content: center; gap: 2px 16px; }
+        .infobar .insta { display: none; }
+    }
+
+    /* Header */
+    .topo { position: sticky; top: 0; z-index: 40; background: rgba(11, 11, 12, .94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--linha); }
+    .topo .wrap { display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 80px; }
+    .topo nav { display: flex; gap: 30px; font-weight: 600; font-size: .9rem; }
+    .topo nav a { text-decoration: none; color: #D2D2D6; padding: 6px 0; border-bottom: 2px solid transparent; }
+    .topo nav a:hover { color: var(--branco); border-color: rgba(215, 20, 46, .5); }
+    .topo nav a.ativo { color: var(--branco); border-color: var(--vermelho); }
+    .topo .direita { display: flex; align-items: center; gap: 20px; }
+    .topo .fone { display: flex; align-items: center; gap: 10px; text-decoration: none; line-height: 1.2; }
+    .topo .fone svg { width: 30px; height: 30px; color: var(--wa); }
+    .topo .fone small { display: block; color: var(--cinza); font-size: .7rem; font-weight: 600; }
+    .topo .fone b { font-size: 1.08rem; font-weight: 800; letter-spacing: .01em; }
+    .topo .btn { padding: .8em 1.15em; }
+    @media (max-width: 1100px) { .topo .fone { display: none; } }
+    .menu-btn, .menu-extra { display: none; }
+    @media (max-width: 860px) {
+        .topo { backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--preto); }
+        .topo .wrap { min-height: 66px; }
+        .topo .marca img { width: 100px; }
+        .topo .marca .nome { font-size: 1.02rem; }
+        .topo .marca .sub { font-size: .44rem; }
+        .topo .direita { gap: 10px; }
+        .topo .btn-topo { font-size: .9rem; padding: .72em .9em; }
+        .menu-btn {
+            display: flex; flex-direction: column; justify-content: center; gap: 5px; width: 46px; height: 46px; padding: 0 11px;
+            background: transparent; border: 1px solid #3A3A3F; border-radius: 6px; cursor: pointer;
+        }
+        .menu-btn span { display: block; height: 2px; background: var(--branco); border-radius: 2px; transition: transform .2s, opacity .2s; }
+        .topo.aberto .menu-btn { border-color: var(--vermelho); }
+        .topo.aberto .menu-btn span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+        .topo.aberto .menu-btn span:nth-child(2) { opacity: 0; }
+        .topo.aberto .menu-btn span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+        .topo nav {
+            display: none; position: fixed; left: 0; right: 0; bottom: 0; top: var(--menu-topo, 66px); z-index: 60; flex-direction: column; gap: 0;
+            background: var(--preto); padding: 8px 20px calc(24px + env(safe-area-inset-bottom)); overflow-y: auto; overscroll-behavior: contain;
+            border-top: 3px solid var(--vermelho);
+        }
+        .topo.aberto nav { display: flex; }
+        .topo nav .nav-link {
+            font-weight: 800; font-size: 1.5rem; letter-spacing: -.01em; color: #E6E6E9; padding: 16px 0 14px 14px;
+            border-bottom: 1px solid var(--linha); border-left: 4px solid transparent;
+        }
+        .topo nav .nav-link:hover { border-color: var(--linha); border-left-color: rgba(215, 20, 46, .5); }
+        .topo nav .nav-link.ativo { color: var(--vermelho-claro); border-color: var(--linha); border-left-color: var(--vermelho); }
+        .menu-extra { display: grid; gap: 10px; margin-top: 24px; }
+        .menu-extra .btn { width: 100%; font-size: 1.05rem; }
+        /* Undo the ".topo nav a" link underline, which outranks .btn on padding and border */
+        .topo nav .menu-extra .btn { padding: .95em 1.2em; border: 2px solid transparent; color: var(--branco); }
+        .topo nav .menu-extra .btn-contorno { border-color: rgba(255, 255, 255, .5); }
+        .status-menu { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: .86rem; font-weight: 600; color: #DADADD; margin-bottom: 6px; }
+        body.menu-aberto .barra-celular { display: none; }
+    }
+
+    /* Hero */
+    .abertura { position: relative; overflow: hidden; background: radial-gradient(55% 60% at 76% 58%, rgba(215, 20, 46, .2), transparent 70%), var(--preto); }
+    .abertura::before {
+        content: ""; position: absolute; inset: 0; background: var(--pneu);
+        -webkit-mask-image: linear-gradient(100deg, transparent 30%, #000 75%); mask-image: linear-gradient(100deg, transparent 30%, #000 75%);
+    }
+    .abertura .conteudo { position: relative; padding-top: 64px; padding-bottom: 80px; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 40px; align-items: center; }
+    .abertura .etiquetas { margin-bottom: 26px; }
+    .abertura h1 { font-size: clamp(2.6rem, 5.2vw, 4.5rem); }
+    .abertura .resumo { font-size: 1.08rem; color: #D6D6DA; max-width: 48ch; margin: 22px 0 30px; }
+    .abertura .acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+    .status {
+        display: inline-flex; align-items: center; gap: 10px; font-weight: 600; font-size: .9rem; color: #E6E6E9;
+        background: rgba(255, 255, 255, .04); padding: 8px 15px 8px 12px; border-radius: 40px; border: 1px solid var(--linha);
+    }
+    .luz { width: 11px; height: 11px; border-radius: 50%; background: #888; flex: none; }
+    .js-status.aberto .luz { background: var(--wa); box-shadow: 0 0 0 4px rgba(37, 211, 102, .22); }
+    .js-status.fechado .luz { background: var(--vermelho); box-shadow: 0 0 0 4px rgba(215, 20, 46, .3); }
+
+    /* Showroom: the logo's car with a floor reflection and wind lines */
+    .vitrine { position: relative; padding: 70px 0 10px; }
+    .vitrine .carro { position: relative; z-index: 1; width: 100%; height: auto; filter: drop-shadow(0 0 26px rgba(255, 255, 255, .12)); }
+    .vitrine .reflexo {
+        position: relative; width: 100%; height: auto; margin-top: 6px; transform: scaleY(-1); opacity: .22;
+        -webkit-mask-image: linear-gradient(to top, #000 0%, transparent 55%); mask-image: linear-gradient(to top, #000 0%, transparent 55%);
+    }
+    .vitrine::after {
+        content: ""; position: absolute; left: 6%; right: 2%; bottom: 14%; height: 38%;
+        background: radial-gradient(50% 50% at 50% 50%, rgba(215, 20, 46, .45), transparent 70%); filter: blur(10px);
+    }
+    .vento { position: absolute; left: -8%; top: 42%; width: 50%; height: 40%; z-index: 0; pointer-events: none; }
+    .vento span {
+        position: absolute; left: 0; height: 2px; border-radius: 2px; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .55));
+        animation: vento 2.8s linear infinite; opacity: 0;
+    }
+    .vento span:nth-child(1) { top: 0; width: 70%; }
+    .vento span:nth-child(2) { top: 34%; width: 52%; animation-delay: .9s; }
+    .vento span:nth-child(3) { top: 66%; width: 64%; animation-delay: 1.7s; }
+    @keyframes vento { 0% { transform: translateX(60px); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateX(-90px); opacity: 0; } }
+    .selo-google {
+        position: absolute; z-index: 2; right: 0; top: 0; display: flex; align-items: center; gap: 14px; text-decoration: none;
+        background: var(--branco); color: var(--preto); border-radius: 10px; padding: 12px 18px 12px 14px;
+        box-shadow: 0 18px 40px -16px rgba(0, 0, 0, .8); transform: rotate(2deg); transition: transform .2s;
+    }
+    .selo-google:hover { transform: rotate(0deg) scale(1.03); }
+    .selo-google .g { width: 38px; height: 38px; flex: none; }
+    .selo-google b { display: block; font-size: 1.7rem; font-weight: 900; line-height: 1; letter-spacing: -.02em; }
+    .selo-google .estrelas { color: #F5A800; font-size: .95rem; letter-spacing: 2px; margin-left: 4px; }
+    .selo-google small { display: block; font-size: .76rem; font-weight: 600; color: #55555C; margin-top: 3px; }
+    @media (max-width: 900px) {
+        .abertura .conteudo { padding-top: 40px; padding-bottom: 56px; }
+        .hero-grid { grid-template-columns: 1fr; gap: 10px; }
+        .texto { text-align: center; }
+        .abertura .etiquetas { transform-origin: center; }
+        .abertura .resumo { margin-left: auto; margin-right: auto; }
+        .abertura .acoes { justify-content: center; }
+        .vitrine { max-width: 560px; margin: 10px auto 0; padding: 96px 0 0; }
+        .vitrine .reflexo { margin-bottom: -14%; }
+        .selo-google { right: 50%; transform: translateX(50%) rotate(2deg); }
+        .selo-google small { white-space: nowrap; }
+        .selo-google:hover { transform: translateX(50%) rotate(0deg); }
+    }
+
+    /* Figures band: each figure on a Mercosul license plate */
+    .painel { position: relative; background: var(--carvao); border-top: 1px solid var(--linha); }
+    .painel::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 12px; background: var(--quadriculado); opacity: .9; }
+    .placas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; padding-top: 66px; padding-bottom: 56px; }
+    .placa-item { display: flex; flex-direction: column; align-items: center; text-align: center; text-decoration: none; color: inherit; }
+    .placa {
+        width: 100%; max-width: 240px; aspect-ratio: 3.08 / 1; display: flex; flex-direction: column; overflow: hidden;
+        background: #fff; color: #151515; border: 3px solid #1A1A1A; border-radius: 9px;
+        box-shadow: 0 18px 30px -16px rgba(0, 0, 0, .9); transform: rotate(-1.5deg); transition: transform .2s;
+    }
+    .placa-item:nth-child(even) .placa { transform: rotate(1.5deg); }
+    a.placa-item:hover .placa { transform: translateY(-4px) rotate(0deg); }
+    .placa .br {
+        position: relative; flex: none; height: 27%; display: flex; align-items: center; justify-content: center; padding-left: .34em;
+        background: #1D4AA7; color: #fff; font-size: .6rem; font-weight: 800; letter-spacing: .34em; text-transform: uppercase;
+    }
+    .placa .br::before {
+        content: ""; position: absolute; left: 7px; top: 50%; width: 12px; height: 12px; transform: translateY(-50%);
+        border-radius: 50%; border: 1.5px solid rgba(255, 255, 255, .85);
+    }
+    .placa .br::after {
+        content: ""; position: absolute; right: 7px; top: 50%; width: 17px; height: 12px; transform: translateY(-50%);
+        background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 14'%3E%3Crect width='20' height='14' fill='%23009C3B'/%3E%3Cpath d='M10 1.6 18.4 7 10 12.4 1.6 7z' fill='%23FFDF00'/%3E%3Ccircle cx='10' cy='7' r='3.1' fill='%23002776'/%3E%3C/svg%3E") center / contain no-repeat;
+    }
+    .placa b { flex: 1; display: flex; align-items: center; justify-content: center; padding-top: 2px; font-size: clamp(1.6rem, 2.8vw, 2.35rem); font-weight: 900; letter-spacing: .08em; line-height: 1; text-transform: uppercase; }
+    .placa-item .legenda { display: block; max-width: 24ch; margin-top: 18px; color: var(--cinza); font-size: .88rem; font-weight: 500; }
+    @media (max-width: 860px) {
+        .placas { grid-template-columns: 1fr 1fr; gap: 38px 18px; padding-top: 56px; padding-bottom: 48px; }
+        .placa b { font-size: 1.45rem; }
+        .placa .br { font-size: .48rem; }
+        .placa .br::before { width: 9px; height: 9px; left: 5px; }
+        .placa .br::after { width: 13px; height: 9px; right: 5px; }
+        .placa-item .legenda { font-size: .8rem; margin-top: 14px; }
+    }
+
+    /* Services: the logo's car as a clickable diagram, then a numbered catalogue */
+    .servicos .cab { text-align: center; }
+    .servicos .cab .sec-sub { margin-left: auto; margin-right: auto; }
+    .servicos .etiquetas { margin-bottom: 20px; transform-origin: center; }
+    .diagrama { position: relative; max-width: 940px; margin: 26px auto 0; padding: 64px 0 70px; }
+    .diagrama .carro { position: relative; z-index: 1; width: 100%; height: auto; }
+    .diagrama::after {
+        content: ""; position: absolute; left: 8%; right: 6%; bottom: 52px; height: 40px;
+        background: radial-gradient(closest-side, rgba(0, 0, 0, .2), transparent); filter: blur(4px);
+    }
+    .diagrama .area { position: absolute; left: 0; right: 0; top: 64px; bottom: 70px; z-index: 2; }
+    .ponto { position: absolute; left: var(--x); top: var(--y); width: 0; height: 0; text-decoration: none; }
+    .ponto::before {
+        content: ""; position: absolute; left: -9px; top: -9px; width: 18px; height: 18px; border-radius: 50%; background: var(--vermelho);
+        box-shadow: 0 0 0 4px #fff, 0 6px 14px -4px rgba(0, 0, 0, .5);
+    }
+    .ponto::after {
+        content: ""; position: absolute; left: -9px; top: -9px; width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--vermelho);
+        animation: pulso 2.2s ease-out infinite;
+    }
+    @keyframes pulso { from { transform: scale(1); opacity: .9; } to { transform: scale(2.8); opacity: 0; } }
+    .ponto .rotulo {
+        position: absolute; left: 0; top: 0; white-space: nowrap; background: var(--tinta); color: #fff; font-weight: 700; font-size: .84rem;
+        padding: .5em .95em; border-radius: 999px; transform: translate(-50%, calc(-100% - 24px)); transition: background .15s;
+    }
+    .ponto .rotulo::after { content: ""; position: absolute; left: 50%; top: 100%; width: 2px; height: 15px; background: inherit; transform: translateX(-1px); }
+    .ponto.abaixo .rotulo { transform: translate(-50%, 24px); }
+    .ponto.abaixo .rotulo::after { top: auto; bottom: 100%; }
+    .ponto.esq .rotulo { transform: translate(-22px, calc(-100% - 24px)); }
+    .ponto.esq .rotulo::after { left: 22px; }
+    .ponto.dir .rotulo { transform: translate(calc(-100% + 22px), calc(-100% - 24px)); }
+    .ponto.dir .rotulo::after { left: auto; right: 21px; }
+    .ponto:hover .rotulo, .ponto:focus-visible .rotulo { background: var(--vermelho); }
+    .dica-diagrama { margin: -40px 0 0; text-align: center; font-size: .88rem; color: var(--tinta-3); }
+    .catalogo { list-style: none; margin: 56px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 36px; counter-reset: s; }
+    .catalogo li { counter-increment: s; display: grid; grid-template-columns: 44px 1fr; align-content: start; gap: 4px 10px; padding: 20px 0 22px; border-top: 2px solid var(--tinta); }
+    .catalogo li::before { content: counter(s, decimal-leading-zero); grid-row: span 3; font-weight: 900; font-size: 1.05rem; color: var(--vermelho); line-height: 1.4; }
+    .catalogo h3 { font-size: 1.12rem; font-weight: 800; letter-spacing: -.01em; line-height: 1.3; }
+    .catalogo p { margin: 0; color: var(--tinta-2); font-size: .9rem; line-height: 1.5; }
+    .catalogo a { justify-self: start; margin-top: 6px; font-weight: 700; font-size: .86rem; color: var(--vermelho); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+    .catalogo a:hover { color: var(--tinta); }
+    .catalogo a svg { width: 16px; height: 16px; }
+    @media (max-width: 960px) { .catalogo { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) {
+        /* Two compact columns: on a phone the descriptions would make twelve rows of scrolling */
+        .catalogo { column-gap: 16px; margin-top: 40px; }
+        .catalogo li { grid-template-columns: 1fr; padding: 14px 0 16px; }
+        .catalogo li::before { grid-row: auto; font-size: .9rem; }
+        .catalogo h3 { font-size: 1rem; }
+        .catalogo p { display: none; }
+        .diagrama { padding: 52px 0 58px; margin-top: 10px; }
+        .diagrama .area { top: 52px; bottom: 58px; }
+        .diagrama::after { bottom: 44px; }
+        .ponto::before, .ponto::after { left: -7px; top: -7px; width: 14px; height: 14px; }
+        .ponto .rotulo { font-size: .66rem; padding: .45em .7em; transform: translate(-50%, calc(-100% - 16px)); }
+        .ponto .rotulo::after { height: 8px; }
+        .ponto.abaixo .rotulo { transform: translate(-50%, 16px); }
+        .ponto.esq .rotulo { transform: translate(-14px, calc(-100% - 16px)); }
+        .ponto.esq .rotulo::after { left: 14px; }
+        .ponto.dir .rotulo { transform: translate(calc(-100% + 14px), calc(-100% - 16px)); }
+        .ponto.dir .rotulo::after { right: 13px; }
+        .dica-diagrama { margin-top: -30px; }
+    }
+
+    /* Oil change highlight */
+    .oleo { position: relative; background: var(--vermelho); overflow: hidden; }
+    .oleo::before { content: ""; position: absolute; inset: 0; background: var(--pneu-escuro); }
+    .oleo .wrap { position: relative; display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: center; padding-top: 64px; padding-bottom: 64px; }
+    .oleo .etiquetas .etiqueta { background: var(--preto); }
+    .oleo .etiquetas .etiqueta.branca { background: var(--branco); color: var(--vermelho); }
+    .oleo h2 { font-size: clamp(1.9rem, 3.6vw, 2.7rem); margin-top: 22px; }
+    .oleo p { margin: 14px 0 0; font-weight: 500; font-size: 1.05rem; max-width: 50ch; }
+    .oleo .acoes { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 12px; }
+    .cupom { background: var(--preto); border-radius: 12px; padding: 28px; position: relative; border: 2px dashed rgba(255, 255, 255, .28); transform: rotate(1.5deg); }
+    .cupom svg { width: 44px; height: 44px; color: var(--vermelho-claro); }
+    .cupom b { display: block; font-size: 1.5rem; font-weight: 900; line-height: 1.1; margin-top: 12px; }
+    .cupom span { display: block; color: var(--cinza); margin-top: 8px; font-size: .95rem; }
+    .cupom a { display: inline-flex; margin-top: 18px; font-weight: 800; color: var(--vermelho-claro); text-decoration: none; align-items: center; gap: 6px; }
+    .cupom a:hover { color: var(--branco); }
+    .cupom a svg { width: 18px; height: 18px; color: currentColor; }
+    @media (max-width: 860px) { .oleo .wrap { grid-template-columns: 1fr; } .cupom { transform: none; } }
+
+    /* Fleets */
+    .frotas .grade { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+    .frotas .sec-titulo { margin-top: 18px; }
+    .frotas ul { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 14px; }
+    .frotas li { display: flex; gap: 12px; align-items: flex-start; font-weight: 600; color: #26262A; }
+    .frotas li svg { width: 24px; height: 24px; flex: none; color: var(--vermelho); }
+    .frotas .btn { margin-top: 30px; }
+    .painel-frota { position: relative; margin: 0; background: var(--preto); color: var(--branco); border-radius: 14px; padding: 36px 32px; overflow: hidden; }
+    .painel-frota::before { content: ""; position: absolute; inset: 0; background: var(--pneu); opacity: .9; }
+    .painel-frota > * { position: relative; }
+    .painel-frota .van { width: 72px; height: 72px; color: var(--vermelho-claro); }
+    .painel-frota blockquote { margin: 18px 0 0; font-size: 1.3rem; font-weight: 700; line-height: 1.4; }
+    .painel-frota cite { display: flex; align-items: center; gap: 8px; margin-top: 16px; font-style: normal; color: var(--cinza); font-size: .88rem; font-weight: 600; }
+    .painel-frota cite .estrelas { color: #F5A800; letter-spacing: 2px; }
+    @media (max-width: 900px) { .frotas .grade { grid-template-columns: 1fr; gap: 44px; } }
+
+    /* Scheduling: intro column + the work order sheet */
+    .agendar { background: var(--carvao); position: relative; overflow: hidden; }
+    .agendar .grade { display: grid; grid-template-columns: .85fr 1.15fr; gap: 56px; align-items: start; }
+    .agendar .intro { position: sticky; top: 110px; }
+    .agendar .sec-titulo { font-size: clamp(2rem, 3.8vw, 3rem); }
+    .passos { list-style: none; margin: 30px 0 0; padding: 0; display: grid; gap: 18px; counter-reset: p; }
+    .passos li { counter-increment: p; display: flex; gap: 16px; align-items: flex-start; color: #E2E2E5; }
+    .passos li::before {
+        content: counter(p); flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--vermelho);
+        display: flex; align-items: center; justify-content: center; font-weight: 900;
+    }
+    .passos b { display: block; color: var(--branco); }
+    .passos span { color: var(--cinza); font-size: .92rem; }
+    .endereco-mini { display: flex; gap: 14px; align-items: center; margin-top: 34px; padding: 18px 20px; border: 1px solid var(--linha); border-radius: 10px; text-decoration: none; }
+    .endereco-mini:hover { border-color: var(--vermelho); }
+    .endereco-mini svg { width: 30px; height: 30px; flex: none; color: var(--vermelho-claro); }
+    .endereco-mini b { display: block; }
+    .endereco-mini small { color: var(--cinza); }
+
+    /* The sheet: paper with binder holes, a checklist and lined fields */
+    .folha { position: relative; background: var(--branco); color: var(--tinta); border-radius: 8px; padding: 0 0 0 44px; box-shadow: 0 40px 70px -30px rgba(0, 0, 0, .8); }
+    .folha::before {
+        content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 44px; border-right: 2px solid rgba(215, 20, 46, .3);
+        background: radial-gradient(circle at 22px 50%, var(--carvao) 0 7px, transparent 8px) 0 0 / 44px 58px repeat-y;
+    }
+    .folha-cab { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; padding: 24px 28px 18px; border-bottom: 2px solid var(--tinta); }
+    .folha-cab h3 { font-size: 1.45rem; text-transform: uppercase; letter-spacing: .01em; }
+    .folha-cab .meta { display: flex; gap: 18px; font-size: .8rem; color: var(--tinta-2); }
+    .folha-cab .meta b { color: var(--tinta); }
+    .folha-corpo { padding: 0 28px 28px; }
+    /* Spacing goes on margin: a fieldset's legend sits on its top edge and ignores padding-top */
+    .bloco { border: 0; margin: 30px 0 0; padding: 0; min-width: 0; }
+    .bloco > legend, .bloco > h4 { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; padding: 0; font-size: .74rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--tinta-2); }
+    .bloco i { font-style: normal; width: 22px; height: 22px; border-radius: 50%; background: var(--vermelho); color: #fff; display: inline-flex; align-items: center; justify-content: center; letter-spacing: 0; font-size: .72rem; }
+    .checklist { display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; }
+    .item { position: relative; display: flex; gap: 12px; align-items: flex-start; padding: 10px 6px 10px 2px; border-bottom: 1px dashed var(--linha-clara); cursor: pointer; border-radius: 4px; }
+    .item:hover { background: #F7F7F5; }
+    .item input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+    .item .caixa { flex: none; width: 22px; height: 22px; border: 2px solid var(--tinta); border-radius: 4px; margin-top: 1px; position: relative; background: #fff; }
+    .item .caixa::after {
+        content: ""; position: absolute; left: 2px; top: -7px; width: 22px; height: 24px; opacity: 0; transform: scale(.4) rotate(-10deg); transition: opacity .12s, transform .18s;
+        background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 26' fill='none' stroke='%23D7142E' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 14l6 7L22 3'/%3E%3C/svg%3E") center / contain no-repeat;
+    }
+    .item input:checked + .caixa::after { opacity: 1; transform: none; }
+    .item input:focus-visible + .caixa { outline: 3px solid var(--vermelho-vivo); outline-offset: 2px; }
+    .item b { display: block; font-weight: 700; font-size: .92rem; line-height: 1.3; }
+    .item.nao-sei { grid-column: 1 / -1; border: 2px dashed var(--linha-clara); border-radius: 8px; margin-top: 12px; padding: 12px; }
+    .item.nao-sei small { display: block; color: var(--tinta-3); font-size: .8rem; margin-top: 2px; }
+    .item.destaque { animation: destaque 1.8s ease-out; }
+    @keyframes destaque { 0%, 40% { background: rgba(215, 20, 46, .14); } 100% { background: transparent; } }
+    .campos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 20px; }
+    .campo { display: flex; flex-direction: column; gap: 2px; }
+    .campo.inteiro { grid-column: 1 / -1; }
+    .campo label { font-size: .76rem; font-weight: 700; color: var(--tinta-2); }
+    .campo input, .campo textarea { width: 100%; border: 0; border-bottom: 2px solid var(--tinta); border-radius: 0; background: transparent; padding: 7px 2px; font-size: 1rem; color: var(--tinta); }
+    .campo input::placeholder, .campo textarea::placeholder { color: #A0A0A6; }
+    .campo input:focus, .campo textarea:focus { outline: none; border-bottom-color: var(--vermelho); }
+    .campo textarea { resize: vertical; min-height: 92px; border: 0; line-height: 30px; padding: 0 2px; background: repeating-linear-gradient(transparent 0 29px, var(--linha-clara) 29px 30px); }
+    .opcoes { display: flex; flex-wrap: wrap; gap: 8px; }
+    .opcao { position: relative; cursor: pointer; }
+    .opcao input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+    .opcao span {
+        display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 2px solid var(--linha-clara); border-radius: 999px;
+        font-weight: 700; font-size: .86rem; color: var(--tinta-2); transition: background .12s, border-color .12s, color .12s; user-select: none;
+    }
+    .opcao:hover span { border-color: var(--tinta-3); }
+    .opcao input:checked + span { background: var(--tinta); border-color: var(--tinta); color: #fff; }
+    .opcao input:focus-visible + span { outline: 3px solid var(--vermelho-vivo); outline-offset: 2px; }
+    .dias-lista { margin-top: 10px; }
+    .dias-lista[hidden] { display: none; }
+    .erro { margin: 10px 0 0; color: var(--vermelho); font-size: .84rem; font-weight: 700; }
+    .folha-pe { margin-top: 26px; padding-top: 20px; border-top: 2px solid var(--tinta); }
+    .folha-pe .total { display: flex; justify-content: space-between; gap: 10px; font-weight: 800; font-size: .92rem; margin-bottom: 14px; }
+    .folha-pe .total small { font-weight: 500; color: var(--tinta-3); font-size: .8rem; }
+    .folha-pe .btn { width: 100%; font-size: 1.06rem; }
+    @media (max-width: 980px) { .agendar .grade { grid-template-columns: 1fr; gap: 44px; } .agendar .intro { position: static; } }
+    @media (max-width: 560px) {
+        .folha { padding-left: 0; }
+        .folha::before { display: none; }
+        .folha-cab, .folha-corpo { padding-left: 18px; padding-right: 18px; }
+        .checklist, .campos { grid-template-columns: 1fr; }
+    }
+
+    /* Reviews */
+    .avaliacoes { background: var(--branco); color: var(--tinta); text-align: center; }
+    .nota { display: inline-flex; flex-direction: column; align-items: center; text-decoration: none; }
+    .nota .g { width: 46px; height: 46px; }
+    .nota b { font-size: clamp(6rem, 17vw, 10.5rem); font-weight: 900; line-height: .85; letter-spacing: -.05em; margin-top: 14px; }
+    .nota .estrelas { color: #F5A800; font-size: 1.7rem; letter-spacing: 4px; margin-top: 12px; }
+    .nota small { color: var(--tinta-2); font-size: 1rem; font-weight: 500; margin-top: 4px; }
+    .temas { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 26px 0 0; padding: 0; }
+    .temas li { background: var(--gelo); border-radius: 999px; padding: 6px 14px; font-weight: 700; font-size: .84rem; }
+    .depo { position: relative; max-width: 860px; margin: 52px auto 0; background: var(--gelo); border-radius: 18px; padding: 46px 48px 34px; text-align: left; }
+    .depo::before { content: "\201C"; position: absolute; left: 30px; top: -40px; font-family: Georgia, serif; font-size: 8rem; line-height: 1; color: var(--vermelho); }
+    .depo blockquote { margin: 0; font-size: 1.22rem; line-height: 1.6; font-weight: 500; }
+    .depo figcaption { display: flex; align-items: center; gap: 12px; margin-top: 22px; font-size: .88rem; color: var(--tinta-2); }
+    .depo .avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--vermelho); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 900; flex: none; }
+    .depo strong { display: block; color: var(--tinta); }
+    .depo .estrelas { color: #F5A800; letter-spacing: 2px; margin-left: auto; }
+    .depo-curto { margin: 22px 0 0; color: var(--tinta-2); }
+    .depo-curto q { font-weight: 800; color: var(--tinta); }
+    .avaliacoes .btn { margin-top: 28px; }
+    @media (max-width: 600px) { .depo { padding: 40px 22px 26px; } .depo blockquote { font-size: 1.04rem; } .depo figcaption { flex-wrap: wrap; } }
+
+    /* Instagram */
+    .insta { background: var(--carvao); border-top: 1px solid var(--linha); }
+    .insta .cab { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 40px; margin-bottom: 48px; }
+    .insta .etiquetas { margin-bottom: 18px; }
+    .posts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .posts a { position: relative; display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--linha); }
+    .posts img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; transition: transform .3s; }
+    .posts a:hover img { transform: scale(1.04); }
+    .posts a::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 0 0 var(--vermelho); transition: box-shadow .15s; border-radius: 10px; }
+    .posts a:hover::after { box-shadow: inset 0 0 0 3px var(--vermelho); }
+    @media (max-width: 760px) { .posts { grid-template-columns: 1fr 1fr; gap: 10px; } }
+
+    /* FAQ */
+    .faq .cab { text-align: center; margin-bottom: 48px; }
+    .faq .cab .sec-sub { margin-left: auto; margin-right: auto; }
+    .perguntas { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .pergunta { background: var(--branco); border-radius: 16px; padding: 26px 28px; }
+    .pergunta h3 { display: flex; gap: 12px; align-items: flex-start; font-size: 1.06rem; font-weight: 800; letter-spacing: -.01em; line-height: 1.35; }
+    .pergunta h3::before { content: "?"; flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--vermelho); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: .95rem; margin-top: -3px; }
+    .pergunta p { margin: 10px 0 0 40px; color: var(--tinta-2); font-size: .95rem; }
+    @media (max-width: 760px) { .perguntas { grid-template-columns: 1fr; } }
+
+    /* Contact: full-bleed map with a floating card */
+    .contato { position: relative; background: var(--carvao); color: var(--tinta); }
+    .contato .mapa { position: relative; height: 640px; overflow: hidden; }
+    /* Shifted left so the embed's own place box (top-left) falls outside and the pin lands left of the card; the
+       bottom-right Google attribution stays visible. */
+    .contato iframe { position: absolute; top: 0; left: -300px; width: calc(100% + 300px); height: 100%; border: 0; filter: grayscale(.35); }
+    .contato .wrap { position: absolute; left: 0; right: 0; top: 0; bottom: 0; pointer-events: none; display: flex; align-items: center; justify-content: flex-end; }
+    .cartao { pointer-events: auto; width: 400px; max-width: 100%; background: var(--branco); border-radius: 18px; padding: 30px 30px 26px; box-shadow: 0 40px 70px -30px rgba(0, 0, 0, .6); }
+    .cartao .etiquetas { margin-bottom: 20px; }
+    .cartao address { font-style: normal; font-weight: 800; font-size: 1.1rem; line-height: 1.4; }
+    .cartao address small { display: block; font-weight: 500; color: var(--tinta-2); font-size: .88rem; }
+    .horarios { width: 100%; border-collapse: collapse; margin: 18px 0 4px; font-size: .88rem; }
+    .horarios td { padding: 6px 10px; border-bottom: 1px solid var(--gelo); }
+    .horarios td:last-child { text-align: right; font-weight: 700; }
+    .horarios tr.hoje td { background: var(--tinta); color: #fff; }
+    .horarios tr.hoje td:first-child { border-radius: 6px 0 0 6px; }
+    .horarios tr.hoje td:last-child { border-radius: 0 6px 6px 0; }
+    .cartao .status { background: transparent; border: 0; padding: 0; color: var(--tinta-2); margin: 10px 0 14px; font-size: .86rem; }
+    .cartao .fones { font-size: .88rem; color: var(--tinta-2); margin: 0 0 18px; line-height: 1.8; }
+    .cartao .fones a { color: var(--tinta); font-weight: 700; text-decoration: none; border-bottom: 1px solid var(--linha-clara); }
+    .cartao .acoes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .cartao .acoes .btn { padding: .9em .8em; font-size: .92rem; width: auto; }
+    @media (max-width: 760px) {
+        .contato { display: flex; flex-direction: column; background: var(--gelo); }
+        .contato .wrap { position: relative; display: block; pointer-events: auto; margin-top: -60px; padding-bottom: 24px; }
+        .contato .mapa { height: 340px; }
+        .contato iframe { left: 0; width: 100%; }
+        .cartao { width: 100%; }
+    }
+
+    /* Footer with the closing call to action */
+    .rodape { position: relative; background: var(--preto); color: var(--cinza); overflow: hidden; }
+    .rodape::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 12px; background: var(--quadriculado); opacity: .9; }
+    .chamada { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px; padding-top: 90px; padding-bottom: 56px; border-bottom: 1px solid var(--linha); }
+    .chamada h2 { color: var(--branco); font-size: clamp(2rem, 4.4vw, 3.4rem); max-width: 18ch; }
+    .chamada .acoes { display: flex; flex-wrap: wrap; gap: 12px; }
+    .rodape .meio { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px; padding-top: 40px; padding-bottom: 16px; }
+    .rodape .marca { color: var(--branco); }
+    .rodape .links { display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: .9rem; font-weight: 600; }
+    .rodape .links a { text-decoration: none; }
+    .rodape .links a:hover { color: var(--branco); }
+    .rodape .social { display: flex; gap: 10px; }
+    .rodape .social a { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--linha); display: flex; align-items: center; justify-content: center; color: var(--branco); }
+    .rodape .social a:hover { background: var(--vermelho); border-color: var(--vermelho); }
+    .rodape .social svg { width: 19px; height: 19px; }
+    .gigante {
+        font-family: var(--marca); font-weight: 700; font-size: min(11vw, 10rem); line-height: .9; letter-spacing: .02em; text-align: center;
+        color: transparent; -webkit-text-stroke: 1.5px rgba(255, 255, 255, .13); margin: 24px 0 -.1em; white-space: nowrap; user-select: none;
+    }
+    .rodape .base { position: relative; border-top: 1px solid var(--linha); padding: 18px 0; font-size: .8rem; }
+    .rodape .base .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+    @media (max-width: 760px) { .chamada .acoes, .chamada .btn { width: 100%; } .rodape .meio { flex-direction: column; align-items: flex-start; } }
+
+    /* WhatsApp: floating pill on desktop, floating capsule on phones */
+    .wa-flutuante {
+        position: fixed; right: 22px; bottom: 22px; z-index: 50; display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px 14px 16px;
+        border-radius: 999px; background: var(--wa); color: #05210D; font-weight: 800; text-decoration: none; box-shadow: 0 16px 30px -12px rgba(0, 0, 0, .6);
+        transform: translateY(120px); transition: transform .3s;
+    }
+    .wa-flutuante.visivel { transform: none; }
+    .wa-flutuante svg { width: 26px; height: 26px; }
+    .barra-celular { display: none; }
+    @media (max-width: 760px) {
+        .wa-flutuante { display: none; }
+        .barra-celular {
+            display: grid; grid-template-columns: 1fr 1.25fr; gap: 6px; position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 50;
+            padding: 6px; background: rgba(255, 255, 255, .95); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+            border-radius: 999px; box-shadow: 0 18px 40px -14px rgba(0, 0, 0, .6);
+        }
+        .barra-celular .btn { padding: .85em .6em; font-size: .95rem; border-radius: 999px; }
+        .barra-celular .btn-branco { color: var(--tinta); border: 2px solid var(--linha-clara); }
+        body { padding-bottom: 84px; }
+    }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.86 9.86 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+    <symbol id="i-relogio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></g></symbol>
+    <symbol id="i-seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></g></symbol>
+    <symbol id="i-calendario" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3M8 17h6"/></g></symbol>
+    <symbol id="i-prancheta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4M8.5 12.5l2.5 2.5 4.5-5"/></g></symbol>
+    <symbol id="i-van" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v11H2zM14 10h4.5l3.5 4v3h-8z"/><circle cx="6.5" cy="17.5" r="2" fill="#0B0B0C"/><circle cx="17.5" cy="17.5" r="2" fill="#0B0B0C"/></g></symbol>
+    <symbol id="i-oleo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s-6 6.8-6 11a6 6 0 0 0 12 0c0-4.2-6-11-6-11Z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></g></symbol>
+    <symbol id="i-g" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2A11.9 11.9 0 0 1 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3a12 12 0 0 1-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></symbol>
+</svg>
+
+<div class="infobar">
+    <div class="wrap">
+        <div class="grupo">
+            <a class="js-google" href="#" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Av. Vinte de Janeiro, 416, Boa Viagem, Recife</a>
+            <span><svg><use href="#i-relogio"/></svg>Seg. a sex., 8h às 17h30 · sáb., 8h às 12h</span>
+        </div>
+        <div class="grupo insta">
+            <a href="https://www.instagram.com/consertticarcentroautomotivo/" target="_blank" rel="noopener"><svg><use href="#i-insta"/></svg>@consertticarcentroautomotivo</a>
+        </div>
+    </div>
+</div>
+
+<header class="topo">
+    <div class="wrap">
+        <a class="marca" href="#inicio" aria-label="ConserttiCar Centro Automotivo, início">
+            <img src="assets/carro.webp" alt="" width="1456" height="352">
+            <span class="nome">ConserttiCar</span>
+            <span class="sub">Centro Automotivo</span>
+        </a>
+        <nav id="menu-principal" aria-label="Seções">
+            <a class="nav-link" href="#servicos">Serviços</a>
+            <a class="nav-link" href="#frotas">Frotas</a>
+            <a class="nav-link" href="#avaliacoes">Avaliações</a>
+            <a class="nav-link" href="#perguntas">Dúvidas</a>
+            <a class="nav-link" href="#contato">Contato</a>
+            <div class="menu-extra">
+                <div class="status-menu js-status"><span class="luz"></span><span class="js-status-texto">Seg. a sex., 8h às 17h30 · sáb., 8h às 12h</span></div>
+                <a class="btn btn-vermelho" href="#form-os" data-fecha-menu><svg><use href="#i-calendario"/></svg>Agendar serviço</a>
+                <a class="btn btn-contorno js-wa" href="#"><svg><use href="#i-wa"/></svg><span class="js-wa-numero">(81) 99877-2290</span></a>
+            </div>
+        </nav>
+        <div class="direita">
+            <a class="fone js-wa" href="#"><svg><use href="#i-wa"/></svg><span><small>Agende pelo WhatsApp</small><b class="js-wa-numero">(81) 99877-2290</b></span></a>
+            <a class="btn btn-vermelho btn-topo" href="#form-os">Agendar</a>
+            <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+        </div>
+    </div>
+</header>
+
+<main id="inicio">
+    <section class="abertura">
+        <div class="wrap conteudo">
+            <div class="hero-grid">
+                <div class="texto">
+                    <div class="etiquetas"><span class="etiqueta">Oficina em Boa Viagem, Recife</span><span class="etiqueta branca">Movendo você desde 2017</span></div>
+                    <h1>Confiança de quem <span class="vermelho">entende de carro.</span></h1>
+                    <p class="resumo">Troca de óleo, revisão, freios, suspensão, injeção eletrônica e ar-condicionado na Av. Vinte de Janeiro. Atendimento ágil e preço justo, para o seu carro e para a frota da sua empresa.</p>
+                    <div class="acoes">
+                        <a class="btn btn-vermelho" href="#form-os"><svg><use href="#i-calendario"/></svg>Agendar serviço</a>
+                        <a class="btn btn-contorno js-wa" href="#"><svg><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+                    </div>
+                    <div class="status js-status" id="status-hero" aria-live="polite"><span class="luz"></span><span class="js-status-texto">Seg. a sex., 8h às 17h30 · sáb., 8h às 12h</span></div>
+                </div>
+                <div class="vitrine" aria-hidden="true">
+                    <a class="selo-google js-google" href="#" target="_blank" rel="noopener" tabindex="-1">
+                        <svg class="g"><use href="#i-g"/></svg>
+                        <span><b>4,8<span class="estrelas">★★★★★</span></b><small>31 avaliações no Google</small></span>
+                    </a>
+                    <div class="vento"><span></span><span></span><span></span></div>
+                    <img class="carro" src="assets/carro.webp" alt="" width="1456" height="352">
+                    <img class="reflexo" src="assets/carro.webp" alt="" width="1456" height="352">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="painel" aria-label="ConserttiCar em números">
+        <div class="wrap placas">
+            <a class="placa-item js-google" href="#" target="_blank" rel="noopener">
+                <span class="placa"><span class="br" aria-hidden="true">Brasil</span><b>4,8</b></span>
+                <span class="legenda">nota no Google, 31 avaliações</span>
+            </a>
+            <div class="placa-item">
+                <span class="placa"><span class="br" aria-hidden="true">Brasil</span><b>2017</b></span>
+                <span class="legenda">na estrada desde</span>
+            </div>
+            <div class="placa-item">
+                <span class="placa"><span class="br" aria-hidden="true">Brasil</span><b>6 dias</b></span>
+                <span class="legenda">de segunda a sábado</span>
+            </div>
+            <a class="placa-item" href="#frotas">
+                <span class="placa"><span class="br" aria-hidden="true">Brasil</span><b>Frotas</b></span>
+                <span class="legenda">manutenção e peças para empresas</span>
+            </a>
+        </div>
+    </section>
+
+    <section class="sec servicos claro" id="servicos">
+        <div class="wrap">
+            <div class="cab">
+                <div class="etiquetas"><span class="etiqueta">#serviçosconsertticar</span><span class="etiqueta preta">Mecânica em geral</span></div>
+                <h2 class="sec-titulo">Aqui seu carro é <span class="vermelho">bem cuidado</span></h2>
+                <p class="sec-sub">Da manutenção preventiva ao reparo. Toque onde está o problema e o serviço já entra na sua ordem de serviço.</p>
+            </div>
+
+            <div class="diagrama">
+                <img class="carro" src="assets/carro-escuro.webp" alt="Desenho do carro do logo da ConserttiCar com pontos que indicam os serviços" width="1456" height="352" loading="lazy">
+                <div class="area">
+                    <a class="ponto esq" href="#form-os" data-marcar="Escapamento" style="--x:4%;--y:50%"><span class="rotulo">Escapamento</span></a>
+                    <a class="ponto" href="#form-os" data-marcar="Ar-condicionado" style="--x:45%;--y:24%"><span class="rotulo">Ar-condicionado</span></a>
+                    <a class="ponto dir" href="#form-os" data-marcar="Injeção eletrônica" style="--x:84%;--y:52%"><span class="rotulo">Motor e injeção</span></a>
+                    <a class="ponto abaixo" href="#form-os" data-marcar="Freios" style="--x:25%;--y:86%"><span class="rotulo">Freios</span></a>
+                    <a class="ponto abaixo" href="#form-os" data-marcar="Suspensão" style="--x:71%;--y:89%"><span class="rotulo">Suspensão</span></a>
+                </div>
+            </div>
+            <p class="dica-diagrama">Toque em um ponto do carro para marcar o serviço.</p>
+
+            <ol class="catalogo">
+                <li><h3>Troca de óleo e filtro</h3><p>Óleo e filtro certos para o seu motor. Rodou, parou, trocou!</p><a href="#" data-servico="Troca de óleo e filtro">Agendar <svg><use href="#i-seta"/></svg></a></li>
+                <li><h3>Revisão preventiva</h3><p>Check-up antes de viajar ou antes de o problema aparecer.</p><a href="#" data-servico="Revisão preventiva">Agendar <svg><use href="#i-seta"/></svg></a></li>
+                <li><h3>Injeção eletrônica</h3><p>Luz acesa no painel, engasgos ou consumo alto? Hora de checar.</p><a href="#" data-servico="Injeção eletrônica">Agendar <svg><use href="#i-seta"/></svg></a></li>
+                <li><h3>Limpeza de bicos</h3><p>Bicos injetores limpos para o motor responder melhor e gastar menos.</p><a href="#" data-servico="Limpeza de bicos injetores">Agendar <svg><use href="#i-seta"/></svg></a></li>
+                <li><h3>Freios</h3><p>Pastilhas, discos e fluido. Pedal muxibento ou carro trepidando ao frear?</p><a href="#" data-servico="Freios">Agendar <svg><use href="#i-seta"/></svg></a></li>
+                <li><h3>Suspensão</h3><p>Amortecedores, molas e buchas. Estabilidade que absorve os impactos.</p><a href="#" data-servico="Suspensão">Agendar <svg><use href="#i-seta"/></svg></a></li>
+                <li><h3>Alinhamento e balanceamento</h3><p>Carro puxando para os lados ou volante tremendo.</p><a href="#" data-servico="Alinhamento e balanceamento">Agendar <svg><use href="#i-seta"/></svg></a></li>
+                <li><h3>Ar-condicionado</h3><p>Higienização e manutenção. Não dê carona para vírus e bactérias.</p><a href="#" data-servico="Ar-condicionado">Agendar <svg><use href="#i-seta"/></svg></a></li>
+                <li><h3>Arrefecimento</h3><p>Limpeza do sistema para o motor não esquentar.</p><a href="#" data-servico="Arrefecimento">Agendar <svg><use href="#i-seta"/></svg></a></li>
+                <li><h3>Elétrica</h3><p>Bateria, partida e iluminação do carro funcionando.</p><a href="#" data-servico="Parte elétrica">Agendar <svg><use href="#i-seta"/></svg></a></li>
+                <li><h3>Embreagem</h3><p>Pedal pesado, embreagem patinando ou trepidação ao arrancar.</p><a href="#" data-servico="Embreagem">Agendar <svg><use href="#i-seta"/></svg></a></li>
+                <li><h3>Escapamento</h3><p>Muita fumaça ou barulho no escape? Fique atento aos sinais.</p><a href="#" data-servico="Escapamento">Agendar <svg><use href="#i-seta"/></svg></a></li>
+            </ol>
+        </div>
+    </section>
+
+    <section class="oleo" aria-labelledby="titulo-oleo">
+        <div class="wrap">
+            <div>
+                <div class="etiquetas"><span class="etiqueta">Super Troca de Óleo</span><span class="etiqueta branca">Rodou, parou, trocou!</span></div>
+                <h2 id="titulo-oleo">Atendimento ágil, preço justo e confiança de quem entende de carro.</h2>
+                <p>Troca de óleo e filtro sem complicação. Chame no WhatsApp, combine o dia e traga o carro.</p>
+                <div class="acoes">
+                    <a class="btn btn-preto" href="#" data-servico="Troca de óleo e filtro"><svg><use href="#i-wa"/></svg>Agendar troca de óleo</a>
+                </div>
+            </div>
+            <div class="cupom">
+                <svg><use href="#i-oleo"/></svg>
+                <b>Taxista ou motorista de app?</b>
+                <span>Aqui você economiza: tem desconto na troca de óleo + filtro. Pergunte as condições no WhatsApp.</span>
+                <a href="#" data-servico="Troca de óleo e filtro (desconto para taxista ou motorista de app)">Quero o desconto <svg><use href="#i-seta"/></svg></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec frotas claro" id="frotas">
+        <div class="wrap grade">
+            <div>
+                <div class="etiquetas"><span class="etiqueta">#vemserparceiro</span></div>
+                <h2 class="sec-titulo">A frota da sua empresa em <span class="vermelho">boas mãos</span></h2>
+                <p class="sec-sub">Manutenção e peças em um só lugar, para os carros da empresa ficarem menos tempo parados e mais tempo rodando.</p>
+                <ul>
+                    <li><svg><use href="#i-check"/></svg>Manutenção preventiva para evitar imprevistos na rua</li>
+                    <li><svg><use href="#i-check"/></svg>Peças e serviço no mesmo lugar</li>
+                    <li><svg><use href="#i-check"/></svg>Atendimento direto pelo WhatsApp</li>
+                </ul>
+                <a class="btn btn-vermelho js-wa-frota" href="#"><svg><use href="#i-wa"/></svg>Falar sobre a minha frota</a>
+            </div>
+            <figure class="painel-frota">
+                <svg class="van"><use href="#i-van"/></svg>
+                <blockquote>“Recomendo. Atendimento top. Fazem a manutenção dos veículos da empresa há alguns anos.”</blockquote>
+                <cite><span class="estrelas">★★★★★</span>Daniel B., cliente, no Google</cite>
+            </figure>
+        </div>
+    </section>
+
+    <section class="sec agendar" id="agendar">
+        <div class="wrap grade">
+            <div class="intro">
+                <h2 class="sec-titulo">Faça sua revisão<br><span class="vermelho">e não fique na mão!</span></h2>
+                <p class="sec-sub">Monte a sua ordem de serviço em 30 segundos. Ela chega pronta no WhatsApp da oficina, e a equipe combina com você o melhor dia para trazer o carro.</p>
+                <ol class="passos">
+                    <li><div><b>Marque o que o carro precisa</b><span>Ou "Não sei o que o carro tem", que a equipe ajuda.</span></div></li>
+                    <li><div><b>Envie pelo WhatsApp</b><span>Nada é enviado antes de você confirmar.</span></div></li>
+                    <li><div><b>Combine o dia e traga o carro</b><span>Segunda a sexta, das 8h às 17h30. Sábado, das 8h às 12h.</span></div></li>
+                </ol>
+                <a class="endereco-mini js-google" href="#" target="_blank" rel="noopener">
+                    <svg><use href="#i-pin"/></svg>
+                    <span><b>Av. Vinte de Janeiro, 416</b><small>Boa Viagem, Recife · Ver rota no Google Maps</small></span>
+                </a>
+            </div>
+
+            <form class="folha" id="form-os" novalidate>
+                <div class="folha-cab">
+                    <h3>Ordem de serviço</h3>
+                    <div class="meta"><span>Oficina: <b>ConserttiCar</b></span><span>Data: <b class="js-hoje">—</b></span></div>
+                </div>
+                <div class="folha-corpo">
+                    <fieldset class="bloco">
+                        <legend><i>1</i>O que o carro precisa?</legend>
+                        <div class="checklist">
+                            <label class="item"><input type="checkbox" name="servico" value="Troca de óleo e filtro"><span class="caixa"></span><b>Troca de óleo e filtro</b></label>
+                            <label class="item"><input type="checkbox" name="servico" value="Revisão preventiva"><span class="caixa"></span><b>Revisão preventiva</b></label>
+                            <label class="item"><input type="checkbox" name="servico" value="Injeção eletrônica"><span class="caixa"></span><b>Injeção eletrônica</b></label>
+                            <label class="item"><input type="checkbox" name="servico" value="Limpeza de bicos injetores"><span class="caixa"></span><b>Limpeza de bicos</b></label>
+                            <label class="item"><input type="checkbox" name="servico" value="Freios"><span class="caixa"></span><b>Freios</b></label>
+                            <label class="item"><input type="checkbox" name="servico" value="Suspensão"><span class="caixa"></span><b>Suspensão</b></label>
+                            <label class="item"><input type="checkbox" name="servico" value="Alinhamento e balanceamento"><span class="caixa"></span><b>Alinhamento e balanceamento</b></label>
+                            <label class="item"><input type="checkbox" name="servico" value="Ar-condicionado"><span class="caixa"></span><b>Ar-condicionado</b></label>
+                            <label class="item"><input type="checkbox" name="servico" value="Arrefecimento"><span class="caixa"></span><b>Arrefecimento</b></label>
+                            <label class="item"><input type="checkbox" name="servico" value="Parte elétrica"><span class="caixa"></span><b>Elétrica</b></label>
+                            <label class="item"><input type="checkbox" name="servico" value="Embreagem"><span class="caixa"></span><b>Embreagem</b></label>
+                            <label class="item"><input type="checkbox" name="servico" value="Escapamento"><span class="caixa"></span><b>Escapamento</b></label>
+                            <label class="item nao-sei"><input type="checkbox" name="servico" value="Não sei o que é, preciso de diagnóstico"><span class="caixa"></span><span><b>Não sei o que o carro tem</b><small>Conte o que está acontecendo no fim da folha.</small></span></label>
+                        </div>
+                        <p class="erro" id="erro-servicos" role="alert" hidden>Marque pelo menos um serviço, ou "Não sei o que o carro tem".</p>
+                    </fieldset>
+
+                    <div class="bloco">
+                        <h4><i>2</i>Seus dados</h4>
+                        <div class="campos">
+                            <div class="campo"><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" autocomplete="name" placeholder="Ex.: Ana Souza" required></div>
+                            <div class="campo"><label for="f-carro">Carro e ano</label><input id="f-carro" name="carro" placeholder="Ex.: HB20 2019" required></div>
+                        </div>
+                    </div>
+
+                    <fieldset class="bloco">
+                        <legend><i>3</i>Quando pode trazer o carro?</legend>
+                        <div class="opcoes">
+                            <label class="opcao"><input type="radio" name="quando" value="cedo" checked><span>O mais cedo possível</span></label>
+                            <label class="opcao"><input type="radio" name="quando" value="dias"><span>Escolher dias</span></label>
+                        </div>
+                        <div class="opcoes dias-lista" id="dias-lista" hidden>
+                            <label class="opcao"><input type="checkbox" name="dia" value="Segunda"><span>Seg</span></label>
+                            <label class="opcao"><input type="checkbox" name="dia" value="Terça"><span>Ter</span></label>
+                            <label class="opcao"><input type="checkbox" name="dia" value="Quarta"><span>Qua</span></label>
+                            <label class="opcao"><input type="checkbox" name="dia" value="Quinta"><span>Qui</span></label>
+                            <label class="opcao"><input type="checkbox" name="dia" value="Sexta"><span>Sex</span></label>
+                            <label class="opcao"><input type="checkbox" name="dia" value="Sábado"><span>Sáb (até 12h)</span></label>
+                        </div>
+                        <p class="erro" id="erro-dias" role="alert" hidden>Escolha pelo menos um dia.</p>
+                    </fieldset>
+
+                    <div class="bloco">
+                        <h4><i>4</i>Observações</h4>
+                        <div class="campo inteiro"><label for="f-obs">O que está acontecendo? (opcional)</label><textarea id="f-obs" name="obs" placeholder="Ex.: luz da injeção acendeu e o carro está engasgando"></textarea></div>
+                    </div>
+
+                    <div class="folha-pe">
+                        <div class="total"><span class="js-total">Nenhum serviço marcado</span><small>Nada é enviado antes de você confirmar.</small></div>
+                        <button class="btn btn-vermelho" type="submit"><svg><use href="#i-wa"/></svg>Enviar ordem pelo WhatsApp</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section class="sec avaliacoes" id="avaliacoes">
+        <div class="wrap">
+            <a class="nota js-google" href="#" target="_blank" rel="noopener" aria-label="Nota 4,8 de 5 no Google, com 31 avaliações">
+                <svg class="g" aria-hidden="true"><use href="#i-g"/></svg>
+                <b>4,8</b>
+                <span class="estrelas" aria-hidden="true">★★★★★</span>
+                <small>31 avaliações no Google</small>
+            </a>
+            <ul class="temas" aria-label="O que os clientes destacam"><li>Confiança</li><li>Preço</li><li>Equipe</li><li>Diagnóstico certeiro</li><li>Entrega rápida</li></ul>
+            <figure class="depo">
+                <blockquote>Cheguei à oficina Consertticar através de uma indicação. Quando vi a nota deles no Google fiquei mais tranquilo, até mesmo para deixar o meu carro com eles. E, como era de esperar, realizaram o diagnóstico do meu carro de maneira assertiva, sem enganos ou enrolações. Recomendo a oficina!</blockquote>
+                <figcaption><span class="avatar">E</span><span><strong>Everton E.</strong>Local Guide no Google</span><span class="estrelas" aria-label="5 estrelas">★★★★★</span></figcaption>
+            </figure>
+            <p class="depo-curto">Outro cliente resumiu assim: <q>Fácil acesso e entrega rápida!</q></p>
+            <a class="btn btn-preto js-google" href="#" target="_blank" rel="noopener">Ver todas no Google <svg><use href="#i-seta"/></svg></a>
+        </div>
+    </section>
+
+    <section class="sec insta" id="instagram">
+        <div class="wrap">
+            <div class="cab">
+                <div>
+                    <div class="etiquetas"><span class="etiqueta">#dicasconsertticar</span></div>
+                    <h2 class="sec-titulo">Dicas e novidades<br>no <span class="vermelho">Instagram</span></h2>
+                </div>
+                <a class="btn btn-contorno" href="https://www.instagram.com/consertticarcentroautomotivo/" target="_blank" rel="noopener"><svg><use href="#i-insta"/></svg>@consertticarcentroautomotivo</a>
+            </div>
+            <div class="posts">
+                <a href="https://www.instagram.com/consertticarcentroautomotivo/" target="_blank" rel="noopener"><img src="assets/insta-troca-de-oleo.webp" alt="Post: Super Troca de Óleo. Rodou, parou, trocou! Atendimento ágil, preço justo e confiança de quem entende de carro." loading="lazy" width="548" height="730"></a>
+                <a href="https://www.instagram.com/consertticarcentroautomotivo/" target="_blank" rel="noopener"><img src="assets/insta-ar-condicionado.webp" alt="Post: Higienização de ar-condicionado. Não dê carona para vírus e bactérias." loading="lazy" width="548" height="730"></a>
+                <a href="https://www.instagram.com/consertticarcentroautomotivo/" target="_blank" rel="noopener"><img src="assets/insta-suspensao.webp" alt="Post: Sistema de suspensão. Principais problemas comprometem o conforto e a segurança." loading="lazy" width="548" height="730"></a>
+                <a href="https://www.instagram.com/consertticarcentroautomotivo/" target="_blank" rel="noopener"><img src="assets/insta-motorista-app.webp" alt="Post: Motorista de app, aqui você economiza. Desconto na troca de óleo e filtro." loading="lazy" width="548" height="730"></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec faq claro" id="perguntas">
+        <div class="wrap">
+            <div class="cab">
+                <h2 class="sec-titulo">Dúvidas <span class="vermelho">frequentes</span></h2>
+                <p class="sec-sub">Não achou sua resposta? Chame no WhatsApp que a equipe responde.</p>
+            </div>
+            <div class="perguntas">
+                <div class="pergunta"><h3>Vocês abrem no sábado?</h3><p>Sim, das 8h ao meio-dia. De segunda a sexta, das 8h às 17h30. Domingo a oficina fica fechada, e mudanças de horário em feriados são avisadas no Instagram.</p></div>
+                <div class="pergunta"><h3>Onde fica a oficina?</h3><p>Na Av. Vinte de Janeiro, 416, em Boa Viagem (Setúbal), Zona Sul do Recife. A entrada e o estacionamento são acessíveis para cadeira de rodas.</p></div>
+                <div class="pergunta"><h3>Preciso agendar antes de levar o carro?</h3><p>É o melhor caminho. Monte a ordem de serviço ou chame no WhatsApp, e a equipe combina com você o melhor dia para trazer o carro.</p></div>
+                <div class="pergunta"><h3>Vocês atendem frotas de empresas?</h3><p>Sim. A ConserttiCar cuida da manutenção e das peças de frotas. Chame no WhatsApp para conversar sobre os carros da sua empresa.</p></div>
+                <div class="pergunta"><h3>Tem desconto para taxista e motorista de app?</h3><p>Tem, na troca de óleo + filtro. Pergunte as condições pelo WhatsApp antes de trazer o carro.</p></div>
+                <div class="pergunta"><h3>De quanto em quanto tempo devo trocar o óleo?</h3><p>Depende do óleo e de como o carro é usado, por isso vale o que diz o manual do fabricante. Se não lembra quando foi a última troca, traga o carro para um check-up.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contato" id="contato">
+        <div class="mapa">
+            <iframe title="Mapa da ConserttiCar na Av. Vinte de Janeiro, Boa Viagem, Recife" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=Consertticar+Centro+Automotivo,+Av.+Vinte+de+Janeiro,+416+-+Boa+Viagem,+Recife+-+PE&output=embed"></iframe>
+        </div>
+        <div class="wrap">
+            <div class="cartao">
+                <div class="etiquetas"><span class="etiqueta">Onde estamos</span><span class="etiqueta preta">Zona Sul do Recife</span></div>
+                <address>Av. Vinte de Janeiro, 416<small>Boa Viagem, Recife/PE · CEP 51030-160</small></address>
+                <table class="horarios" aria-label="Horário de funcionamento">
+                    <tr data-dia="1"><td>Segunda</td><td>8h às 17h30</td></tr>
+                    <tr data-dia="2"><td>Terça</td><td>8h às 17h30</td></tr>
+                    <tr data-dia="3"><td>Quarta</td><td>8h às 17h30</td></tr>
+                    <tr data-dia="4"><td>Quinta</td><td>8h às 17h30</td></tr>
+                    <tr data-dia="5"><td>Sexta</td><td>8h às 17h30</td></tr>
+                    <tr data-dia="6"><td>Sábado</td><td>8h às 12h</td></tr>
+                    <tr data-dia="0"><td>Domingo</td><td>Fechado</td></tr>
+                </table>
+                <div class="status js-status"><span class="luz"></span><span class="js-status-texto">Seg. a sex., 8h às 17h30 · sáb., 8h às 12h</span></div>
+                <p class="fones">WhatsApp: <a class="js-wa js-wa-numero" href="#">(81) 99877-2290</a><br>Telefones: <a href="tel:+5581993764925">(81) 99376-4925</a> · <a href="tel:+558141022525">(81) 4102-2525</a></p>
+                <div class="acoes">
+                    <a class="btn btn-preto js-google" href="#" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Traçar rota</a>
+                    <a class="btn btn-wa js-wa" href="#"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="rodape">
+    <div class="wrap chamada">
+        <h2>Ninguém resolve seu problema? <span class="vermelho">Vem pra ConserttiCar!</span></h2>
+        <div class="acoes">
+            <a class="btn btn-vermelho" href="#form-os"><svg><use href="#i-calendario"/></svg>Agendar serviço</a>
+            <a class="btn btn-contorno js-wa" href="#"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+        </div>
+    </div>
+    <div class="wrap meio">
+        <a class="marca" href="#inicio" aria-label="ConserttiCar Centro Automotivo, início">
+            <img src="assets/carro.webp" alt="" width="1456" height="352" loading="lazy">
+            <span class="nome">ConserttiCar</span>
+            <span class="sub">Centro Automotivo</span>
+        </a>
+        <nav class="links" aria-label="Rodapé">
+            <a href="#servicos">Serviços</a><a href="#frotas">Frotas</a><a href="#form-os">Agendar</a><a href="#avaliacoes">Avaliações</a><a href="#perguntas">Dúvidas</a><a href="#contato">Contato</a>
+        </nav>
+        <div class="social">
+            <a href="https://www.instagram.com/consertticarcentroautomotivo/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-insta"/></svg></a>
+            <a class="js-wa" href="#" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+            <a class="js-google" href="#" target="_blank" rel="noopener" aria-label="Google Maps"><svg><use href="#i-pin"/></svg></a>
+        </div>
+    </div>
+    <div class="gigante" aria-hidden="true">ConserttiCar</div>
+    <div class="base">
+        <div class="wrap"><span>ConserttiCar Centro Automotivo · Av. Vinte de Janeiro, 416, Boa Viagem, Recife/PE · Movendo você desde 2017</span><span>Versão de demonstração</span></div>
+    </div>
+</footer>
+
+<a class="wa-flutuante js-wa" href="#" aria-label="Falar com a oficina no WhatsApp"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+<nav class="barra-celular" aria-label="Contato rápido">
+    <a class="btn btn-branco js-google" href="#" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Rota</a>
+    <a class="btn btn-wa js-wa" href="#"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+</nav>
+
+<script>
+    // ===== Dados da oficina: edite aqui =====
+    // WhatsApp: the number linked in the Instagram bio ("Agende seu serviço"). The Google listing shows (81) 99376-4925 instead.
+    const WHATSAPP = "5581998772290";
+    const GOOGLE = "https://maps.google.com/?cid=8019410118611544480";
+    // [opens, closes] per weekday (0 = Sunday); 17.5 = 17h30
+    const HORARIO = { 1: [8, 17.5], 2: [8, 17.5], 3: [8, 17.5], 4: [8, 17.5], 5: [8, 17.5], 6: [8, 12] };
+
+    const hm = h => Math.floor(h) + "h" + (h % 1 ? String(Math.round(h % 1 * 60)).padStart(2, "0") : "");
+    const wa = texto => "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(texto);
+    const abrir = url => window.open(url, "_blank", "noopener");
+    const novaAba = (a, url) => { a.href = url; a.target = "_blank"; a.rel = "noopener"; };
+
+    const numero = WHATSAPP.replace(/^55(\d{2})(\d{5})(\d{4})$/, "($1) $2-$3");
+    document.querySelectorAll(".js-wa-numero").forEach(el => el.textContent = numero);
+    document.querySelectorAll(".js-wa").forEach(a => novaAba(a, wa("Olá! Vim pelo site e gostaria de agendar um serviço para o meu carro.")));
+    document.querySelectorAll(".js-wa-frota").forEach(a => novaAba(a, wa("Olá! Vim pelo site e gostaria de falar sobre a manutenção da frota da minha empresa.")));
+    document.querySelectorAll("[data-servico]").forEach(a => novaAba(a, wa("Olá! Vim pelo site e gostaria de agendar: " + a.dataset.servico + ".")));
+    document.querySelectorAll(".js-google").forEach(a => a.href = GOOGLE);
+    document.querySelectorAll(".js-hoje").forEach(el => el.textContent = new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Recife" }).format(new Date()));
+
+    // GA4 events for the client report. clique_maps carries "local" because the review, route and address links share one
+    // Maps URL. Links with data-servico fire clique_servico AND clique_whatsapp; only clique_whatsapp is a key event.
+    const localDoClique = el => {
+        const c = el.closest("#menu-principal,.barra-celular,.wa-flutuante,.infobar,.topo,footer,section");
+        return c ? (c.id || c.classList[0]) : "outro";
+    };
+    document.addEventListener("click", e => {
+        const a = e.target.closest("a");
+        if (!a) return;
+        const local = localDoClique(a);
+        const servico = a.dataset.servico;
+        if (servico) gtag("event", "clique_servico", { local, servico });
+        if (a.dataset.marcar) gtag("event", "clique_diagrama", { servico: a.dataset.marcar });
+        if (a.href.startsWith("https://wa.me/")) gtag("event", "clique_whatsapp", servico ? { local, servico } : { local });
+        else if (a.getAttribute("href") === "#form-os") gtag("event", "clique_agendar", { local });
+        else if (a.classList.contains("js-google")) gtag("event", "clique_maps", { local });
+        else if (a.href.startsWith("tel:")) gtag("event", "clique_telefone", { local });
+        else if (a.href.includes("instagram.com")) gtag("event", "clique_instagram", { local });
+    });
+
+    // ===== Ordem de serviço =====
+    const form = document.getElementById("form-os");
+    const servicos = [...form.querySelectorAll('input[name="servico"]')];
+    const total = document.querySelector(".js-total");
+    const erroServicos = document.getElementById("erro-servicos");
+    const marcados = () => servicos.filter(s => s.checked).map(s => s.value);
+    function contar() {
+        const n = marcados().length;
+        total.textContent = n === 0 ? "Nenhum serviço marcado" : n === 1 ? "1 serviço marcado" : n + " serviços marcados";
+        if (n) erroServicos.hidden = true;
+    }
+    servicos.forEach(s => s.addEventListener("change", contar));
+
+    // Diagram hotspots tick the matching service before the anchor scrolls to the sheet.
+    document.querySelectorAll("[data-marcar]").forEach(a => a.addEventListener("click", () => {
+        const s = servicos.find(x => x.value === a.dataset.marcar);
+        if (!s) return;
+        s.checked = true; contar();
+        const item = s.closest(".item");
+        item.classList.remove("destaque"); void item.offsetWidth; item.classList.add("destaque");
+    }));
+
+    // GA4 forbids personal data and "carro" is free text: strip plates (ABC1234 / ABC1D23), phone numbers with or without
+    // area code and separators, and any 5+ digit run. Two consecutive years ("2014 2015") look like a phone number but stay.
+    const PLACA = /\b[a-z]{3}-?\d[a-z0-9]\d{2}\b/gi;
+    const TELEFONE = /(\(?\b\d{2}\)?\s*)?\b9?\d{4}[\s.-]?\d{4}\b/g;
+    const DOIS_ANOS = /^(19|20)\d{2}[\s.-]?(19|20)\d{2}$/;
+    const semDadoPessoal = t => t.replace(PLACA, "")
+        .replace(TELEFONE, m => DOIS_ANOS.test(m.trim()) ? m : "")
+        .replace(/\d{5,}/g, "")
+        .replace(/\s+/g, " ").trim().slice(0, 60);
+
+    // Only the name of the first field touched goes to GA4, never its value.
+    let formularioIniciado = false;
+    form.addEventListener("input", e => {
+        if (formularioIniciado) return;
+        formularioIniciado = true;
+        gtag("event", "inicio_formulario", { campo: e.target.name });
+    });
+
+    // "O mais cedo possível" and specific days are mutually exclusive.
+    const dias = [...form.querySelectorAll('input[name="dia"]')];
+    const diasLista = document.getElementById("dias-lista");
+    const erroDias = document.getElementById("erro-dias");
+    const modo = () => form.querySelector('input[name="quando"]:checked').value;
+    form.querySelectorAll('input[name="quando"]').forEach(r => r.addEventListener("change", () => {
+        const porDia = modo() === "dias";
+        diasLista.hidden = !porDia; erroDias.hidden = true;
+        if (!porDia) dias.forEach(d => d.checked = false);
+    }));
+    dias.forEach(d => d.addEventListener("change", () => { if (dias.some(x => x.checked)) erroDias.hidden = true; }));
+
+    form.addEventListener("submit", e => {
+        e.preventDefault();
+        const lista = marcados();
+        if (!lista.length) { erroServicos.hidden = false; servicos[0].focus(); return; }
+        const v = n => form.elements[n].value.trim();
+        for (const n of ["nome", "carro"]) {
+            if (!v(n)) {
+                form.elements[n].focus();
+                form.elements[n].setCustomValidity("Preencha este campo");
+                form.elements[n].reportValidity();
+                form.elements[n].setCustomValidity("");
+                return;
+            }
+        }
+        let quando;
+        if (modo() === "cedo") {
+            quando = "Quando: o mais cedo possível";
+        } else {
+            const escolhidos = dias.filter(d => d.checked).map(d => d.value);
+            if (!escolhidos.length) { erroDias.hidden = false; dias[0].focus(); return; }
+            quando = "Dias possíveis: " + (escolhidos.length === dias.length ? "qualquer dia da semana"
+                : escolhidos.length === 1 ? escolhidos[0]
+                : escolhidos.slice(0, -1).join(", ") + " ou " + escolhidos[escolhidos.length - 1]);
+        }
+        let msg = "Olá! Vim pelo site e montei uma ordem de serviço.\n\n" +
+            "Nome: " + v("nome") + "\nCarro: " + v("carro") + "\n\nServiços:\n" + lista.map(s => "• " + s).join("\n") + "\n\n" + quando;
+        if (v("obs")) msg += "\nO que está acontecendo: " + v("obs");
+        gtag("event", "envio_formulario", {
+            servicos: lista.join(", ").slice(0, 100), quantidade: lista.length, carro: semDadoPessoal(v("carro")), com_descricao: v("obs") ? "sim" : "nao"
+        });
+        abrir(wa(msg));
+    });
+
+    // ===== Aberto / fechado, always in Recife's time zone regardless of the visitor's =====
+    function agoraRecife() {
+        const p = new Intl.DateTimeFormat("en-US", { timeZone: "America/Recife", weekday: "short", hour: "numeric", minute: "numeric", hourCycle: "h23" })
+            .formatToParts(new Date());
+        const g = t => p.find(x => x.type === t).value;
+        return { dia: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(g("weekday")), hora: Number(g("hour")) + Number(g("minute")) / 60 };
+    }
+    function proxima(dia, hora) {
+        const nomes = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
+        if (HORARIO[dia] && hora < HORARIO[dia][0]) return "abre hoje às " + hm(HORARIO[dia][0]);
+        for (let i = 1; i <= 7; i++) {
+            const d = (dia + i) % 7;
+            if (HORARIO[d]) return (i === 1 ? "abre amanhã" : "abre " + nomes[d]) + " às " + hm(HORARIO[d][0]);
+        }
+    }
+    function atualizar() {
+        const { dia, hora } = agoraRecife();
+        const h = HORARIO[dia];
+        const aberto = Boolean(h) && hora >= h[0] && hora < h[1];
+        const texto = aberto ? "Aberto agora, fecha às " + hm(h[1]) : "Fechado agora, " + proxima(dia, hora);
+        document.querySelectorAll(".js-status").forEach(s => {
+            s.classList.toggle("aberto", aberto); s.classList.toggle("fechado", !aberto);
+            s.querySelector(".js-status-texto").textContent = texto;
+        });
+        document.querySelectorAll(".horarios tr").forEach(tr => tr.classList.toggle("hoje", Number(tr.dataset.dia) === dia));
+    }
+    atualizar(); setInterval(atualizar, 60000);
+
+    // Desktop: the floating WhatsApp pill slides in once the hero's buttons scroll away.
+    const flutuante = document.querySelector(".wa-flutuante");
+    new IntersectionObserver(([e]) => flutuante.classList.toggle("visivel", !e.isIntersecting && e.boundingClientRect.top < 0))
+        .observe(document.querySelector(".abertura .acoes"));
+
+    // Phone menu
+    const cab = document.querySelector(".topo");
+    const botaoMenu = document.querySelector(".menu-btn");
+    function abrirMenu(abrir) {
+        cab.classList.toggle("aberto", abrir);
+        document.body.classList.toggle("menu-aberto", abrir);
+        botaoMenu.setAttribute("aria-expanded", abrir);
+        botaoMenu.setAttribute("aria-label", abrir ? "Fechar menu" : "Abrir menu");
+        if (abrir) cab.style.setProperty("--menu-topo", cab.getBoundingClientRect().bottom + "px");
+    }
+    botaoMenu.addEventListener("click", () => abrirMenu(!cab.classList.contains("aberto")));
+    document.querySelectorAll(".topo nav .nav-link, [data-fecha-menu], .menu-extra .js-wa").forEach(a => a.addEventListener("click", () => abrirMenu(false)));
+    document.addEventListener("keydown", e => { if (e.key === "Escape" && cab.classList.contains("aberto")) { abrirMenu(false); botaoMenu.focus(); } });
+    window.addEventListener("resize", () => { if (window.innerWidth > 860 && cab.classList.contains("aberto")) abrirMenu(false); });
+
+    // Active menu link on click and while scrolling. Clicking locks the highlight briefly so the smooth scroll past
+    // other sections doesn't flicker it.
+    const links = [...document.querySelectorAll(".topo nav .nav-link")];
+    const alvos = links.map(a => document.querySelector(a.getAttribute("href")));
+    function marcar(i) {
+        links.forEach((a, j) => {
+            a.classList.toggle("ativo", j === i);
+            if (j === i) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+        });
+    }
+    let travado = false, timerTrava;
+    links.forEach((a, i) => a.addEventListener("click", () => {
+        marcar(i); travado = true; clearTimeout(timerTrava);
+        timerTrava = setTimeout(() => { travado = false; }, 900);
+    }));
+    function aoRolar() {
+        if (travado) return;
+        const linha = cab.offsetHeight + window.innerHeight * 0.3;
+        let atual = -1;
+        alvos.forEach((sec, i) => { if (sec.getBoundingClientRect().top <= linha) atual = i; });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) atual = alvos.length - 1;
+        marcar(atual);
+    }
+    let pendente = false;
+    window.addEventListener("scroll", () => { if (!pendente) { pendente = true; requestAnimationFrame(() => { pendente = false; aoRolar(); }); } }, { passive: true });
+    aoRolar();
+</script>
+</body>
+</html>
