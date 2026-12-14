@@ -384,8 +384,11 @@
   .rodape .social a{width:40px;height:40px;border-radius:50%;border:1px solid #333;display:flex;align-items:center;justify-content:center;color:#DDD}
   .rodape .social a:hover{background:var(--laranja);border-color:var(--laranja);color:#fff}
   .rodape .social svg{width:18px;height:18px}
-  .rodape .base{border-top:1px solid #222;padding:18px 0}
+  /* Bottom room so the floating WhatsApp button and status pill never cover the creator credit */
+  .rodape .base{border-top:1px solid #222;padding:18px 0 100px}
   .rodape .base .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.8rem}
+  .rodape .credito a{color:var(--branco);text-decoration:underline;text-underline-offset:3px}
+  .rodape .credito a:hover{color:var(--laranja-vivo)}
   .rodape .rodape-servicos{grid-column:span 2}
   .rodape .rodape-servicos ul{grid-template-rows:repeat(5,auto);grid-auto-flow:column;column-gap:40px}
   @media (max-width:900px){
@@ -411,6 +414,7 @@
     .barra-celular .btn{font-size:1.2rem;padding:.7em .6em .6em}
     .barra-celular .btn-wa{background:var(--wa);color:#fff}
     body{padding-bottom:104px}
+    .rodape .base{padding-bottom:18px}
   }
 </style>
 </head>
@@ -823,7 +827,7 @@
     </div>
   </div>
   <div class="base">
-    <div class="wrap"><span>L. AutoServcar, CNPJ 15.569.560/0001-39</span></div>
+    <div class="wrap"><span>L. AutoServcar, CNPJ 15.569.560/0001-39</span><span class="credito">Site criado e mantido por Raphael Soares · <a href="https://raphael.com.ph" target="_blank" rel="noopener">raphael.com.ph</a></span></div>
   </div>
 </footer>
 

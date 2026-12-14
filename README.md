@@ -14,6 +14,17 @@ firebase target:apply hosting <cliente> <site-id>
 ```
 Depois, crie `sites/<cliente>/public/` e adicione um bloco em `firebase.json` com `"target": "<cliente>"`.
 
+## Crédito no rodapé (todo site, sempre)
+Todo site, da demonstração à produção, leva no rodapé quem criou e mantém o site, com link para raphael.com.ph. É por ele
+que um visitante (ou o próprio cliente) acha como falar comigo. Ele nunca sai, nem na troca de demonstração para produção.
+```html
+<span class="credito">Site criado e mantido por Raphael Soares · <a href="https://raphael.com.ph" target="_blank" rel="noopener">raphael.com.ph</a></span>
+```
+- Visível sem esforço: mesmo tamanho do texto da base do rodapé, link com cor de destaque e sublinhado.
+- Botão flutuante (WhatsApp, status) não pode cobrir o crédito: dê folga embaixo da base do rodapé no computador e
+  confira com a página rolada até o fim, no computador e no celular.
+- `rel="noopener"` sem `noreferrer`, para o raphael.com.ph saber de qual site veio a visita.
+
 ## Publicar
 Nenhum workflow do GitHub roda sozinho neste repo: todo deploy é manual (CLI ou "Run workflow" no Actions).
 ```bash
@@ -23,11 +34,11 @@ firebase deploy --only hosting                       # todos
 
 ## Checklist da demonstração (antes do "sim")
 - [ ] `<meta name="robots" content="noindex, nofollow">` presente
-- [ ] Rodapé com "Versão de demonstração"
+- [ ] Rodapé com "Versão de demonstração" e o crédito
 - [ ] Se o cliente recusar: `firebase hosting:disable --site <site-id>` no mesmo dia
 
 ## Checklist de produção (depois do "sim")
-- [ ] Remover `noindex` e o texto de demonstração
+- [ ] Remover `noindex` e o texto de demonstração (o crédito fica)
 - [ ] Domínio no CNPJ do cliente; apontar DNS (Console > Hosting > Adicionar domínio personalizado)
 - [ ] Atualizar o link "Website" na ficha do Google do cliente, com UTM (`?utm_source=google&utm_medium=organic&utm_campaign=ficha_google`)
 

@@ -635,7 +635,8 @@ textarea {
     bottom: 0;
     width: 100%;
     line-height: 20px;
-    padding: 20px;
+    /* Bottom room so the floating WhatsApp button never covers the creator credit on narrow screens */
+    padding: 20px 20px 96px;
     color: #e5e7f2;
     background-color: #008b3a;
     font-weight: 600;

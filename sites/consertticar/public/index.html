@@ -584,8 +584,11 @@
         font-family: var(--marca); font-weight: 700; font-size: min(11vw, 10rem); line-height: .9; letter-spacing: .02em; text-align: center;
         color: transparent; -webkit-text-stroke: 1.5px rgba(255, 255, 255, .13); margin: 24px 0 -.1em; white-space: nowrap; user-select: none;
     }
-    .rodape .base { position: relative; border-top: 1px solid var(--linha); padding: 18px 0; font-size: .8rem; }
+    /* Bottom room so the floating WhatsApp pill never covers the creator credit */
+    .rodape .base { position: relative; border-top: 1px solid var(--linha); padding: 18px 0 92px; font-size: .8rem; }
     .rodape .base .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+    .rodape .credito a { color: var(--branco); text-underline-offset: 3px; }
+    .rodape .credito a:hover { color: var(--vermelho-claro); }
     @media (max-width: 760px) { .chamada .acoes, .chamada .btn { width: 100%; } .rodape .meio { flex-direction: column; align-items: flex-start; } }
 
     /* WhatsApp: floating pill on desktop, floating capsule on phones */
@@ -607,6 +610,7 @@
         .barra-celular .btn { padding: .85em .6em; font-size: .95rem; border-radius: 999px; }
         .barra-celular .btn-branco { color: var(--tinta); border: 2px solid var(--linha-clara); }
         body { padding-bottom: 84px; }
+        .rodape .base { padding-bottom: 18px; }
     }
 </style>
 </head>
@@ -978,7 +982,7 @@
     </div>
     <div class="gigante" aria-hidden="true">ConserttiCar</div>
     <div class="base">
-        <div class="wrap"><span>ConserttiCar Centro Automotivo · Av. Vinte de Janeiro, 416, Boa Viagem, Recife/PE · Movendo você desde 2017</span><span>Versão de demonstração</span></div>
+        <div class="wrap"><span>ConserttiCar Centro Automotivo · Av. Vinte de Janeiro, 416, Boa Viagem, Recife/PE · Movendo você desde 2017</span><span class="credito">Versão de demonstração · Site criado e mantido por Raphael Soares · <a href="https://raphael.com.ph" target="_blank" rel="noopener">raphael.com.ph</a></span></div>
     </div>
 </footer>
 
