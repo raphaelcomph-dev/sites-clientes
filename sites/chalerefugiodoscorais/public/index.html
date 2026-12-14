@@ -60,7 +60,7 @@ p{margin:0}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
 section{padding:88px 0}
 .eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
-.lead{font-size:19px;color:var(--muted);max-width:640px;margin-top:16px}
+.lead{font-size:19px;color:var(--muted);margin-top:16px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s, background .15s}
 .btn:hover{transform:translateY(-1px)}
 .btn-sun{background:var(--sun);color:var(--ink)}
@@ -204,9 +204,12 @@ header.top.solid .menu-btn{background:var(--sand-2);color:var(--ink)}
 .info-grid div{background:#fff;border-radius:12px;padding:22px}
 .info-grid b{display:block;font-family:var(--serif);font-size:26px;color:var(--teal-d);font-weight:600;margin-bottom:4px}
 .info-grid span{color:var(--muted);font-size:15px}
-.rules{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+.info-bottom{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px;align-items:center}
+.rules{grid-column:span 2;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+@media (max-width:900px){.info-bottom{grid-template-columns:1fr}.rules{grid-column:auto;flex-direction:row;flex-wrap:wrap}}
 .rules span{background:#fff;border-radius:999px;padding:8px 16px;font-size:15px}
-.cancel{margin-top:16px;background:#fff;border-radius:12px;padding:22px;max-width:820px}
+.cancel{grid-column:span 2;background:#fff;border-radius:12px;padding:22px}
+@media (max-width:900px){.cancel{grid-column:auto}}
 .cancel b{display:block;font-family:var(--serif);font-size:22px;color:var(--teal-d);font-weight:600;margin-bottom:6px}
 .cancel p{color:var(--muted);font-size:15px}
 
@@ -248,8 +251,9 @@ form.wa small{color:var(--muted);font-size:13px;text-align:center}
 @media (max-width:520px){.cal-wrap{padding:12px}.cal-grid .d{height:40px;font-size:14px}}
 .platforms{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
 .platforms p{font-weight:700;color:var(--teal-d);margin-bottom:12px}
-.platforms div{display:flex;flex-wrap:wrap;gap:10px}
-.platforms .btn{min-height:44px;padding:0 18px;font-size:15px}
+.platforms div{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.platforms .btn{min-height:44px;padding:0 12px;font-size:15px;text-align:center}
+@media (max-width:420px){.platforms div{gap:8px}.platforms .btn{padding:0 6px;font-size:14px}}
 .contact-list{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
 .contact-list a{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-weight:500}
 .contact-list a:hover{color:var(--teal)}
@@ -427,7 +431,7 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
     <img src="assets/hero.webp" alt="Varanda do chalé com piscina privativa, o jardim e o portão que dá na praia, com o mar ao fundo" fetchpriority="high">
   </picture>
   <div class="wrap">
-    <h1>Saiu do chalé, já está na praia</h1>
+    <h1>Saiu do chalé<br>Já está na praia</h1>
     <p>Dois chalés pé na areia de verdade na Praia do Bitingui, em Japaratinga (AL): o mar na frente da varanda, piscina privativa e o jardim que termina na praia.</p>
     <div class="ctas">
       <a class="btn btn-sun" href="#reservar">Consultar datas</a>
@@ -723,14 +727,16 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
       <div><b>Pets</b><span>De todos os portes, sem taxa extra.</span></div>
       <div><b>Crianças</b><span>De todas as idades. Colchões extras conforme o número de hóspedes.</span></div>
     </div>
-    <div class="rules">
-      <span>Proibido fumar dentro dos chalés</span>
-      <span>Sem festas e silêncio das 22h às 8h: respeito ao sossego da praia</span>
-      <span>Reserve pelo WhatsApp, Airbnb ou Booking</span>
-    </div>
-    <div class="cancel">
-      <b>Cancelamento</b>
-      <p>Reservou pelo Airbnb ou pelo Booking? Vale a política da plataforma. Reservou direto com o Roberto pelo WhatsApp? A política é mais flexível e combinada com ele: pode ser reembolso, remarcação das datas ou um crédito para remarcar depois, se você ainda não souber a nova data.</p>
+    <div class="info-bottom">
+      <div class="cancel">
+        <b>Cancelamento</b>
+        <p>Reservou pelo Airbnb ou pelo Booking? Vale a política da plataforma. Reservou direto com o Roberto pelo WhatsApp? A política é mais flexível e combinada com ele: pode ser reembolso, remarcação das datas ou um crédito para remarcar depois, se você ainda não souber a nova data.</p>
+      </div>
+      <div class="rules">
+        <span>Proibido fumar dentro dos chalés</span>
+        <span>Sem festas e silêncio das 22h às 8h: respeito ao sossego da praia</span>
+        <span>Reserve pelo WhatsApp, Airbnb ou Booking</span>
+      </div>
     </div>
   </div>
 </section>
