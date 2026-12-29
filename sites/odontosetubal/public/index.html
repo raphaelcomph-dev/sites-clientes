@@ -1,0 +1,1458 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OdontoSetúbal | Dentista em Setúbal, Boa Viagem, Recife</title>
+<meta name="description" content="Consultório odontológico do casal Dr. Adevaldo Montalvão e Dra. Kayna Hayzza, em Setúbal, Boa Viagem. Implantes, próteses, aparelho, facetas, odontopediatria e harmonização orofacial. Nota 5,0 no Google. Agende pelo WhatsApp.">
+<!-- DEMONSTRAÇÃO: remova a linha abaixo quando o site for para o domínio oficial -->
+<meta name="robots" content="noindex, nofollow">
+<script>
+    const GA_ID = ""; // GA4 measurement ID (G-XXXXXXX); empty disables tracking
+
+    // ?interno=1 marks this browser as the maintainer's and ?interno=0 unmarks it; marked browsers never load GA4.
+    // The parameter is stripped from the URL so a shared link can't mark a customer's device by mistake.
+    let visitaInterna = false;
+    try {
+        const url = new URL(location.href);
+        const pedido = url.searchParams.get("interno");
+        if (pedido === "1") localStorage.setItem("visita_interna", "1");
+        if (pedido === "0") localStorage.removeItem("visita_interna");
+        if (pedido !== null) {
+            url.searchParams.delete("interno");
+            history.replaceState(null, "", url.pathname + url.search + url.hash);
+        }
+        visitaInterna = localStorage.getItem("visita_interna") === "1";
+    } catch (e) {}
+
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    if (GA_ID && !visitaInterna) {
+        const s = document.createElement("script");
+        s.async = true;
+        s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+        document.head.appendChild(s);
+        gtag("js", new Date());
+        gtag("config", GA_ID);
+    }
+
+    // Scroll reveals only hide content when scripting is available.
+    document.documentElement.classList.add("js");
+</script>
+<meta property="og:title" content="OdontoSetúbal | Seu sorriso, cuidado a quatro mãos">
+<meta property="og:description" content="Consultório odontológico em Setúbal, Boa Viagem. Nota 5,0 no Google. Agende pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<!-- Crawlers need an absolute URL: update it when the site moves to the official domain -->
+<meta property="og:image" content="https://odontosetubal.web.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#0E2B27">
+<!-- PNG first for browsers that ignore SVG icons (Safari); the SVG follows the light or dark browser theme. -->
+<link rel="icon" type="image/png" sizes="96x96" href="assets/icone-96.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="assets/icone.svg">
+<link rel="apple-touch-icon" href="assets/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Bodoni Moda is pinned to its text optical size (opsz 14): the display cut has hairlines too thin to read comfortably. -->
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,14,400..700;1,14,400..700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/casal.webp" fetchpriority="high">
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "OdontoSetúbal",
+    "alternateName": "Consultório Odontosetúbal",
+    "slogan": "Seu sorriso, cuidado a quatro mãos",
+    "telephone": "+55-81-99528-3591",
+    "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Cruzeiro do Forte, 451",
+        "addressLocality": "Recife",
+        "addressRegion": "PE",
+        "postalCode": "51030-620",
+        "addressCountry": "BR"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": -8.1374569, "longitude": -34.912781 },
+    "areaServed": ["Setúbal", "Boa Viagem", "Recife"],
+    "openingHoursSpecification": [{
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "17:00"
+    }],
+    "sameAs": ["https://www.instagram.com/odontosetubal/", "https://www.instagram.com/casalodontope/"]
+}
+</script>
+<style>
+    :root {
+        --verde: #0E2B27;
+        --verde-fundo: #0A211E;
+        --verde-claro: #1B4039;
+        --marfim: #FAF8F3;
+        --areia: #F1EDE3;
+        --linha: #DFD9CA;
+        --tinta: #14201E;
+        --tinta-suave: #4A5755;
+        --ouro: #B58D3D;
+        --ouro-texto: #7F5F17;
+        --ouro-claro: #E3C47E;
+        --wa: #25D366;
+        --serifa: "Bodoni Moda", "Didot", "Bodoni MT", Georgia, serif;
+        --sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+        --arco: 999px 999px 22px 22px;
+        --raio: 18px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+        margin: 0;
+        background: var(--marfim);
+        color: var(--tinta);
+        font: 400 1.0625rem/1.6 var(--sans);
+        -webkit-font-smoothing: antialiased;
+    }
+    img, svg, iframe { display: block; max-width: 100%; }
+    img { height: auto; }
+    a { color: inherit; }
+    h1, h2, h3, p, ul, ol, figure, blockquote { margin: 0; padding: 0; }
+    ul, ol { list-style: none; }
+    button, input, select { font: inherit; color: inherit; }
+    :focus-visible { outline: 3px solid var(--ouro); outline-offset: 3px; border-radius: 4px; }
+    [id] { scroll-margin-top: 88px; }
+    .wrap { width: min(1160px, 100% - 40px); margin-inline: auto; }
+    .pular {
+        position: absolute;
+        left: 12px;
+        top: -60px;
+        z-index: 100;
+        background: var(--verde);
+        color: #fff;
+        padding: 10px 16px;
+        border-radius: 8px;
+    }
+    .pular:focus { top: 12px; }
+
+    h1, h2 { font-family: var(--serifa); font-weight: 500; letter-spacing: -.012em; line-height: 1.04; text-wrap: balance; }
+    h1 { font-size: clamp(2.7rem, 6.4vw, 4.75rem); }
+    h2 { font-size: clamp(2.05rem, 4.3vw, 3.2rem); }
+    h1 em, h2 em { font-style: italic; font-weight: 500; color: var(--ouro-texto); }
+    h1 em { white-space: nowrap; }
+    .escuro h2 em { color: var(--ouro-claro); }
+    .sobre {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 18px;
+        font-size: .82rem;
+        font-weight: 700;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+        color: var(--ouro-texto);
+    }
+    .sobre::before { content: ""; width: 34px; height: 1px; background: currentColor; }
+    .escuro .sobre { color: var(--ouro-claro); }
+    .lede { font-size: 1.14rem; color: var(--tinta-suave); max-width: 34em; text-wrap: pretty; }
+    .escuro .lede { color: #C9D4D1; }
+    .estrelas { color: var(--ouro); letter-spacing: .08em; }
+
+    .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 12px 26px;
+        border: 1.5px solid transparent; border-radius: 999px; font-weight: 700; font-size: 1.02rem; text-decoration: none; cursor: pointer;
+        transition: transform .18s ease, background-color .18s ease, color .18s ease, border-color .18s ease;
+    }
+    .btn svg { width: 21px; height: 21px; flex: none; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-verde { background: var(--verde); color: #fff; }
+    .btn-verde:hover { background: var(--verde-claro); }
+    .btn-ouro { background: var(--ouro-claro); color: var(--verde-fundo); }
+    .btn-ouro:hover { background: #EDD397; }
+    .btn-linha { border-color: var(--linha); color: var(--tinta); background: transparent; }
+    .btn-linha:hover { border-color: var(--tinta); }
+    .escuro .btn-linha { border-color: rgba(255, 255, 255, .28); color: #fff; }
+    .escuro .btn-linha:hover { border-color: #fff; }
+    .btn-wa { background: var(--wa); color: #062B14; }
+
+    /* ===== Topo ===== */
+    .topo {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: rgba(250, 248, 243, .9);
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid transparent;
+        transition: border-color .2s;
+    }
+    .topo.rolou { border-color: var(--linha); }
+    .topo .wrap { display: flex; align-items: center; gap: 28px; min-height: 70px; }
+    .marca { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; margin-right: auto; }
+    .marca svg { width: 46px; height: 42px; color: var(--ouro); }
+    .marca-nome { font: 600 1.6rem/1 var(--serifa); letter-spacing: .005em; color: #8F6C1F; }
+    .topo nav { display: flex; gap: 22px; }
+    .topo nav a {
+        text-decoration: none; font-weight: 600; font-size: .98rem; padding: 8px 0; border-bottom: 1.5px solid transparent;
+        white-space: nowrap;
+    }
+    .topo nav a:hover { border-color: var(--ouro); }
+    .topo .btn { min-height: 44px; padding: 8px 20px; font-size: .96rem; }
+    .menu-btn {
+        display: none;
+        min-height: 44px;
+        padding: 0 16px;
+        border: 1.5px solid var(--linha);
+        border-radius: 999px;
+        background: none;
+        font-weight: 700;
+        cursor: pointer;
+    }
+
+    /* ===== Abertura ===== */
+    .abertura { padding: clamp(36px, 6vw, 76px) 0 clamp(56px, 8vw, 104px); overflow: hidden; }
+    .abertura .wrap { display: grid; grid-template-columns: 1.08fr .92fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
+    .abertura h1 { margin-bottom: 26px; }
+    .acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+    .provas { display: flex; flex-wrap: wrap; gap: 14px 30px; margin-top: 40px; padding-top: 26px; border-top: 1px solid var(--linha); }
+    .nota-mini { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
+    .nota-mini b { font: 500 2.3rem/1 var(--serifa); }
+    .nota-mini span { display: grid; font-size: .92rem; line-height: 1.35; color: var(--tinta-suave); }
+    .nota-mini .estrelas { color: var(--ouro); font-size: 1.05rem; }
+    .status { display: inline-flex; align-items: center; gap: 10px; font-size: .96rem; font-weight: 600; }
+    .status::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #B9B3A4; flex: none; }
+    .status.aberto::before { background: #1FA353; box-shadow: 0 0 0 5px rgba(31, 163, 83, .16); }
+
+    .retrato { position: relative; width: min(440px, 100%); margin-inline: auto; }
+    .retrato img {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+        object-position: 50% 0;
+        border-radius: var(--arco);
+        background: var(--areia);
+    }
+    .orbita {
+        position: absolute;
+        left: 50%;
+        top: 56%;
+        width: 136%;
+        max-width: none;
+        transform: translate(-50%, -50%);
+        z-index: 0;
+        pointer-events: none;
+        overflow: visible;
+    }
+    .orbita.frente { z-index: 2; }
+    .orbita ellipse { fill: none; stroke: var(--ouro); stroke-width: 2.2; vector-effect: non-scaling-stroke; }
+    .orbita circle { fill: var(--ouro); }
+    .retrato figcaption { position: relative; z-index: 3; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+    .cracha {
+        display: grid;
+        padding: 12px 16px;
+        background: #fff;
+        border: 1px solid var(--linha);
+        border-radius: 14px;
+        font-size: .84rem;
+        line-height: 1.35;
+        color: var(--tinta-suave);
+    }
+    .cracha b { font: 600 1.08rem/1.25 var(--serifa); color: var(--tinta); }
+
+    /* ===== Seções ===== */
+    .sec { padding: clamp(64px, 9vw, 120px) 0; }
+    .escuro { background: var(--verde); color: #fff; }
+    .areia { background: var(--areia); }
+    .cabeca { display: grid; gap: 18px; max-width: 46rem; margin-bottom: clamp(36px, 5vw, 60px); }
+    .cabeca .sobre { margin-bottom: 0; }
+
+    /* Tratamentos */
+    .grupo {
+        display: grid;
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+        gap: 16px 40px;
+        align-items: center;
+        padding: 30px 0;
+        border-top: 1px solid var(--linha);
+    }
+    .grupo:last-child { border-bottom: 1px solid var(--linha); }
+    .grupo h3 { font: 600 clamp(1.5rem, 2.6vw, 1.95rem)/1.12 var(--serifa); letter-spacing: -.01em; }
+    .grupo p { margin-top: 6px; color: var(--tinta-suave); }
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+    .chips button {
+        display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 8px 12px 8px 20px; background: #fff;
+        border: 1px solid var(--linha); border-radius: 999px; font-weight: 600; cursor: pointer;
+        transition: background-color .18s, color .18s, border-color .18s;
+    }
+    .chips button::after {
+        content: "+";
+        display: grid;
+        place-items: center;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        background: var(--areia);
+        color: var(--ouro-texto);
+        font-size: 1.2rem;
+        font-weight: 700;
+        line-height: 1;
+        transition: inherit;
+    }
+    .chips button:hover { border-color: var(--tinta); }
+    .chips button[aria-pressed="true"] { background: var(--verde); border-color: var(--verde); color: #fff; }
+    .chips button[aria-pressed="true"]::after { content: "✓"; background: var(--ouro-claro); color: var(--verde-fundo); font-size: 1rem; }
+    .selecao {
+        display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 76px;
+        margin-top: 26px; padding: 12px 14px 12px 24px; border: 1px dashed #C9C1AC; border-radius: 22px; color: var(--tinta-suave);
+        transition: background-color .25s, color .25s, border-color .25s, box-shadow .25s;
+    }
+    /* Sticks to the bottom of the viewport while the section scrolls, so the button stays reachable from any group. */
+    .selecao.ativa {
+        position: sticky; bottom: 14px; z-index: 30; background: var(--verde); border: 1px solid var(--verde); color: #fff;
+        box-shadow: 0 14px 34px rgba(10, 33, 30, .3);
+    }
+    .selecao-texto { flex: 1 1 16em; }
+    .selecao-texto b { color: var(--ouro-claro); }
+    .selecao-acoes { display: flex; align-items: center; gap: 6px; }
+    .selecao-acoes[hidden] { display: none; }
+    .selecao-limpar {
+        min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: none; color: #C9D4D1; font-weight: 600;
+        text-decoration: underline; text-underline-offset: 3px; cursor: pointer;
+    }
+    .selecao .btn { min-height: 48px; gap: 0; }
+    .selecao .btn svg { margin-left: 10px; }
+    .dica { margin-top: 22px; font-size: .95rem; color: var(--tinta-suave); }
+
+    /* O casal */
+    .casal .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(36px, 6vw, 92px); align-items: center; }
+    .casal h2 { margin-bottom: 24px; }
+    .casal .lede + .lede { margin-top: 16px; }
+    .dupla { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 2.4vw, 30px); align-items: start; }
+    .dupla figure:last-child { margin-top: clamp(28px, 5vw, 64px); }
+    .dupla img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--arco); background: var(--verde-claro); }
+    .dupla figcaption { margin-top: 18px; }
+    .dupla h3 { font: 600 1.45rem/1.15 var(--serifa); }
+    .dupla .cro {
+        display: block;
+        margin: 6px 0 10px;
+        font-size: .8rem;
+        font-weight: 700;
+        letter-spacing: .1em;
+        text-transform: uppercase;
+        color: var(--ouro-claro);
+    }
+    .dupla .cro span { white-space: nowrap; }
+    .dupla p { font-size: .98rem; color: #C9D4D1; }
+
+    /* Consultório */
+    .consultorio .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(36px, 6vw, 88px); align-items: center; }
+    .mosaico { display: grid; grid-template-columns: 1.15fr 1fr; grid-template-rows: auto auto; gap: 14px; }
+    .mosaico figure { position: relative; overflow: hidden; border-radius: var(--raio); background: var(--linha); }
+    .mosaico img { width: 100%; height: 100%; object-fit: cover; }
+    .mosaico .alta { grid-row: span 2; border-radius: var(--arco); }
+    .mosaico .alta img { aspect-ratio: 5 / 8; }
+    .mosaico figure:not(.alta) img { aspect-ratio: 1 / 1; }
+    .mosaico figcaption {
+        position: absolute;
+        left: 10px;
+        bottom: 10px;
+        padding: 5px 12px;
+        border-radius: 999px;
+        background: rgba(250, 248, 243, .94);
+        font-size: .82rem;
+        font-weight: 600;
+    }
+    .consultorio h2 { margin-bottom: 22px; }
+    .fatos { margin-top: 30px; border-top: 1px solid var(--linha); }
+    .fatos li { display: flex; gap: 16px; align-items: flex-start; padding: 18px 0; border-bottom: 1px solid var(--linha); }
+    .fatos svg { width: 26px; height: 26px; flex: none; margin-top: 2px; color: var(--ouro-texto); }
+    .fatos b { display: block; }
+    .fatos span { color: var(--tinta-suave); font-size: .98rem; }
+
+    /* Sorrisos */
+    .sorrisos .cabeca { max-width: 40rem; }
+    .galeria { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; align-items: start; }
+    .galeria-coluna { display: grid; gap: 14px; }
+    .caso { position: relative; overflow: hidden; border-radius: var(--raio); background: var(--linha); }
+    .caso img { width: 100%; }
+    .caso span {
+        position: absolute; left: 10px; top: 10px; padding: 4px 11px; border-radius: 999px; background: rgba(250, 248, 243, .94);
+        font-size: .76rem; font-weight: 700; letter-spacing: .04em;
+    }
+    .caso .depois { left: auto; top: auto; right: 10px; bottom: 10px; background: var(--verde); color: #fff; }
+    .caso.lado .depois { top: 10px; bottom: auto; }
+    .caso .tipo { top: auto; bottom: 10px; background: rgba(10, 33, 30, .78); color: #fff; }
+    .sorrisos .rodape-sec {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px 32px;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 28px;
+    }
+    .aviso { font-size: .92rem; color: var(--tinta-suave); max-width: 36em; }
+
+    /* Avaliações */
+    .avaliacoes .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(36px, 6vw, 92px); align-items: start; }
+    .avaliacoes h2 { margin-bottom: 30px; }
+    .nota { display: inline-grid; gap: 4px; text-decoration: none; margin-bottom: 30px; }
+    .nota b { font: 500 clamp(5rem, 11vw, 8rem)/.9 var(--serifa); letter-spacing: -.03em; }
+    .nota .estrelas { font-size: 1.5rem; }
+    .nota small { font-size: .98rem; color: var(--tinta-suave); display: inline-flex; align-items: center; gap: 8px; }
+    .nota small svg { width: 18px; height: 18px; }
+    .depoimentos { display: grid; gap: 28px; }
+    .depoimentos .destaque { padding-bottom: 30px; border-bottom: 1px solid var(--linha); }
+    .depoimentos blockquote { font-size: 1.02rem; text-wrap: pretty; }
+    .depoimentos .destaque blockquote { font: italic 500 clamp(1.4rem, 2.5vw, 1.85rem)/1.36 var(--serifa); }
+    .depoimentos figcaption {
+        display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: .92rem; color: var(--tinta-suave);
+    }
+    .depoimentos .destaque figcaption { margin-top: 14px; }
+    .depoimentos figcaption b { color: var(--tinta); }
+    .depoimentos-grade { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .depoimentos-grade figure {
+        display: grid; align-content: space-between; gap: 16px; padding: 20px 22px; background: #fff; border: 1px solid var(--linha);
+        border-radius: var(--raio);
+    }
+
+    /* Agendar */
+    .agendar .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(36px, 6vw, 88px); align-items: start; }
+    .agendar h2 { margin-bottom: 22px; }
+    /* The right column of these two sections is much taller than the intro; the intro follows the scroll so the left never sits empty. */
+    @media (min-width: 981px) {
+        .agendar .wrap > :first-child, .avaliacoes .wrap > :first-child { position: sticky; top: 104px; }
+    }
+    .passos { margin-top: 34px; counter-reset: passo; display: grid; gap: 20px; }
+    .passos li { counter-increment: passo; display: grid; grid-template-columns: 46px 1fr; gap: 16px; align-items: start; color: #C9D4D1; }
+    .passos li::before {
+        content: counter(passo);
+        display: grid;
+        place-items: center;
+        width: 46px;
+        height: 46px;
+        border: 1px solid rgba(227, 196, 126, .5);
+        border-radius: 50%;
+        font: italic 600 1.3rem/1 var(--serifa);
+        color: var(--ouro-claro);
+    }
+    .passos b { display: block; color: #fff; }
+    .ficha {
+        background: var(--marfim);
+        color: var(--tinta);
+        border-radius: 26px;
+        padding: clamp(24px, 3.4vw, 40px);
+        display: grid;
+        gap: 24px;
+    }
+    .campo { display: grid; gap: 8px; border: 0; padding: 0; margin: 0; min-width: 0; }
+    .campo > label, .campo > legend { font-weight: 700; font-size: .98rem; padding: 0; }
+    .campo > legend { margin-bottom: 8px; }
+    .campo input[type="text"], .campo select {
+        width: 100%;
+        min-height: 54px;
+        padding: 12px 16px;
+        border: 1.5px solid var(--linha);
+        border-radius: 12px;
+        background: #fff;
+    }
+    .campo input[type="text"]:focus, .campo select:focus { border-color: var(--verde); outline-offset: 1px; }
+    .campo [aria-invalid="true"] { border-color: #B3261E; }
+    .erro { color: #B3261E; font-size: .9rem; font-weight: 600; }
+    .opcoes { display: flex; flex-wrap: wrap; gap: 8px; }
+    .opcoes label { position: relative; cursor: pointer; }
+    .opcoes input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+    .opcoes span {
+        display: inline-flex;
+        align-items: center;
+        min-height: 46px;
+        padding: 8px 18px;
+        border: 1.5px solid var(--linha);
+        border-radius: 999px;
+        background: #fff;
+        font-weight: 600;
+        font-size: .98rem;
+        transition: background-color .15s, color .15s, border-color .15s;
+    }
+    .opcoes input:checked + span { background: var(--verde); border-color: var(--verde); color: #fff; }
+    .opcoes input:focus-visible + span { outline: 3px solid var(--ouro); outline-offset: 2px; }
+    .ficha .btn { width: 100%; }
+    .ficha .btn-linha { border-color: var(--linha); color: var(--tinta); }
+    .ficha .btn-linha:hover { border-color: var(--tinta); }
+    .ficha > small { color: var(--tinta-suave); font-size: .88rem; text-align: center; margin-top: -10px; }
+    .pessoas { display: grid; gap: 14px; }
+    .pessoa { display: grid; gap: 18px; padding: 20px; background: #fff; border: 1px solid var(--linha); border-radius: 18px; }
+    .pessoa-cabeca { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 32px; }
+    .pessoa-titulo { font: 600 1.25rem/1.2 var(--serifa); }
+    .pessoa-remover {
+        padding: 4px 0; border: 0; background: none; color: var(--tinta-suave); font-size: .92rem; font-weight: 600;
+        text-decoration: underline; text-underline-offset: 3px; cursor: pointer;
+    }
+    .campo-linha { display: grid; grid-template-columns: 104px 1fr; gap: 12px; }
+    .campo label small { font-weight: 400; color: var(--tinta-suave); }
+    .pessoa-tratamentos:empty { display: none; }
+    .pessoa .opcoes span { min-height: 42px; padding: 6px 16px; font-size: .95rem; }
+
+    /* Onde estamos */
+    .local .wrap { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(32px, 5vw, 72px); align-items: stretch; }
+    .local h2 { margin-bottom: 26px; }
+    .endereco { font-size: 1.14rem; }
+    .endereco b { display: block; font: 600 1.5rem/1.2 var(--serifa); }
+    .horarios { width: 100%; margin: 26px 0; border-collapse: collapse; }
+    .horarios th, .horarios td { padding: 11px 0; border-top: 1px solid var(--linha); text-align: left; font-weight: 400; }
+    .horarios tr:last-child th, .horarios tr:last-child td { border-bottom: 1px solid var(--linha); }
+    .horarios td { text-align: right; font-variant-numeric: tabular-nums; }
+    .horarios .fechado td { color: var(--tinta-suave); }
+    .horarios .hoje th, .horarios .hoje td { font-weight: 700; }
+    .horarios .hoje th::after {
+        content: "hoje";
+        margin-left: 10px;
+        padding: 2px 9px;
+        border-radius: 999px;
+        background: var(--verde);
+        color: #fff;
+        font-size: .72rem;
+        letter-spacing: .06em;
+        text-transform: uppercase;
+        vertical-align: 2px;
+    }
+    .local .status { margin-bottom: 4px; }
+    .mapa { min-height: 440px; border-radius: 26px; overflow: hidden; border: 1px solid var(--linha); background: var(--areia); }
+    .mapa iframe { width: 100%; height: 100%; min-height: 440px; border: 0; }
+
+    /* Rodapé */
+    .rodape { background: var(--verde-fundo); color: #C9D4D1; }
+    .rodape .cima { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 36px 48px; padding: 64px 0 48px; }
+    .rodape .marca-nome { color: var(--ouro-claro); }
+    .rodape .marca svg { color: var(--ouro-claro); }
+    .rodape .frase { margin-top: 16px; font: italic 500 1.3rem/1.3 var(--serifa); color: #fff; text-wrap: balance; }
+    .rodape h3 {
+        margin-bottom: 14px;
+        font-size: .8rem;
+        font-weight: 700;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+        color: var(--ouro-claro);
+    }
+    .rodape li { margin-bottom: 8px; }
+    .rodape a { text-decoration: none; }
+    .rodape .cima a:hover { color: #fff; text-decoration: underline; }
+    .rodape .com-icone { display: inline-flex; align-items: center; gap: 10px; }
+    .rodape .com-icone svg { width: 19px; height: 19px; }
+    /* Extra room below the credit so the floating WhatsApp button never covers it. */
+    .rodape .base { border-top: 1px solid rgba(255, 255, 255, .12); padding: 26px 0 100px; font-size: .95rem; }
+    .rodape .base .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 32px; }
+    .credito a { color: var(--ouro-claro); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+
+    .barra {
+        position: fixed;
+        right: 22px;
+        bottom: 22px;
+        z-index: 40;
+        transform: translateY(140%);
+        visibility: hidden;
+        transition: transform .3s ease, visibility .3s;
+    }
+    .barra.visivel { transform: none; visibility: visible; }
+    .barra .btn { box-shadow: 0 10px 30px rgba(10, 33, 30, .28); }
+
+    /* Scroll reveal */
+    .js .rev {
+        opacity: 0;
+        transform: translateY(22px);
+        transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1);
+        transition-delay: var(--atraso, 0s);
+    }
+    .js .rev.visto { opacity: 1; transform: none; }
+    .js .orbita ellipse { stroke-dasharray: 1; stroke-dashoffset: 1; animation: tracar 1.6s .25s cubic-bezier(.4, 0, .2, 1) forwards; }
+    .js .orbita circle { opacity: 0; animation: surgir .4s 1.7s forwards; }
+    @keyframes tracar { to { stroke-dashoffset: 0; } }
+    @keyframes surgir { to { opacity: 1; } }
+
+    /* Six links plus the logo and the button need about 1040px; below that the menu collapses. */
+    @media (max-width: 1100px) {
+        .topo nav {
+            display: none;
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 100%;
+            flex-direction: column;
+            gap: 0;
+            padding: 8px 20px 20px;
+            background: var(--marfim);
+            border-bottom: 1px solid var(--linha);
+        }
+        .topo.aberto nav { display: flex; }
+        .topo nav a { padding: 15px 0; border-bottom: 1px solid var(--linha); font-size: 1.06rem; }
+        .menu-btn { display: inline-block; }
+        .topo .wrap { gap: 10px; }
+    }
+    @media (max-width: 980px) {
+        .abertura .wrap, .casal .wrap, .consultorio .wrap, .avaliacoes .wrap, .agendar .wrap, .local .wrap { grid-template-columns: 1fr; }
+        .grupo { grid-template-columns: 1fr; padding: 26px 0; }
+        .rodape .cima { grid-template-columns: 1fr 1fr; }
+        .rodape .cima > :first-child { grid-column: 1 / -1; }
+        .consultorio .mosaico { order: 2; }
+    }
+    @media (max-width: 640px) {
+        body { font-size: 1.03rem; }
+        .sobre { gap: 10px; font-size: .76rem; letter-spacing: .1em; }
+        .sobre::before { width: 22px; }
+        .topo .btn { display: none; }
+        .acoes .btn { width: 100%; }
+        .retrato { width: min(360px, 88%); }
+        .dupla h3 { font-size: 1.25rem; }
+        .dupla .cro { font-size: .72rem; letter-spacing: .06em; }
+        .retrato figcaption { margin-inline: -6%; }
+        .cracha { padding: 10px 12px; }
+        .galeria { grid-template-columns: 1fr 1fr; }
+        .depoimentos-grade { grid-template-columns: 1fr; }
+        .galeria-coluna { display: contents; }
+        .caso { order: var(--ordem); }
+        .caso.larga { grid-column: 1 / -1; }
+        .selecao { padding: 14px 16px; }
+        .selecao-acoes { width: 100%; }
+        .selecao .btn { flex: 1; padding-inline: 14px; }
+        .so-largo { display: none; }
+        .rodape .cima { grid-template-columns: 1fr; padding-top: 48px; }
+        .mapa, .mapa iframe { min-height: 340px; }
+        .barra {
+            left: 0;
+            right: 0;
+            bottom: 0;
+            padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+            background: rgba(250, 248, 243, .94);
+            backdrop-filter: blur(10px);
+            border-top: 1px solid var(--linha);
+        }
+        .barra .btn { width: 100%; box-shadow: none; }
+        .rodape .base { padding-bottom: 112px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .js .rev { opacity: 1; transform: none; transition: none; }
+        .js .orbita ellipse, .js .orbita circle { animation: none; stroke-dashoffset: 0; opacity: 1; }
+        .btn { transition: none; }
+    }
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <!-- Redrawn from the clinic's logo: tooth outline, implant screw as the right root, band sweeping across the front.
+         The mask opens a gap around the band so the crossing still reads at small sizes. -->
+    <symbol id="i-marca" viewBox="290 284 404 364">
+        <mask id="m-arco" maskUnits="userSpaceOnUse" x="270" y="264" width="444" height="404">
+            <rect x="270" y="264" width="444" height="404" fill="#fff"/>
+            <path d="M316 590C292 524 348 460 432 422 514 388 606 370 686 359 606 380 526 402 452 434 386 464 338 516 316 590Z" stroke="#000" stroke-width="13" stroke-linejoin="round"/>
+        </mask>
+        <g fill="none" stroke="currentColor" stroke-width="11.500" stroke-linecap="round" stroke-linejoin="round" mask="url(#m-arco)">
+            <path d="M533 327C556 299 601 293 621 326 637 355 631 419 615 468 605 503 591 537 577 567"/>
+            <path d="M530 353C498 335 461 317 423 315 391 313 366 334 363 371 360 409 372 449 386 487 397 519 406 553 411 594"/>
+            <path d="M461 596C459 557 470 512 499 511 527 511 539 543 543 572"/>
+            <path stroke-width="9" d="M524 589H594M533 604H585M542 619H576M552 633H566"/>
+        </g>
+        <path fill="currentColor" d="M316 590C292 524 348 460 432 422 514 388 606 370 686 359 606 380 526 402 452 434 386 464 338 516 316 590Z"/>
+    </symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.86 9.86 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29Z"/></symbol>
+    <symbol id="i-seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.200-7-11.500A7 7 0 0 1 19 9.500C19 14.800 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r="1" fill="currentColor"/></g></symbol>
+    <symbol id="i-ar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4 7l16 10M20 7 4 17M9.500 3.500 12 6l2.500-2.500M9.500 20.500 12 18l2.500 2.500"/></g></symbol>
+    <symbol id="i-acesso" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4.500" r="1.800"/><path d="M11 8.500v6h5l2.500 5M11 11h4.500M8.200 12.300a5 5 0 1 0 6.500 6.200"/></g></symbol>
+    <symbol id="i-g" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.800 1.200 7.900 3.100l5.700-5.700C34 6.100 29.300 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.300-.1-2.400-.4-3.500z"/><path fill="#FF3D00" d="m6.300 14.700 6.600 4.800C14.700 15.100 19 12 24 12c3.100 0 5.800 1.200 7.900 3.100l5.700-5.700C34 6.100 29.300 4 24 4 16.300 4 9.700 8.300 6.300 14.700z"/><path fill="#4CAF50" d="M24 44c5.200 0 9.900-2 13.400-5.200l-6.200-5.200A11.900 11.900 0 0 1 24 36c-5.200 0-9.600-3.300-11.300-8l-6.500 5C9.500 39.600 16.200 44 24 44z"/><path fill="#1976D2" d="M43.600 20.500H42V20H24v8h11.300a12 12 0 0 1-4.100 5.600l6.200 5.200C37 39.200 44 34 44 24c0-1.300-.1-2.400-.4-3.500z"/></symbol>
+</svg>
+
+<header class="topo">
+    <div class="wrap">
+        <a class="marca" href="#" aria-label="Odontosetúbal, início">
+            <svg aria-hidden="true"><use href="#i-marca"/></svg>
+            <span class="marca-nome">Odontosetúbal</span>
+        </a>
+        <nav id="menu" aria-label="Seções do site">
+            <a href="#tratamentos">Tratamentos</a>
+            <a href="#casal">O casal</a>
+            <a href="#consultorio">O consultório</a>
+            <a href="#sorrisos">Resultados</a>
+            <a href="#avaliacoes">Avaliações</a>
+            <a href="#local">Onde estamos</a>
+        </nav>
+        <a class="btn btn-verde" href="#agendar">Agendar consulta</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
+</header>
+
+<main id="conteudo">
+    <section class="abertura">
+        <div class="wrap">
+            <div>
+                <p class="sobre">Dentista em Setúbal, Boa Viagem</p>
+                <h1>Seu sorriso, cuidado <em>a quatro mãos.</em></h1>
+                <p class="lede">
+                    Dr. Adevaldo e Dra. Kayna são um casal de dentistas. No mesmo consultório, eles atendem a família inteira: da primeira
+                    consulta do seu filho ao implante da sua mãe.
+                </p>
+                <div class="acoes">
+                    <a class="btn btn-verde js-wa" href="#"><svg aria-hidden="true"><use href="#i-wa"/></svg>Agendar pelo WhatsApp</a>
+                    <a class="btn btn-linha" href="#tratamentos">Ver tratamentos</a>
+                </div>
+                <div class="provas">
+                    <a class="nota-mini js-google" href="#" target="_blank" rel="noopener"
+                        aria-label="Nota 5,0 de 5 no Google, com 34 avaliações">
+                        <b>5,0</b>
+                        <span><span class="estrelas" aria-hidden="true">★★★★★</span>34 avaliações no Google</span>
+                    </a>
+                    <span class="status js-status" role="status"></span>
+                </div>
+            </div>
+            <figure class="retrato">
+                <svg class="orbita" viewBox="0 0 600 600" aria-hidden="true">
+                    <ellipse cx="300" cy="300" rx="294" ry="92" pathLength="1" transform="rotate(-20 300 300)"/>
+                </svg>
+                <img src="assets/casal.webp" width="920" height="1222"
+                    alt="Dr. Adevaldo Montalvão e Dra. Kayna Hayzza abraçados, sorrindo, na recepção do consultório" fetchpriority="high">
+                <!-- Front half of the same ring, drawn over the photo so it reads as a wedding band around the couple. -->
+                <svg class="orbita frente" viewBox="0 0 600 600" aria-hidden="true">
+                    <g transform="rotate(-20 300 300)">
+                        <clipPath id="meia-orbita"><rect x="0" y="300" width="600" height="300"/></clipPath>
+                        <ellipse cx="300" cy="300" rx="294" ry="92" pathLength="1" clip-path="url(#meia-orbita)"/>
+                        <circle cx="508" cy="365" r="7"/>
+                    </g>
+                </svg>
+                <figcaption>
+                    <span class="cracha"><b>Dr. Adevaldo Montalvão</b>CRO-PE 14918</span>
+                    <span class="cracha"><b>Dra. Kayna Hayzza</b>CRO-PE 15559</span>
+                </figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <section class="sec areia" id="tratamentos">
+        <div class="wrap">
+            <div class="cabeca rev">
+                <p class="sobre">Tratamentos</p>
+                <h2>O que traz você <em>aqui?</em></h2>
+                <p class="lede">
+                    Marque um ou mais tratamentos, para você ou para a família. Depois é só continuar: eles já chegam preenchidos no
+                    agendamento.
+                </p>
+            </div>
+            <div class="grupos">
+                <article class="grupo rev">
+                    <div>
+                        <h3>Repor dentes</h3>
+                        <p>Faltou um dente, ou vários.</p>
+                    </div>
+                    <ul class="chips">
+                        <li><button type="button" aria-pressed="false" data-tratamento="implantes dentários">Implantes</button></li>
+                        <li>
+                            <button type="button" aria-pressed="false" data-tratamento="prótese dentária">Próteses fixas e removíveis</button>
+                        </li>
+                        <li><button type="button" aria-pressed="false" data-tratamento="coroas">Coroas</button></li>
+                    </ul>
+                </article>
+                <article class="grupo rev">
+                    <div>
+                        <h3>Renovar o sorriso</h3>
+                        <p>Cor, formato e alinhamento.</p>
+                    </div>
+                    <ul class="chips">
+                        <li><button type="button" aria-pressed="false" data-tratamento="facetas em resina">Facetas em resina</button></li>
+                        <li><button type="button" aria-pressed="false" data-tratamento="clareamento dental">Clareamento</button></li>
+                        <li>
+                            <button type="button" aria-pressed="false" data-tratamento="aparelho ortodôntico">Aparelho ortodôntico</button>
+                        </li>
+                    </ul>
+                </article>
+                <article class="grupo rev">
+                    <div>
+                        <h3>Cuidar e prevenir</h3>
+                        <p>O básico bem feito, em dia.</p>
+                    </div>
+                    <ul class="chips">
+                        <li><button type="button" aria-pressed="false" data-tratamento="limpeza (profilaxia)">Limpeza</button></li>
+                        <li><button type="button" aria-pressed="false" data-tratamento="restaurações">Restaurações</button></li>
+                        <li>
+                            <button type="button" aria-pressed="false" data-tratamento="tratamento de canal">Tratamento de canal</button>
+                        </li>
+                        <li>
+                            <button type="button" aria-pressed="false" data-tratamento="tratamento de gengiva (periodontia)">Gengiva</button>
+                        </li>
+                    </ul>
+                </article>
+                <article class="grupo rev">
+                    <div>
+                        <h3>O sorriso das crianças</h3>
+                        <p>Para a primeira consulta ser sem medo.</p>
+                    </div>
+                    <ul class="chips">
+                        <li>
+                            <button type="button" aria-pressed="false" data-tratamento="odontopediatria (consulta para criança)">Odontopediatria</button>
+                        </li>
+                    </ul>
+                </article>
+                <article class="grupo rev">
+                    <div>
+                        <h3>Harmonização orofacial</h3>
+                        <p>Para o rosto acompanhar o sorriso.</p>
+                    </div>
+                    <ul class="chips">
+                        <li>
+                            <button type="button" aria-pressed="false" data-tratamento="botox (toxina botulínica)">Botox (toxina botulínica)</button>
+                        </li>
+                        <li>
+                            <button type="button" aria-pressed="false" data-tratamento="preenchimento labial">Preenchimento labial</button>
+                        </li>
+                    </ul>
+                </article>
+            </div>
+            <div class="selecao">
+                <p class="selecao-texto" aria-live="polite">Nenhum tratamento marcado. Toque nos que interessam a você.</p>
+                <div class="selecao-acoes" hidden>
+                    <button class="selecao-limpar" type="button">Limpar</button>
+                    <a class="btn btn-ouro js-continuar" href="#form-consulta">
+                        Continuar<span class="so-largo">&nbsp;o agendamento</span><svg aria-hidden="true"><use href="#i-seta"/></svg>
+                    </a>
+                </div>
+            </div>
+            <p class="dica">Não achou o que procura? <a class="js-wa" href="#">Pergunte pelo WhatsApp</a>.</p>
+        </div>
+    </section>
+
+    <section class="sec escuro casal" id="casal">
+        <div class="wrap">
+            <div class="rev">
+                <p class="sobre">Quem cuida de você</p>
+                <h2>Dois dentistas, um consultório, <em>um casal.</em></h2>
+                <p class="lede">
+                    Na odontologia, trabalhar a quatro mãos é atender em dupla, para quem está na cadeira ter mais conforto e menos espera.
+                </p>
+                <p class="lede">
+                    Aqui a dupla é um casal. Dr. Adevaldo e Dra. Kayna dividem o consultório, os casos e o cuidado com cada paciente.
+                </p>
+            </div>
+            <div class="dupla">
+                <figure class="rev">
+                    <img src="assets/dr-adevaldo.webp" width="720" height="900" loading="lazy"
+                        alt="Dr. Adevaldo Montalvão de jaleco azul-marinho e luvas, no consultório">
+                    <figcaption>
+                        <h3>Dr. Adevaldo Montalvão Filho</h3>
+                        <span class="cro"><span>Cirurgião-dentista ·</span> <span>CRO-PE 14918</span></span>
+                        <p>Reabilitação oral, implantes e estética orofacial.</p>
+                    </figcaption>
+                </figure>
+                <figure class="rev" style="--atraso: .12s">
+                    <img src="assets/dra-kayna.webp" width="720" height="900" loading="lazy" alt="Retrato da Dra. Kayna Hayzza">
+                    <figcaption>
+                        <h3>Dra. Kayna Hayzza</h3>
+                        <span class="cro"><span>Cirurgiã-dentista ·</span> <span>CRO-PE 15559</span></span>
+                        <p>Odontopediatria e harmonização orofacial.</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec consultorio" id="consultorio">
+        <div class="wrap">
+            <div class="mosaico rev">
+                <figure class="alta">
+                    <img src="assets/atendimento.webp" width="800" height="960" loading="lazy"
+                        alt="Dr. Adevaldo, de máscara e luvas, ao lado da cadeira de atendimento">
+                </figure>
+                <figure>
+                    <img src="assets/cafe.webp" width="640" height="800" loading="lazy"
+                        alt="Mesa com café, bolo e água saborizada na recepção">
+                    <figcaption>O cantinho do café</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/fachada.webp" width="800" height="800" loading="lazy"
+                        alt="Fachada do consultório, com o painel de sorrisos e a jardineira na frente">
+                    <figcaption>A fachada</figcaption>
+                </figure>
+            </div>
+            <div class="rev">
+                <p class="sobre">O consultório</p>
+                <h2>Um lugar para ficar <em>à vontade.</em></h2>
+                <p class="lede">
+                    A cadeira do dentista não precisa dar tensão. O consultório foi montado para você chegar, sentar e relaxar.
+                </p>
+                <ul class="fatos">
+                    <li>
+                        <svg aria-hidden="true"><use href="#i-ar"/></svg>
+                        <div><b>Ambiente climatizado</b><span>Do café da recepção à sala de atendimento.</span></div>
+                    </li>
+                    <li>
+                        <svg aria-hidden="true"><use href="#i-acesso"/></svg>
+                        <div><b>Acesso para cadeira de rodas</b><span>Entrada, banheiro e estacionamento acessíveis.</span></div>
+                    </li>
+                    <li>
+                        <svg aria-hidden="true"><use href="#i-pin"/></svg>
+                        <div><b>No coração de Setúbal</b><span>Rua Cruzeiro do Forte, 451, Boa Viagem.</span></div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec areia sorrisos" id="sorrisos">
+        <div class="wrap">
+            <div class="cabeca rev">
+                <p class="sobre">Resultados</p>
+                <h2>Sorrisos que <em>saíram daqui.</em></h2>
+            </div>
+            <div class="galeria rev">
+                <div class="galeria-coluna">
+                    <figure class="caso larga" style="--ordem: 1">
+                        <img src="assets/caso-1.webp" width="900" height="900" loading="lazy"
+                            alt="Antes e depois do sorriso de um paciente do consultório">
+                        <span aria-hidden="true">Antes</span><span class="depois" aria-hidden="true">Depois</span>
+                    </figure>
+                    <figure class="caso" style="--ordem: 5">
+                        <img src="assets/caso-4.webp" width="900" height="900" loading="lazy"
+                            alt="Antes e depois do sorriso de um paciente do consultório">
+                        <span aria-hidden="true">Antes</span><span class="depois" aria-hidden="true">Depois</span>
+                    </figure>
+                </div>
+                <div class="galeria-coluna">
+                    <figure class="caso" style="--ordem: 2">
+                        <img src="assets/caso-2.webp" width="900" height="1200" loading="lazy"
+                            alt="Antes e depois do sorriso de um paciente do consultório">
+                        <span aria-hidden="true">Antes</span><span class="depois" aria-hidden="true">Depois</span>
+                    </figure>
+                    <figure class="caso larga lado" style="--ordem: 4">
+                        <img src="assets/implante-1.webp" width="894" height="348" loading="lazy"
+                            alt="Antes e depois de um caso de implante dentário">
+                        <span aria-hidden="true">Antes</span><span class="depois" aria-hidden="true">Depois</span>
+                        <span class="tipo">Implante dentário</span>
+                    </figure>
+                    <figure class="caso larga lado" style="--ordem: 7">
+                        <img src="assets/implante-2.webp" width="894" height="348" loading="lazy"
+                            alt="Antes e depois de um caso de implante dentário">
+                        <span aria-hidden="true">Antes</span><span class="depois" aria-hidden="true">Depois</span>
+                        <span class="tipo">Implante dentário</span>
+                    </figure>
+                </div>
+                <div class="galeria-coluna">
+                    <figure class="caso" style="--ordem: 3">
+                        <img src="assets/caso-5.webp" width="748" height="997" loading="lazy"
+                            alt="Antes e depois do sorriso de um paciente do consultório">
+                        <span aria-hidden="true">Antes</span><span class="depois" aria-hidden="true">Depois</span>
+                    </figure>
+                    <figure class="caso" style="--ordem: 6">
+                        <img src="assets/caso-3.webp" width="900" height="900" loading="lazy"
+                            alt="Antes e depois do sorriso de um paciente do consultório">
+                        <span aria-hidden="true">Antes</span><span class="depois" aria-hidden="true">Depois</span>
+                    </figure>
+                </div>
+            </div>
+            <div class="rodape-sec">
+                <p class="aviso">
+                    Casos publicados pelo consultório no Instagram. Cada sorriso é único: o resultado depende da avaliação clínica de cada
+                    paciente.
+                </p>
+                <a class="btn btn-linha" href="https://www.instagram.com/odontosetubal/" target="_blank" rel="noopener">
+                    <svg aria-hidden="true"><use href="#i-insta"/></svg>Ver mais no Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec avaliacoes" id="avaliacoes">
+        <div class="wrap">
+            <div class="rev">
+                <p class="sobre">Avaliações</p>
+                <h2>A nota de quem já <em>sentou na cadeira.</em></h2>
+                <a class="nota js-google" href="#" target="_blank" rel="noopener" aria-label="Nota 5,0 de 5 no Google, com 34 avaliações">
+                    <b>5,0</b>
+                    <span class="estrelas" aria-hidden="true">★★★★★</span>
+                    <small><svg aria-hidden="true"><use href="#i-g"/></svg>34 avaliações no Google</small>
+                </a>
+                <div>
+                    <a class="btn btn-linha js-google" href="#" target="_blank" rel="noopener">
+                        Ver todas no Google<svg aria-hidden="true"><use href="#i-seta"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="depoimentos">
+                <figure class="destaque rev">
+                    <blockquote>
+                        “Sabe aquela tensão que nos dá na cadeira do dentista? Pois é, esse casal faz um trabalho maravilhoso, deixa a
+                        gente bem à vontade e tem todo cuidado e carinho na hora de realizar o atendimento.”
+                    </blockquote>
+                    <figcaption>
+                        <b>Wagna Á.</b><span class="estrelas" aria-label="5 estrelas">★★★★★</span>no Google
+                    </figcaption>
+                </figure>
+                <div class="depoimentos-grade rev">
+                    <figure>
+                        <blockquote>
+                            “O consultório é lindo, limpo e organizado, e os profissionais (Dra. Kayna e Dr. Adevaldo) são altamente
+                            capacitados. Tirou todas as minhas dúvidas. Parabéns pelo profissionalismo. Indico de olhos fechados.”
+                        </blockquote>
+                        <figcaption>
+                            <b>Pollianna S.</b><span class="estrelas" aria-label="5 estrelas">★★★★★</span>no Google
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <blockquote>
+                            “Super recomendo! Profissionais incríveis, atendimento nota mil e um cuidado totalmente humanizado. Fui
+                            muito bem atendido do início ao fim.”
+                        </blockquote>
+                        <figcaption>
+                            <b>Tallyson P.</b><span class="estrelas" aria-label="5 estrelas">★★★★★</span>no Google
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <blockquote>“Super atenciosos e pacientes. Atenderam todos da família.”</blockquote>
+                        <figcaption>
+                            <b>Camila C.</b><span class="estrelas" aria-label="5 estrelas">★★★★★</span>no Google
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <blockquote>“Ambiente agradável, climatizado e os profissionais excelente. Obrigada pelo atendimento!”</blockquote>
+                        <figcaption>
+                            <b>Roberta S.</b><span class="estrelas" aria-label="5 estrelas">★★★★★</span>no Google
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <blockquote>
+                            “Atendimento de qualidade, excelentes profissionais e consultório bem equipado. Super indico.”
+                        </blockquote>
+                        <figcaption>
+                            <b>Thiaguinho C.</b><span class="estrelas" aria-label="5 estrelas">★★★★★</span>no Google
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <blockquote>“Perfeição de atendimento. Cuida dos meus dentes, indico de olhos fechados.”</blockquote>
+                        <figcaption>
+                            <b>Nayane P.</b><span class="estrelas" aria-label="5 estrelas">★★★★★</span>no Google
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <blockquote>“Eu super indico: profissionalismo, humanidade, responsabilidade e sensibilidade.”</blockquote>
+                        <figcaption>
+                            <b>Goretti F.</b><span class="estrelas" aria-label="5 estrelas">★★★★★</span>no Google
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <blockquote>“Dedicação, competência e sensibilidade. Super recomendo.”</blockquote>
+                        <figcaption>
+                            <b>Paula C.</b><span class="estrelas" aria-label="5 estrelas">★★★★★</span>no Google
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <blockquote>“Atendimento nota 1000! Alta qualidade no cuidado com os pacientes!”</blockquote>
+                        <figcaption>
+                            <b>Rógenes T.</b><span class="estrelas" aria-label="5 estrelas">★★★★★</span>no Google
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <blockquote>
+                            “Excelente. A dentista é muito competente e o espaço é muito agradável, especialmente por se tratar de clínica
+                            odontológica.”
+                        </blockquote>
+                        <figcaption>
+                            <b>Yantte S.</b><span class="estrelas" aria-label="5 estrelas">★★★★★</span>no Google
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec escuro agendar" id="agendar">
+        <div class="wrap">
+            <div class="rev">
+                <p class="sobre">Agendamento</p>
+                <h2>Marque para você <em>ou para a família.</em></h2>
+                <p class="lede">
+                    Adiante o que a recepção perguntaria: quem vai, idade, convênio e o que cada um precisa. O atendimento é de segunda a
+                    sexta, das 9h às 17h.
+                </p>
+                <ol class="passos">
+                    <li><div><b>Diga quem vai</b>Uma pessoa ou a família, cada um com o seu tratamento.</div></li>
+                    <li><div><b>Envie pelo WhatsApp</b>A mensagem já abre pronta. É só tocar em enviar.</div></li>
+                    <li><div><b>Combine o dia e o horário</b>O consultório responde com as datas e os horários disponíveis.</div></li>
+                </ol>
+            </div>
+            <form class="ficha rev" id="form-consulta" novalidate>
+                <div class="pessoas"></div>
+                <template id="modelo-pessoa">
+                    <div class="pessoa" role="group">
+                        <div class="pessoa-cabeca">
+                            <h3 class="pessoa-titulo"></h3>
+                            <button class="pessoa-remover" type="button" hidden>Remover</button>
+                        </div>
+                        <div class="campo">
+                            <label>Nome</label>
+                            <input type="text" name="nome" data-campo="nome" maxlength="60">
+                            <span class="erro" hidden>Digite o nome de quem vai ser atendido.</span>
+                        </div>
+                        <div class="campo-linha">
+                            <div class="campo">
+                                <label>Idade</label>
+                                <input type="text" name="idade" data-campo="idade" inputmode="numeric" maxlength="3">
+                            </div>
+                            <div class="campo">
+                                <label>Convênio <small>se tiver</small></label>
+                                <input type="text" name="convenio" data-campo="convenio" maxlength="40">
+                            </div>
+                        </div>
+                        <div class="campo">
+                            <label>Tratamentos</label>
+                            <div class="opcoes pessoa-tratamentos"></div>
+                            <select class="pessoa-adicionar" data-campo="tratamento"></select>
+                        </div>
+                    </div>
+                </template>
+                <button class="btn btn-linha js-mais-pessoa" type="button">+ Adicionar outra pessoa</button>
+                <fieldset class="campo">
+                    <legend>Melhor período</legend>
+                    <div class="opcoes">
+                        <label><input type="radio" name="periodo" value="manhã"><span>Manhã</span></label>
+                        <label><input type="radio" name="periodo" value="tarde"><span>Tarde</span></label>
+                        <label><input type="radio" name="periodo" value="manhã ou tarde" checked><span>Tanto faz</span></label>
+                    </div>
+                </fieldset>
+                <button class="btn btn-verde" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar pelo WhatsApp</button>
+                <small>
+                    Este formulário só adianta o seu atendimento. Ao tocar em enviar, o seu WhatsApp abre com a mensagem pronta para o
+                    WhatsApp da clínica, e é você quem envia.
+                </small>
+            </form>
+        </div>
+    </section>
+
+    <section class="sec local" id="local">
+        <div class="wrap">
+            <div class="rev">
+                <p class="sobre">Onde estamos</p>
+                <h2>Em Setúbal, na <em>Cruzeiro do Forte.</em></h2>
+                <p class="endereco"><b>Rua Cruzeiro do Forte, 451</b>Boa Viagem, Recife/PE · CEP 51030-620</p>
+                <table class="horarios">
+                    <caption class="status js-status" role="status" style="text-align: left"></caption>
+                    <tbody class="js-horarios"></tbody>
+                </table>
+                <div class="acoes">
+                    <a class="btn btn-verde js-rota" href="#" target="_blank" rel="noopener">
+                        <svg aria-hidden="true"><use href="#i-pin"/></svg>Como chegar
+                    </a>
+                    <a class="btn btn-linha js-wa" href="#">
+                        <svg aria-hidden="true"><use href="#i-wa"/></svg><span class="js-wa-numero"></span>
+                    </a>
+                </div>
+            </div>
+            <div class="mapa rev">
+                <iframe class="js-mapa" title="Mapa: OdontoSetúbal, Rua Cruzeiro do Forte, 451, Boa Viagem" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="rodape">
+    <div class="wrap cima">
+        <div>
+            <a class="marca" href="#" aria-label="Odontosetúbal, voltar ao início">
+                <svg aria-hidden="true"><use href="#i-marca"/></svg>
+                <span class="marca-nome">Odontosetúbal</span>
+            </a>
+            <p class="frase">Seu sorriso, cuidado a quatro mãos.</p>
+        </div>
+        <div>
+            <h3>Responsáveis</h3>
+            <ul>
+                <li>Dr. Adevaldo Montalvão Filho<br>CRO-PE 14918</li>
+                <li>Dra. Kayna Hayzza<br>CRO-PE 15559</li>
+            </ul>
+        </div>
+        <div>
+            <h3>Contato</h3>
+            <ul>
+                <li>
+                    <a class="com-icone js-wa" href="#">
+                        <svg aria-hidden="true"><use href="#i-wa"/></svg><span class="js-wa-numero"></span>
+                    </a>
+                </li>
+                <li>
+                    <a class="com-icone" href="https://www.instagram.com/odontosetubal/" target="_blank" rel="noopener">
+                        <svg aria-hidden="true"><use href="#i-insta"/></svg>@odontosetubal
+                    </a>
+                </li>
+                <li>
+                    <a class="com-icone" href="https://www.instagram.com/casalodontope/" target="_blank" rel="noopener">
+                        <svg aria-hidden="true"><use href="#i-insta"/></svg>@casalodontope
+                    </a>
+                </li>
+                <li>
+                    <a class="com-icone js-rota" href="#" target="_blank" rel="noopener">
+                        <svg aria-hidden="true"><use href="#i-pin"/></svg>Rua Cruzeiro do Forte, 451
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="base">
+        <div class="wrap">
+            <span>OdontoSetúbal · Rua Cruzeiro do Forte, 451, Boa Viagem, Recife/PE</span>
+            <span class="credito">
+                Versão de demonstração · Site criado e mantido por Raphael Soares ·
+                <a href="https://raphael.com.ph" target="_blank" rel="noopener">raphael.com.ph</a>
+            </span>
+        </div>
+    </div>
+</footer>
+
+<div class="barra"><a class="btn btn-wa js-wa" href="#"><svg aria-hidden="true"><use href="#i-wa"/></svg>Agendar pelo WhatsApp</a></div>
+
+<script>
+    // ===== Dados do consultório: edite aqui =====
+    const WHATSAPP = "5581995283591";
+    const GOOGLE = "https://maps.google.com/?cid=17153589357758336856";
+    const ENDERECO = "Odontosetúbal, R. Cruzeiro do Forte, 451, Boa Viagem, Recife - PE";
+    // [opens, closes] per weekday (0 = Sunday); missing days are closed
+    const HORARIOS = { 1: [9, 17], 2: [9, 17], 3: [9, 17], 4: [9, 17], 5: [9, 17] };
+
+    const DIAS = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
+    const wa = texto => "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(texto);
+    const novaAba = (a, url) => { a.href = url; a.target = "_blank"; a.rel = "noopener"; };
+
+    document.querySelectorAll(".js-wa-numero").forEach(el => el.textContent = WHATSAPP.replace(/^55(\d{2})(\d{5})(\d{4})$/, "($1) $2-$3"));
+    document.querySelectorAll(".js-wa").forEach(a => novaAba(a, wa("Olá! Vim pelo site e gostaria de agendar uma consulta.")));
+    document.querySelectorAll(".js-google").forEach(a => a.href = GOOGLE);
+    const ROTA = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(ENDERECO);
+    document.querySelectorAll(".js-rota").forEach(a => a.href = ROTA);
+    document.querySelector(".js-mapa").src = "https://www.google.com/maps?output=embed&hl=pt-BR&z=17&q=" + encodeURIComponent(ENDERECO);
+
+    // ===== Horários =====
+    const hora = h => Number.isInteger(h) ? h + "h" : Math.floor(h) + "h" + String(Math.round(h % 1 * 60)).padStart(2, "0");
+    document.querySelector(".js-horarios").innerHTML = [1, 2, 3, 4, 5, 6, 0].map(d => {
+        const h = HORARIOS[d];
+        const nome = DIAS[d][0].toUpperCase() + DIAS[d].slice(1) + (d >= 1 && d <= 5 ? "-feira" : "");
+        const horario = h ? hora(h[0]) + " às " + hora(h[1]) : "Fechado";
+        return `<tr data-dia="${d}"${h ? "" : ' class="fechado"'}><th scope="row">${nome}</th><td>${horario}</td></tr>`;
+    }).join("");
+
+    // Always in Recife's time zone, regardless of the visitor's.
+    function agoraRecife() {
+        const formato = { timeZone: "America/Recife", weekday: "short", hour: "numeric", minute: "numeric", hourCycle: "h23" };
+        const p = new Intl.DateTimeFormat("en-US", formato).formatToParts(new Date());
+        const g = t => p.find(x => x.type === t).value;
+        const dia = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(g("weekday"));
+        return { dia, agora: Number(g("hour")) + Number(g("minute")) / 60 };
+    }
+    function situacao(dia, agora) {
+        const hoje = HORARIOS[dia];
+        if (hoje && agora >= hoje[0] && agora < hoje[1]) return { aberto: true, texto: "Aberto agora, até as " + hora(hoje[1]) };
+        if (hoje && agora < hoje[0]) return { aberto: false, texto: "Fechado agora. Abre hoje às " + hora(hoje[0]) };
+        for (let n = 1; n <= 7; n++) {
+            const d = (dia + n) % 7;
+            if (!HORARIOS[d]) continue;
+            return { aberto: false, texto: "Fechado agora. Abre " + (n === 1 ? "amanhã" : DIAS[d]) + " às " + hora(HORARIOS[d][0]) };
+        }
+        return { aberto: false, texto: "Fechado agora" };
+    }
+    function atualizar() {
+        const { dia, agora } = agoraRecife();
+        const s = situacao(dia, agora);
+        document.querySelectorAll(".js-status").forEach(el => { el.textContent = s.texto; el.classList.toggle("aberto", s.aberto); });
+        document.querySelectorAll(".js-horarios tr").forEach(tr => tr.classList.toggle("hoje", Number(tr.dataset.dia) === dia));
+    }
+    atualizar(); setInterval(atualizar, 60000);
+
+    // GA4 events for the client report
+    document.addEventListener("click", e => {
+        const a = e.target.closest("a");
+        if (!a) return;
+        const c = a.closest("header, .barra, footer, section");
+        const local = c ? c.id || c.classList[0] : "outro";
+        const tratamento = a.dataset.tratamento;
+        if (a.href.startsWith("https://wa.me/")) gtag("event", "clique_whatsapp", tratamento ? { local, tratamento } : { local });
+        else if (["#agendar", "#form-consulta"].includes(a.getAttribute("href"))) gtag("event", "clique_agendar", { local });
+        else if (a.classList.contains("js-rota")) gtag("event", "clique_maps", { local });
+        else if (a.classList.contains("js-google")) gtag("event", "clique_avaliacoes", { local });
+        else if (a.href.includes("instagram.com")) gtag("event", "clique_instagram", { local });
+    });
+
+    // ===== Menu =====
+    const topo = document.querySelector(".topo");
+    const botaoMenu = document.querySelector(".menu-btn");
+    function abrirMenu(abrir) {
+        topo.classList.toggle("aberto", abrir);
+        botaoMenu.setAttribute("aria-expanded", abrir);
+        botaoMenu.textContent = abrir ? "Fechar" : "Menu";
+    }
+    botaoMenu.addEventListener("click", () => abrirMenu(!topo.classList.contains("aberto")));
+    document.querySelectorAll(".topo nav a").forEach(a => a.addEventListener("click", () => abrirMenu(false)));
+    document.addEventListener("keydown", e => {
+        if (e.key === "Escape" && topo.classList.contains("aberto")) { abrirMenu(false); botaoMenu.focus(); }
+    });
+
+    // ===== Tratamentos e agendamento =====
+    // One shared selection: chips marked in the treatments section show up in the booking form, where each person keeps
+    // their own subset. The form, not the section, is what opens WhatsApp.
+    const chips = [...document.querySelectorAll(".chips button")];
+    const ROTULOS = new Map(chips.map(c => [c.dataset.tratamento, c.textContent.trim()]));
+    const escolhidos = () => chips.filter(c => c.getAttribute("aria-pressed") === "true").map(c => c.dataset.tratamento);
+    const enumerar = itens => itens.length > 1 ? itens.slice(0, -1).join(", ") + " e " + itens[itens.length - 1] : itens[0];
+    const selecao = document.querySelector(".selecao");
+    const selecaoTexto = selecao.querySelector(".selecao-texto");
+    const selecaoAcoes = selecao.querySelector(".selecao-acoes");
+    const SELECAO_VAZIA = selecaoTexto.textContent;
+    const form = document.getElementById("form-consulta");
+    const listaPessoas = form.querySelector(".pessoas");
+    const modeloPessoa = document.getElementById("modelo-pessoa");
+    const pessoas = [];
+    let serie = 0;
+
+    const campo = (pessoa, nome) => pessoa.el.querySelector(`[name="${nome}"]`);
+    function escolher(id, ligado) {
+        chips.find(c => c.dataset.tratamento === id).setAttribute("aria-pressed", ligado);
+        if (!ligado) pessoas.forEach(p => p.tratamentos.delete(id));
+    }
+    function opcaoTratamento(pessoa, id) {
+        const label = document.createElement("label");
+        const input = Object.assign(document.createElement("input"), { type: "checkbox", checked: pessoa.tratamentos.has(id) });
+        const span = document.createElement("span");
+        span.textContent = ROTULOS.get(id);
+        input.addEventListener("change", () => pessoa.tratamentos[input.checked ? "add" : "delete"](id));
+        label.append(input, span);
+        return label;
+    }
+    function desenhar() {
+        const marcados = escolhidos();
+        const n = marcados.length;
+        selecao.classList.toggle("ativa", n > 0);
+        selecaoAcoes.hidden = !n;
+        if (n) {
+            const total = document.createElement("b");
+            total.textContent = n + (n > 1 ? " tratamentos: " : " tratamento: ");
+            selecaoTexto.replaceChildren(total, enumerar(marcados.map(id => ROTULOS.get(id))));
+        } else {
+            selecaoTexto.textContent = SELECAO_VAZIA;
+        }
+        const livres = [...ROTULOS.keys()].filter(id => !marcados.includes(id));
+        pessoas.forEach((p, i) => {
+            p.el.querySelector(".pessoa-titulo").textContent = pessoas.length > 1 ? (i + 1) + "ª pessoa" : "Quem vai ser atendido";
+            p.el.querySelector(".pessoa-remover").hidden = pessoas.length < 2;
+            p.el.querySelector(".pessoa-tratamentos").replaceChildren(...marcados.map(id => opcaoTratamento(p, id)));
+            const adicionar = p.el.querySelector(".pessoa-adicionar");
+            adicionar.hidden = !livres.length;
+            adicionar.replaceChildren(new Option(n ? "Adicionar tratamento" : "Escolher tratamento (opcional)", ""),
+                ...livres.map(id => new Option(ROTULOS.get(id), id)));
+        });
+        aoRolar();
+    }
+    function validarNome(pessoa) {
+        const nome = campo(pessoa, "nome");
+        const vazio = !nome.value.trim();
+        pessoa.el.querySelector(".erro").hidden = !vazio;
+        nome.setAttribute("aria-invalid", vazio);
+        return !vazio;
+    }
+    function adicionarPessoa() {
+        const el = modeloPessoa.content.firstElementChild.cloneNode(true);
+        // Treatments marked before anyone else exists belong to the first person; later people start empty.
+        const pessoa = { el, tratamentos: new Set(pessoas.length ? [] : escolhidos()) };
+        serie++;
+        el.querySelectorAll("[data-campo]").forEach(c => {
+            c.id = c.dataset.campo + "-" + serie;
+            c.closest(".campo").querySelector("label").htmlFor = c.id;
+        });
+        el.querySelector(".pessoa-titulo").id = "pessoa-" + serie;
+        el.setAttribute("aria-labelledby", "pessoa-" + serie);
+        campo(pessoa, "nome").autocomplete = pessoas.length ? "off" : "name";
+        campo(pessoa, "nome").addEventListener("input", () => {
+            if (campo(pessoa, "nome").getAttribute("aria-invalid") === "true") validarNome(pessoa);
+        });
+        el.querySelector(".pessoa-remover").addEventListener("click", () => {
+            pessoas.splice(pessoas.indexOf(pessoa), 1);
+            el.remove();
+            desenhar();
+            form.querySelector(".js-mais-pessoa").focus();
+        });
+        el.querySelector(".pessoa-adicionar").addEventListener("change", e => {
+            if (!e.target.value) return;
+            escolher(e.target.value, true);
+            pessoa.tratamentos.add(e.target.value);
+            desenhar();
+            el.querySelector(".pessoa-adicionar").focus();
+        });
+        pessoas.push(pessoa);
+        listaPessoas.append(el);
+        return pessoa;
+    }
+
+    chips.forEach(c => c.addEventListener("click", () => {
+        const ligar = c.getAttribute("aria-pressed") !== "true";
+        escolher(c.dataset.tratamento, ligar);
+        if (ligar) pessoas[0].tratamentos.add(c.dataset.tratamento);
+        desenhar();
+    }));
+    selecao.querySelector(".selecao-limpar").addEventListener("click", () => {
+        escolhidos().forEach(id => escolher(id, false));
+        desenhar();
+        chips[0].focus();
+    });
+    selecao.querySelector(".js-continuar").addEventListener("click", () => {
+        const vazio = pessoas.map(p => campo(p, "nome")).find(nome => !nome.value.trim());
+        if (vazio) setTimeout(() => vazio.focus({ preventScroll: true }), 700);
+    });
+    form.querySelector(".js-mais-pessoa").addEventListener("click", () => {
+        const pessoa = adicionarPessoa();
+        desenhar();
+        campo(pessoa, "nome").focus();
+    });
+    form.addEventListener("submit", e => {
+        e.preventDefault();
+        const semNome = pessoas.filter(p => !validarNome(p))[0];
+        if (semNome) { campo(semNome, "nome").focus(); return; }
+        const varias = pessoas.length > 1;
+        const marcados = escolhidos();
+        const linhas = ["Olá! Vim pelo site e gostaria de agendar uma consulta" + (varias ? " para " + pessoas.length + " pessoas." : ".")];
+        pessoas.forEach((p, i) => {
+            const v = nome => campo(p, nome).value.trim();
+            const anos = /^\d+$/.test(v("idade")) ? (v("idade") === "1" ? " ano" : " anos") : "";
+            const tratamentos = marcados.filter(id => p.tratamentos.has(id));
+            linhas.push("", (varias ? (i + 1) + ". " : "") + "*" + v("nome") + "*" + (v("idade") ? ", " + v("idade") + anos : ""),
+                "Convênio: " + (v("convenio") || "não informado"),
+                "Tratamentos: " + (tratamentos.length ? enumerar(tratamentos) : "avaliação geral"));
+        });
+        linhas.push("", "Melhor período: " + form.elements.periodo.value);
+        gtag("event", "envio_formulario", { pessoas: pessoas.length, tratamentos: marcados.join(", ") });
+        window.open(wa(linhas.join("\n")), "_blank", "noopener");
+    });
+
+    // ===== Scroll: reveals, header line and the floating WhatsApp button =====
+    const revelar = new IntersectionObserver(itens => itens.forEach(i => {
+        if (i.isIntersecting) { i.target.classList.add("visto"); revelar.unobserve(i.target); }
+    }), { rootMargin: "0px 0px -8% 0px", threshold: .08 });
+    document.querySelectorAll(".rev").forEach(el => revelar.observe(el));
+
+    const barra = document.querySelector(".barra");
+    const acoes = document.querySelector(".abertura .acoes");
+    const formSec = document.getElementById("agendar");
+    const tratSec = document.getElementById("tratamentos");
+    const noMeio = el => {
+        const r = el.getBoundingClientRect();
+        return r.top < window.innerHeight * .6 && r.bottom > window.innerHeight * .4;
+    };
+    function aoRolar() {
+        topo.classList.toggle("rolou", window.scrollY > 8);
+        // The floating button steps aside for the form and for the treatment picker, which carries its own WhatsApp button.
+        const ocupado = noMeio(formSec) || (selecao.classList.contains("ativa") && noMeio(tratSec));
+        barra.classList.toggle("visivel", acoes.getBoundingClientRect().bottom < 0 && !ocupado);
+    }
+    let pendente = false;
+    window.addEventListener("scroll", () => {
+        if (pendente) return;
+        pendente = true;
+        requestAnimationFrame(() => { pendente = false; aoRolar(); });
+    }, { passive: true });
+    window.addEventListener("resize", aoRolar);
+    adicionarPessoa();
+    desenhar();
+</script>
+</body>
+</html>

@@ -5,7 +5,8 @@
       "hosting": {
         "lautoservcar": ["lautoservcar"],
         "consertticar": ["consertticar"],
-        "chalerefugiodoscorais": ["chalerefugiodoscorais"]
+        "chalerefugiodoscorais": ["chalerefugiodoscorais"],
+        "odontosetubal": ["odontosetubal"]
       }
     }
   }

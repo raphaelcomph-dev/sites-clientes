@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <style>
+        svg { color: #9A7423; }
+        @media (prefers-color-scheme: dark) { svg { color: #E3C47E; } }
+    </style>
+    <svg x="1" y="3" width="62" height="58" viewBox="290 284 404 364">
+        <mask id="m-arco" maskUnits="userSpaceOnUse" x="270" y="264" width="444" height="404">
+            <rect x="270" y="264" width="444" height="404" fill="#fff"/>
+            <path d="M316 590C292 524 348 460 432 422 514 388 606 370 686 359 606 380 526 402 452 434 386 464 338 516 316 590Z" stroke="#000" stroke-width="17" stroke-linejoin="round"/>
+        </mask>
+        <g fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" mask="url(#m-arco)">
+            <path d="M533 327C556 299 601 293 621 326 637 355 631 419 615 468 605 503 591 537 577 567"/>
+            <path d="M530 353C498 335 461 317 423 315 391 313 366 334 363 371 360 409 372 449 386 487 397 519 406 553 411 594"/>
+            <path d="M461 596C459 557 470 512 499 511 527 511 539 543 543 572"/>
+            <path stroke-width="13" d="M524 589H594M533 604H585M542 619H576M552 633H566"/>
+        </g>
+        <path fill="currentColor" d="M316 590C292 524 348 460 432 422 514 388 606 370 686 359 606 380 526 402 452 434 386 464 338 516 316 590Z"/>
+    </svg>
+</svg>
